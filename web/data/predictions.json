@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:46:38+00:00",
+  "generated_at": "2026-11-29T16:52:02+00:00",
   "season": 2026,
   "week": 12,
   "week_label": "Semaine 12",
@@ -13667,7 +13667,10 @@
       },
       "weather": {
         "roof": "open",
-        "error": true
+        "temp_c": 9,
+        "wind_kmh": 12,
+        "precip_prob": 96,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -15015,7 +15018,10 @@
       },
       "weather": {
         "roof": "retractable",
-        "error": true
+        "temp_c": 19,
+        "wind_kmh": 27,
+        "precip_prob": 0,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -16331,7 +16337,10 @@
       },
       "weather": {
         "roof": "retractable",
-        "error": true
+        "temp_c": 9,
+        "wind_kmh": 9,
+        "precip_prob": 77,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -17677,7 +17686,10 @@
       },
       "weather": {
         "roof": "open",
-        "error": true
+        "temp_c": 19,
+        "wind_kmh": 9,
+        "precip_prob": 2,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -19003,7 +19015,10 @@
       },
       "weather": {
         "roof": "open",
-        "error": true
+        "temp_c": 25,
+        "wind_kmh": 9,
+        "precip_prob": 2,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -24443,7 +24458,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 19,
-        "wind_kmh": 24,
+        "wind_kmh": 23,
         "precip_prob": 6,
         "windy": true
       },
@@ -25812,7 +25827,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 8,
-        "wind_kmh": 13,
+        "wind_kmh": 16,
         "precip_prob": 100,
         "windy": false
       },
@@ -28579,14 +28594,14 @@
     "type": "consensus",
     "games": 11,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-11-29T16:45:19+00:00",
     "credits": "356"
   },
   "sources": {
     "injuries": 155,
     "lineups": 32,
-    "weather_errors": 5
+    "weather_errors": 0
   },
   "archive_ids": [
     "2026_10_BUF_NYJ",
@@ -38188,7 +38203,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-11-29T16:46:38+00:00",
+    "generated_at": "2026-11-29T16:52:02+00:00",
     "spread_sd": {
       "best_sd": 11.25,
       "games": 2918
