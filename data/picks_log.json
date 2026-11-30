@@ -3686,75 +3686,90 @@
      "id": "00-0038597",
      "name": "Chase Brown",
      "team": "CIN",
-     "prob": 51.3
+     "prob": 51.3,
+     "scored": false
     },
     {
      "id": "00-0036900",
      "name": "Ja'Marr Chase",
      "team": "CIN",
-     "prob": 47.0
+     "prob": 47.0,
+     "scored": false
     },
     {
      "id": "00-0033526",
      "name": "Samaje Perine",
      "team": "CIN",
-     "prob": 35.2
+     "prob": 35.2,
+     "scored": false
     },
     {
      "id": "00-0036410",
      "name": "Tee Higgins",
      "team": "CIN",
-     "prob": 33.5
+     "prob": 33.5,
+     "scored": false
     },
     {
      "id": "00-0039424",
      "name": "Devaughn Vele",
      "team": "NO",
-     "prob": 26.5
+     "prob": 26.5,
+     "scored": true
     },
     {
      "id": "00-0037239",
      "name": "Chris Olave",
      "team": "NO",
-     "prob": 25.0
+     "prob": 25.0,
+     "scored": false
     },
     {
      "id": "00-0034829",
      "name": "Mike Gesicki",
      "team": "CIN",
-     "prob": 23.6
+     "prob": 23.6,
+     "scored": false
     },
     {
      "id": "00-0036442",
      "name": "Joe Burrow",
      "team": "CIN",
-     "prob": 22.8
+     "prob": 22.8,
+     "scored": true
     },
     {
      "id": "00-0039373",
      "name": "Audric Estime",
      "team": "NO",
-     "prob": 22.3
+     "prob": 22.3,
+     "scored": false
     },
     {
      "id": "00-0033906",
      "name": "Alvin Kamara",
      "team": "NO",
-     "prob": 22.1
+     "prob": 22.1,
+     "scored": false
     },
     {
      "id": "00-0040743",
      "name": "Tyler Shough",
      "team": "NO",
-     "prob": 19.5
+     "prob": 19.5,
+     "scored": false
     },
     {
      "id": "00-0036973",
      "name": "Travis Etienne",
      "team": "NO",
-     "prob": 18.0
+     "prob": 18.0,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "9-19",
+   "close_mkt": 81.1
   },
   "2026_12_BAL_HOU": {
    "season": 2026,
@@ -3776,75 +3791,90 @@
      "id": "00-0032764",
      "name": "Derrick Henry",
      "team": "BAL",
-     "prob": 40.5
+     "prob": 40.5,
+     "scored": false
     },
     {
      "id": "00-0035685",
      "name": "David Montgomery",
      "team": "HOU",
-     "prob": 40.3
+     "prob": 40.3,
+     "scored": false
     },
     {
      "id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
-     "prob": 39.7
+     "prob": 39.7,
+     "scored": false
     },
     {
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 39.7
+     "prob": 39.7,
+     "scored": false
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 33.0
+     "prob": 33.0,
+     "scored": false
     },
     {
      "id": "00-0039064",
      "name": "Zay Flowers",
      "team": "BAL",
-     "prob": 23.4
+     "prob": 23.4,
+     "scored": true
     },
     {
      "id": "00-0034975",
      "name": "Justice Hill",
      "team": "BAL",
-     "prob": 21.3
+     "prob": 21.3,
+     "scored": true
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 20.4
+     "prob": 20.4,
+     "scored": true
     },
     {
      "id": "00-0034981",
      "name": "Foster Moreau",
      "team": "HOU",
-     "prob": 19.1
+     "prob": 19.1,
+     "scored": false
     },
     {
      "id": "00-0036550",
      "name": "Rashod Bateman",
      "team": "BAL",
-     "prob": 18.8
+     "prob": 18.8,
+     "scored": false
     },
     {
      "id": "00-0034753",
      "name": "Mark Andrews",
      "team": "BAL",
-     "prob": 13.5
+     "prob": 13.5,
+     "scored": false
     },
     {
      "id": "00-0033119",
      "name": "Jacoby Brissett",
      "team": "BAL",
-     "prob": 13.3
+     "prob": 13.3,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "23-26",
+   "close_mkt": 73.1
   },
   "2026_12_NYG_IND": {
    "season": 2026,
@@ -3866,75 +3896,90 @@
      "id": "00-0040715",
      "name": "Cam Skattebo",
      "team": "NYG",
-     "prob": 50.3
+     "prob": 50.3,
+     "scored": false
     },
     {
      "id": "00-0036223",
      "name": "Jonathan Taylor",
      "team": "IND",
-     "prob": 44.8
+     "prob": 44.8,
+     "scored": true
     },
     {
      "id": "00-0037838",
      "name": "Isaiah Likely",
      "team": "NYG",
-     "prob": 33.9
+     "prob": 33.9,
+     "scored": false
     },
     {
      "id": "00-0039337",
      "name": "Malik Nabers",
      "team": "NYG",
-     "prob": 32.4
+     "prob": 32.4,
+     "scored": false
     },
     {
      "id": "00-0040128",
      "name": "Tyler Warren",
      "team": "IND",
-     "prob": 20.9
+     "prob": 20.9,
+     "scored": false
     },
     {
      "id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
-     "prob": 20.1
+     "prob": 20.1,
+     "scored": true
     },
     {
      "id": "00-0035250",
      "name": "Devin Singletary",
      "team": "NYG",
-     "prob": 19.9
+     "prob": 19.9,
+     "scored": false
     },
     {
      "id": "00-0032951",
      "name": "Laquon Treadwell",
      "team": "IND",
-     "prob": 18.5
+     "prob": 18.5,
+     "scored": false
     },
     {
      "id": "00-0036309",
      "name": "Darnell Mooney",
      "team": "NYG",
-     "prob": 11.7
+     "prob": 11.7,
+     "scored": false
     },
     {
      "id": "00-0035021",
      "name": "Ashton Dulin",
      "team": "IND",
-     "prob": 6.7
+     "prob": 6.7,
+     "scored": false
     },
     {
      "id": "00-0041132",
      "name": "Deion Burks",
      "team": "IND",
-     "prob": 3.6
+     "prob": 3.6,
+     "scored": false
     },
     {
      "id": "00-0040179",
      "name": "DJ Giddens",
      "team": "IND",
-     "prob": 2.7
+     "prob": 2.7,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "34-30",
+   "close_mkt": 67.8
   },
   "2026_12_NYJ_MIA": {
    "season": 2026,
@@ -3956,75 +4001,90 @@
      "id": "00-0038120",
      "name": "Breece Hall",
      "team": "NYJ",
-     "prob": 36.8
+     "prob": 36.8,
+     "scored": false
     },
     {
      "id": "00-0037740",
      "name": "Garrett Wilson",
      "team": "NYJ",
-     "prob": 36.6
+     "prob": 36.6,
+     "scored": false
     },
     {
      "id": "00-0039794",
      "name": "Braelon Allen",
      "team": "NYJ",
-     "prob": 34.8
+     "prob": 34.8,
+     "scored": false
     },
     {
      "id": "00-0040198",
      "name": "Ollie Gordon II",
      "team": "MIA",
-     "prob": 33.8
+     "prob": 33.8,
+     "scored": false
     },
     {
      "id": "00-0039890",
      "name": "Adonai Mitchell",
      "team": "NYJ",
-     "prob": 24.8
+     "prob": 24.8,
+     "scored": true
     },
     {
      "id": "00-0040736",
      "name": "Mason Taylor",
      "team": "NYJ",
-     "prob": 21.1
+     "prob": 21.1,
+     "scored": false
     },
     {
      "id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
-     "prob": 20.6
+     "prob": 20.6,
+     "scored": false
     },
     {
      "id": "00-0039880",
      "name": "Malik Washington",
      "team": "MIA",
-     "prob": 19.2
+     "prob": 19.2,
+     "scored": false
     },
     {
      "id": "00-0041032",
      "name": "Kenyon Sadiq",
      "team": "NYJ",
-     "prob": 15.1
+     "prob": 15.1,
+     "scored": false
     },
     {
      "id": "00-0040014",
      "name": "Kyle McCord",
      "team": "MIA",
-     "prob": 12.8
+     "prob": 12.8,
+     "scored": false
     },
     {
      "id": "00-0037252",
      "name": "Greg Dulcich",
      "team": "MIA",
-     "prob": 10.0
+     "prob": 10.0,
+     "scored": true
     },
     {
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 8.5
+     "prob": 8.5,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "23-12",
+   "close_mkt": 73.2
   },
   "2026_12_ATL_MIN": {
    "season": 2026,
@@ -4046,75 +4106,90 @@
      "id": "00-0038542",
      "name": "Bijan Robinson",
      "team": "ATL",
-     "prob": 40.0
+     "prob": 40.0,
+     "scored": true
     },
     {
      "id": "00-0036322",
      "name": "Justin Jefferson",
      "team": "MIN",
-     "prob": 38.5
+     "prob": 38.5,
+     "scored": false
     },
     {
      "id": "00-0033293",
      "name": "Aaron Jones",
      "team": "MIN",
-     "prob": 35.3
+     "prob": 35.3,
+     "scored": true
     },
     {
      "id": "00-0035229",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": true
     },
     {
      "id": "00-0037525",
      "name": "Jordan Mason",
      "team": "MIN",
-     "prob": 21.9
+     "prob": 21.9,
+     "scored": true
     },
     {
      "id": "00-0037238",
      "name": "Drake London",
      "team": "ATL",
-     "prob": 21.6
+     "prob": 21.6,
+     "scored": false
     },
     {
      "id": "00-0029604",
      "name": "Kirk Cousins",
      "team": "MIN",
-     "prob": 20.5
+     "prob": 20.5,
+     "scored": false
     },
     {
      "id": "00-0036970",
      "name": "Kyle Pitts",
      "team": "ATL",
-     "prob": 18.4
+     "prob": 18.4,
+     "scored": false
     },
     {
      "id": "00-0036259",
      "name": "Jauan Jennings",
      "team": "MIN",
-     "prob": 18.2
+     "prob": 18.2,
+     "scored": false
     },
     {
      "id": "00-0036429",
      "name": "Charlie Woerner",
      "team": "ATL",
-     "prob": 12.1
+     "prob": 12.1,
+     "scored": false
     },
     {
      "id": "00-0035208",
      "name": "Olamide Zaccheaus",
      "team": "ATL",
-     "prob": 8.8
+     "prob": 8.8,
+     "scored": false
     },
     {
      "id": "00-0036463",
      "name": "Chris Blair",
      "team": "ATL",
-     "prob": 6.5
+     "prob": 6.5,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "14-28",
+   "close_mkt": 73.9
   },
   "2026_12_TEN_JAX": {
    "season": 2026,
@@ -4136,75 +4211,90 @@
      "id": "00-0038611",
      "name": "Chris Rodriguez Jr.",
      "team": "JAX",
-     "prob": 45.6
+     "prob": 45.6,
+     "scored": true
     },
     {
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 38.5
+     "prob": 38.5,
+     "scored": false
     },
     {
      "id": "00-0035261",
      "name": "Tony Pollard",
      "team": "TEN",
-     "prob": 36.0
+     "prob": 36.0,
+     "scored": false
     },
     {
      "id": "00-0038935",
      "name": "Brenton Strange",
      "team": "JAX",
-     "prob": 31.9
+     "prob": 31.9,
+     "scored": false
     },
     {
      "id": "00-0039893",
      "name": "Brian Thomas Jr.",
      "team": "JAX",
-     "prob": 28.5
+     "prob": 28.5,
+     "scored": false
     },
     {
      "id": "00-0041503",
      "name": "Nate Boerkircher",
      "team": "JAX",
-     "prob": 23.6
+     "prob": 23.6,
+     "scored": false
     },
     {
      "id": "00-0041100",
      "name": "Josh Cameron",
      "team": "JAX",
-     "prob": 20.6
+     "prob": 20.6,
+     "scored": false
     },
     {
      "id": "00-0041438",
      "name": "Carnell Tate",
      "team": "TEN",
-     "prob": 20.0
+     "prob": 20.0,
+     "scored": false
     },
     {
      "id": "00-0040676",
      "name": "Cam Ward",
      "team": "TEN",
-     "prob": 18.2
+     "prob": 18.2,
+     "scored": true
     },
     {
      "id": "00-0040170",
      "name": "Elic Ayomanor",
      "team": "TEN",
-     "prob": 14.1
+     "prob": 14.1,
+     "scored": true
     },
     {
      "id": "00-0040705",
      "name": "Chimere Dike",
      "team": "TEN",
-     "prob": 11.0
+     "prob": 11.0,
+     "scored": false
     },
     {
      "id": "00-0034837",
      "name": "Calvin Ridley",
      "team": "TEN",
-     "prob": 10.0
+     "prob": 10.0,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "20-37",
+   "close_mkt": 89.1
   },
   "2026_12_NE_LAC": {
    "season": 2026,
@@ -4490,8 +4580,8 @@
     "price": 1.4,
     "book": "Betclic (FR)"
    },
-   "close_prob": 69.6,
-   "closed_at": "2026-11-29T16:52+00:00",
+   "close_prob": 70.6,
+   "closed_at": "2026-11-30T00:05+00:00",
    "scorers": [
     {
      "id": "00-0040784",
@@ -4580,8 +4670,8 @@
     "price": 1.6,
     "book": "Betclic (FR)"
    },
-   "close_prob": 60.9,
-   "closed_at": "2026-11-29T16:52+00:00",
+   "close_prob": 61.2,
+   "closed_at": "2026-11-30T00:05+00:00",
    "scorers": [
     {
      "id": "00-0036555",
