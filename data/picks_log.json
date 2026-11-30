@@ -4316,73 +4316,85 @@
      "id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "team": "NE",
-     "prob": 31.3
+     "prob": 31.3,
+     "scored": true
     },
     {
      "id": "00-0040666",
      "name": "Omarion Hampton",
      "team": "LAC",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": true
     },
     {
      "id": "00-0033555",
      "name": "Mack Hollins",
      "team": "NE",
-     "prob": 22.0
+     "prob": 22.0,
+     "scored": true
     },
     {
      "id": "00-0039915",
      "name": "Ladd McConkey",
      "team": "LAC",
-     "prob": 20.0
+     "prob": 20.0,
+     "scored": false
     },
     {
      "id": "00-0038621",
      "name": "DeMario Douglas",
      "team": "NE",
-     "prob": 17.1
+     "prob": 17.1,
+     "scored": false
     },
     {
      "id": "00-0041395",
      "name": "Eli Raridon",
      "team": "NE",
-     "prob": 15.5
+     "prob": 15.5,
+     "scored": false
     },
     {
      "id": "00-0038544",
      "name": "Quentin Johnston",
      "team": "LAC",
-     "prob": 14.6
+     "prob": 14.6,
+     "scored": false
     },
     {
      "id": "00-0033090",
      "name": "Hunter Henry",
      "team": "NE",
-     "prob": 14.0
+     "prob": 14.0,
+     "scored": false
     },
     {
      "id": "00-0040563",
      "name": "Efton Chism III",
      "team": "NE",
-     "prob": 13.6
+     "prob": 13.6,
+     "scored": false
     },
     {
      "id": "00-0039391",
      "name": "Kimani Vidal",
      "team": "LAC",
-     "prob": 13.5
+     "prob": 13.5,
+     "scored": false
     },
     {
      "id": "00-0040727",
      "name": "Tre Harris",
      "team": "LAC",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": false
     },
     {
      "id": "00-0040189",
      "name": "Oronde Gadsden II",
      "team": "LAC",
-     "prob": 7.1
+     "prob": 7.1,
+     "scored": false
     }
    ],
    "result": "D",
@@ -4406,73 +4418,85 @@
      "id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 33.3
+     "prob": 33.3,
+     "scored": true
     },
     {
      "id": "00-0031588",
      "name": "Stefon Diggs",
      "team": "WAS",
-     "prob": 32.0
+     "prob": 32.0,
+     "scored": false
     },
     {
      "id": "00-0037744",
      "name": "Trey McBride",
      "team": "ARI",
-     "prob": 30.8
+     "prob": 30.8,
+     "scored": true
     },
     {
      "id": "00-0037256",
      "name": "Rachaad White",
      "team": "WAS",
-     "prob": 30.0
+     "prob": 30.0,
+     "scored": false
     },
     {
      "id": "00-0037263",
      "name": "Tyler Allgeier",
      "team": "ARI",
-     "prob": 27.2
+     "prob": 27.2,
+     "scored": true
     },
     {
      "id": "00-0041040",
      "name": "Antonio Williams",
      "team": "WAS",
-     "prob": 26.1
+     "prob": 26.1,
+     "scored": false
     },
     {
      "id": "00-0039910",
      "name": "Jayden Daniels",
      "team": "WAS",
-     "prob": 18.4
+     "prob": 18.4,
+     "scored": false
     },
     {
      "id": "00-0037742",
      "name": "Treylon Burks",
      "team": "WAS",
-     "prob": 17.9
+     "prob": 17.9,
+     "scored": false
     },
     {
      "id": "00-0037157",
      "name": "Bam Knight",
      "team": "ARI",
-     "prob": 14.6
+     "prob": 14.6,
+     "scored": false
     },
     {
      "id": "00-0036646",
      "name": "Simi Fehoko",
      "team": "ARI",
-     "prob": 13.6
+     "prob": 13.6,
+     "scored": false
     },
     {
      "id": "00-0037277",
      "name": "Teagan Quitoriano",
      "team": "ARI",
-     "prob": 8.7
+     "prob": 8.7,
+     "scored": false
     },
     {
      "id": "00-0039041",
      "name": "Elijah Higgins",
      "team": "ARI",
-     "prob": 8.2
+     "prob": 8.2,
+     "scored": false
     }
    ],
    "result": "V",
@@ -4499,73 +4523,85 @@
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 46.4
+     "prob": 46.4,
+     "scored": true
     },
     {
      "id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
-     "prob": 36.2
+     "prob": 36.2,
+     "scored": true
     },
     {
      "id": "00-0039793",
      "name": "AJ Barner",
      "team": "SEA",
-     "prob": 31.8
+     "prob": 31.8,
+     "scored": false
     },
     {
      "id": "00-0038797",
      "name": "Emanuel Wilson",
      "team": "SEA",
-     "prob": 29.1
+     "prob": 29.1,
+     "scored": false
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 27.8
+     "prob": 27.8,
+     "scored": true
     },
     {
      "id": "00-0039165",
      "name": "Zach Charbonnet",
      "team": "SEA",
-     "prob": 27.2
+     "prob": 27.2,
+     "scored": false
     },
     {
      "id": "00-0033908",
      "name": "Cooper Kupp",
      "team": "SEA",
-     "prob": 23.6
+     "prob": 23.6,
+     "scored": true
     },
     {
      "id": "00-0035719",
      "name": "Deebo Samuel Sr.",
      "team": "SF",
-     "prob": 18.1
+     "prob": 18.1,
+     "scored": false
     },
     {
      "id": "00-0041512",
      "name": "Jadarian Price",
      "team": "SEA",
-     "prob": 16.8
+     "prob": 16.8,
+     "scored": false
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": false
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": false
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 12.3
+     "prob": 12.3,
+     "scored": false
     }
    ],
    "wind_total": {
@@ -4597,75 +4633,90 @@
      "id": "00-0040784",
      "name": "Quinshon Judkins",
      "team": "CLE",
-     "prob": 38.2
+     "prob": 38.2,
+     "scored": false
     },
     {
      "id": "00-0040122",
      "name": "Ashton Jeanty",
      "team": "LV",
-     "prob": 29.5
+     "prob": 29.5,
+     "scored": false
     },
     {
      "id": "00-0040663",
      "name": "Harold Fannin Jr.",
      "team": "CLE",
-     "prob": 29.3
+     "prob": 29.3,
+     "scored": false
     },
     {
      "id": "00-0041547",
      "name": "KC Concepcion",
      "team": "CLE",
-     "prob": 26.5
+     "prob": 26.5,
+     "scored": false
     },
     {
      "id": "00-0041037",
      "name": "Denzel Boston",
      "team": "CLE",
-     "prob": 23.2
+     "prob": 23.2,
+     "scored": false
     },
     {
      "id": "00-0040162",
      "name": "Dylan Sampson",
      "team": "CLE",
-     "prob": 17.1
+     "prob": 17.1,
+     "scored": false
     },
     {
      "id": "00-0033537",
      "name": "Deshaun Watson",
      "team": "CLE",
-     "prob": 16.8
+     "prob": 16.8,
+     "scored": false
     },
     {
      "id": "00-0038563",
      "name": "Tre Tucker",
      "team": "LV",
-     "prob": 15.3
+     "prob": 15.3,
+     "scored": false
     },
     {
      "id": "00-0037291",
      "name": "Jalen Nailor",
      "team": "LV",
-     "prob": 14.1
+     "prob": 14.1,
+     "scored": false
     },
     {
      "id": "00-0039338",
      "name": "Brock Bowers",
      "team": "LV",
-     "prob": 12.7
+     "prob": 12.7,
+     "scored": false
     },
     {
      "id": "00-0040729",
      "name": "Jack Bech",
      "team": "LV",
-     "prob": 12.4
+     "prob": 12.4,
+     "scored": false
     },
     {
      "id": "00-0040878",
      "name": "Mike Washington Jr.",
      "team": "LV",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "16-13",
+   "close_mkt": 71.6
   },
   "2026_12_CAR_TB": {
    "season": 2026,
@@ -4681,7 +4732,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 61.2,
-   "closed_at": "2026-11-30T01:13+00:00",
+   "closed_at": "2026-11-30T16:54+00:00",
    "scorers": [
     {
      "id": "00-0036555",
