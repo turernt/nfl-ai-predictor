@@ -4738,73 +4738,1356 @@
      "id": "00-0036555",
      "name": "Chuba Hubbard",
      "team": "CAR",
-     "prob": 54.2
+     "prob": 54.2,
+     "scored": true
     },
     {
      "id": "00-0039361",
      "name": "Bucky Irving",
      "team": "TB",
-     "prob": 53.0
+     "prob": 53.0,
+     "scored": true
     },
     {
      "id": "00-0040124",
      "name": "Tetairoa McMillan",
      "team": "CAR",
-     "prob": 29.6
+     "prob": 29.6,
+     "scored": false
     },
     {
      "id": "00-0040129",
      "name": "Emeka Egbuka",
      "team": "TB",
-     "prob": 26.8
+     "prob": 26.8,
+     "scored": true
     },
     {
      "id": "00-0039491",
      "name": "Jalen Coker",
      "team": "CAR",
-     "prob": 26.2
+     "prob": 26.2,
+     "scored": true
     },
     {
      "id": "00-0038129",
      "name": "Cade Otton",
      "team": "TB",
-     "prob": 24.4
+     "prob": 24.4,
+     "scored": false
     },
     {
      "id": "00-0036919",
      "name": "Kenny Gainwell",
      "team": "TB",
-     "prob": 22.3
+     "prob": 22.3,
+     "scored": false
     },
     {
      "id": "00-0041048",
      "name": "Ted Hurst III",
      "team": "TB",
-     "prob": 20.7
+     "prob": 20.7,
+     "scored": false
     },
     {
      "id": "00-0037005",
      "name": "Tommy Tremble",
      "team": "CAR",
-     "prob": 19.4
+     "prob": 19.4,
+     "scored": false
     },
     {
      "id": "00-0033921",
      "name": "Chris Godwin Jr.",
      "team": "TB",
-     "prob": 18.5
+     "prob": 18.5,
+     "scored": false
     },
     {
      "id": "00-0031610",
      "name": "Darren Waller",
      "team": "CAR",
-     "prob": 13.4
+     "prob": 13.4,
+     "scored": false
     },
     {
      "id": "00-0040187",
      "name": "Mitchell Evans",
      "team": "CAR",
-     "prob": 9.6
+     "prob": 9.6,
+     "scored": true
+    }
+   ],
+   "result": "D",
+   "score": "38-20",
+   "close_mkt": 63.5
+  },
+  "2026_13_KC_LA": {
+   "season": 2026,
+   "week": 13,
+   "home": "LA",
+   "away": "KC",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "KC",
+   "pick_home": false,
+   "open_prob": 55.5,
+   "open_fr": {
+    "price": 1.68,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 55.5,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0038134",
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "prob": 53.0
+    },
+    {
+     "id": "00-0041013",
+     "name": "Emmett Johnson",
+     "team": "KC",
+     "prob": 43.5
+    },
+    {
+     "id": "00-0039738",
+     "name": "Blake Corum",
+     "team": "LA",
+     "prob": 39.0
+    },
+    {
+     "id": "00-0037840",
+     "name": "Kyren Williams",
+     "team": "LA",
+     "prob": 39.0
+    },
+    {
+     "id": "00-0030506",
+     "name": "Travis Kelce",
+     "team": "KC",
+     "prob": 24.7
+    },
+    {
+     "id": "00-0039894",
+     "name": "Xavier Worthy",
+     "team": "KC",
+     "prob": 23.5
+    },
+    {
+     "id": "00-0039067",
+     "name": "Rashee Rice",
+     "team": "KC",
+     "prob": 21.1
+    },
+    {
+     "id": "00-0036244",
+     "name": "Colby Parkinson",
+     "team": "LA",
+     "prob": 18.5
+    },
+    {
+     "id": "00-0033110",
+     "name": "Tyler Higbee",
+     "team": "LA",
+     "prob": 16.3
+    },
+    {
+     "id": "00-0038997",
+     "name": "Josh Downs",
+     "team": "KC",
+     "prob": 15.1
+    },
+    {
+     "id": "00-0040590",
+     "name": "Konata Mumpfield",
+     "team": "LA",
+     "prob": 12.6
+    },
+    {
+     "id": "00-0039074",
+     "name": "Davis Allen",
+     "team": "LA",
+     "prob": 12.4
+    }
+   ]
+  },
+  "2026_13_DET_ATL": {
+   "season": 2026,
+   "week": 13,
+   "home": "ATL",
+   "away": "DET",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "DET",
+   "pick_home": false,
+   "open_prob": 68.8,
+   "open_fr": {
+    "price": 1.4,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 68.8,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0039139",
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "prob": 70.3
+    },
+    {
+     "id": "00-0038542",
+     "name": "Bijan Robinson",
+     "team": "ATL",
+     "prob": 54.6
+    },
+    {
+     "id": "00-0037240",
+     "name": "Jameson Williams",
+     "team": "DET",
+     "prob": 42.8
+    },
+    {
+     "id": "00-0036963",
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "prob": 42.3
+    },
+    {
+     "id": "00-0039065",
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "prob": 38.1
+    },
+    {
+     "id": "00-0037238",
+     "name": "Drake London",
+     "team": "ATL",
+     "prob": 27.9
+    },
+    {
+     "id": "00-0036970",
+     "name": "Kyle Pitts",
+     "team": "ATL",
+     "prob": 25.2
+    },
+    {
+     "id": "00-0039917",
+     "name": "Michael Penix Jr.",
+     "team": "ATL",
+     "prob": 24.1
+    },
+    {
+     "id": "00-0040669",
+     "name": "Isaac TeSlaa",
+     "team": "DET",
+     "prob": 22.9
+    },
+    {
+     "id": "00-0037741",
+     "name": "Jahan Dotson",
+     "team": "ATL",
+     "prob": 21.5
+    },
+    {
+     "id": "00-0036429",
+     "name": "Charlie Woerner",
+     "team": "ATL",
+     "prob": 18.5
+    },
+    {
+     "id": "00-0033106",
+     "name": "Jared Goff",
+     "team": "DET",
+     "prob": 12.9
+    }
+   ]
+  },
+  "2026_13_JAX_CHI": {
+   "season": 2026,
+   "week": 13,
+   "home": "CHI",
+   "away": "JAX",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "CHI",
+   "pick_home": true,
+   "open_prob": 63.8,
+   "open_fr": {
+    "price": 1.48,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 63.8,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0036275",
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "prob": 51.7
+    },
+    {
+     "id": "00-0039919",
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "prob": 39.8
+    },
+    {
+     "id": "00-0040236",
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "prob": 37.4
+    },
+    {
+     "id": "00-0040719",
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "prob": 36.0
+    },
+    {
+     "id": "00-0038611",
+     "name": "Chris Rodriguez Jr.",
+     "team": "JAX",
+     "prob": 30.7
+    },
+    {
+     "id": "00-0038606",
+     "name": "Parker Washington",
+     "team": "JAX",
+     "prob": 30.2
+    },
+    {
+     "id": "00-0040735",
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "prob": 26.7
+    },
+    {
+     "id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "prob": 26.4
+    },
+    {
+     "id": "00-0040126",
+     "name": "Colston Loveland",
+     "team": "CHI",
+     "prob": 23.5
+    },
+    {
+     "id": "00-0038935",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "prob": 17.3
+    },
+    {
+     "id": "00-0039893",
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "prob": 17.0
+    },
+    {
+     "id": "00-0032464",
+     "name": "Kalif Raymond",
+     "team": "CHI",
+     "prob": 15.9
+    }
+   ]
+  },
+  "2026_13_CIN_CLE": {
+   "season": 2026,
+   "week": 13,
+   "home": "CLE",
+   "away": "CIN",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "CIN",
+   "pick_home": false,
+   "open_prob": 76.1,
+   "open_fr": {
+    "price": 1.25,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 76.1,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0038597",
+     "name": "Chase Brown",
+     "team": "CIN",
+     "prob": 42.5
+    },
+    {
+     "id": "00-0036900",
+     "name": "Ja'Marr Chase",
+     "team": "CIN",
+     "prob": 38.7
+    },
+    {
+     "id": "00-0036410",
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "prob": 36.7
+    },
+    {
+     "id": "00-0033526",
+     "name": "Samaje Perine",
+     "team": "CIN",
+     "prob": 30.7
+    },
+    {
+     "id": "00-0040784",
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "prob": 26.6
+    },
+    {
+     "id": "00-0041037",
+     "name": "Denzel Boston",
+     "team": "CLE",
+     "prob": 24.9
+    },
+    {
+     "id": "00-0036442",
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "prob": 23.1
+    },
+    {
+     "id": "00-0041069",
+     "name": "Colbie Young",
+     "team": "CIN",
+     "prob": 22.9
+    },
+    {
+     "id": "00-0040663",
+     "name": "Harold Fannin Jr.",
+     "team": "CLE",
+     "prob": 22.2
+    },
+    {
+     "id": "00-0041547",
+     "name": "KC Concepcion",
+     "team": "CLE",
+     "prob": 20.8
+    },
+    {
+     "id": "00-0036407",
+     "name": "Jerry Jeudy",
+     "team": "CLE",
+     "prob": 16.2
+    },
+    {
+     "id": "00-0033537",
+     "name": "Deshaun Watson",
+     "team": "CLE",
+     "prob": 13.8
+    }
+   ]
+  },
+  "2026_13_GB_NO": {
+   "season": 2026,
+   "week": 13,
+   "home": "NO",
+   "away": "GB",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "GB",
+   "pick_home": false,
+   "open_prob": 74.3,
+   "open_fr": {
+    "price": 1.28,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 74.3,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0035700",
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "prob": 41.2
+    },
+    {
+     "id": "00-0040667",
+     "name": "Matthew Golden",
+     "team": "GB",
+     "prob": 39.3
+    },
+    {
+     "id": "00-0038124",
+     "name": "Christian Watson",
+     "team": "GB",
+     "prob": 32.9
+    },
+    {
+     "id": "00-0038996",
+     "name": "Tucker Kraft",
+     "team": "GB",
+     "prob": 32.7
+    },
+    {
+     "id": "00-0039424",
+     "name": "Devaughn Vele",
+     "team": "NO",
+     "prob": 32.7
+    },
+    {
+     "id": "00-0036973",
+     "name": "Travis Etienne",
+     "team": "NO",
+     "prob": 24.0
+    },
+    {
+     "id": "00-0037239",
+     "name": "Chris Olave",
+     "team": "NO",
+     "prob": 22.0
+    },
+    {
+     "id": "00-0040142",
+     "name": "Kaleb Johnson",
+     "team": "GB",
+     "prob": 21.8
+    },
+    {
+     "id": "00-0033906",
+     "name": "Alvin Kamara",
+     "team": "NO",
+     "prob": 19.4
+    },
+    {
+     "id": "00-0039373",
+     "name": "Audric Estime",
+     "team": "NO",
+     "prob": 19.2
+    },
+    {
+     "id": "00-0039811",
+     "name": "MarShawn Lloyd",
+     "team": "GB",
+     "prob": 18.3
+    },
+    {
+     "id": "00-0040743",
+     "name": "Tyler Shough",
+     "team": "NO",
+     "prob": 16.0
+    }
+   ]
+  },
+  "2026_13_SF_NYG": {
+   "season": 2026,
+   "week": 13,
+   "home": "NYG",
+   "away": "SF",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "SF",
+   "pick_home": false,
+   "open_prob": 71.0,
+   "open_fr": {
+    "price": 1.38,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 71.0,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0033280",
+     "name": "Christian McCaffrey",
+     "team": "SF",
+     "prob": 60.6
+    },
+    {
+     "id": "00-0033288",
+     "name": "George Kittle",
+     "team": "SF",
+     "prob": 38.6
+    },
+    {
+     "id": "00-0040715",
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "prob": 35.0
+    },
+    {
+     "id": "00-0037838",
+     "name": "Isaiah Likely",
+     "team": "NYG",
+     "prob": 27.0
+    },
+    {
+     "id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "prob": 24.8
+    },
+    {
+     "id": "00-0039337",
+     "name": "Malik Nabers",
+     "team": "NYG",
+     "prob": 24.8
+    },
+    {
+     "id": "00-0031408",
+     "name": "Mike Evans",
+     "team": "SF",
+     "prob": 23.6
+    },
+    {
+     "id": "00-0029892",
+     "name": "Kyle Juszczyk",
+     "team": "SF",
+     "prob": 22.4
+    },
+    {
+     "id": "00-0041042",
+     "name": "Malachi Fields",
+     "team": "NYG",
+     "prob": 21.7
+    },
+    {
+     "id": "00-0041052",
+     "name": "Kaelon Black",
+     "team": "SF",
+     "prob": 21.2
+    },
+    {
+     "id": "00-0035250",
+     "name": "Devin Singletary",
+     "team": "NYG",
+     "prob": 17.1
+    },
+    {
+     "id": "00-0036309",
+     "name": "Darnell Mooney",
+     "team": "NYG",
+     "prob": 8.0
+    }
+   ]
+  },
+  "2026_13_LAC_TB": {
+   "season": 2026,
+   "week": 13,
+   "home": "TB",
+   "away": "LAC",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "TB",
+   "pick_home": true,
+   "open_prob": 75.5,
+   "open_fr": {
+    "price": 1.17,
+    "book": "PMU (FR)"
+   },
+   "close_prob": 75.5,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0039361",
+     "name": "Bucky Irving",
+     "team": "TB",
+     "prob": 55.3
+    },
+    {
+     "id": "00-0040129",
+     "name": "Emeka Egbuka",
+     "team": "TB",
+     "prob": 30.7
+    },
+    {
+     "id": "00-0040666",
+     "name": "Omarion Hampton",
+     "team": "LAC",
+     "prob": 28.7
+    },
+    {
+     "id": "00-0038129",
+     "name": "Cade Otton",
+     "team": "TB",
+     "prob": 23.6
+    },
+    {
+     "id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "prob": 21.9
+    },
+    {
+     "id": "00-0036919",
+     "name": "Kenny Gainwell",
+     "team": "TB",
+     "prob": 21.6
+    },
+    {
+     "id": "00-0041048",
+     "name": "Ted Hurst III",
+     "team": "TB",
+     "prob": 19.4
+    },
+    {
+     "id": "00-0039915",
+     "name": "Ladd McConkey",
+     "team": "LAC",
+     "prob": 19.3
+    },
+    {
+     "id": "00-0036355",
+     "name": "Justin Herbert",
+     "team": "LAC",
+     "prob": 14.5
+    },
+    {
+     "id": "00-0038544",
+     "name": "Quentin Johnston",
+     "team": "LAC",
+     "prob": 13.2
+    },
+    {
+     "id": "00-0039391",
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "prob": 11.5
+    },
+    {
+     "id": "00-0040727",
+     "name": "Tre Harris",
+     "team": "LAC",
+     "prob": 11.1
+    }
+   ]
+  },
+  "2026_13_WAS_TEN": {
+   "season": 2026,
+   "week": 13,
+   "home": "TEN",
+   "away": "WAS",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "WAS",
+   "pick_home": false,
+   "open_prob": 69.9,
+   "open_fr": {
+    "price": 1.38,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 69.9,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0035261",
+     "name": "Tony Pollard",
+     "team": "TEN",
+     "prob": 48.3
+    },
+    {
+     "id": "00-0040242",
+     "name": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "prob": 43.6
+    },
+    {
+     "id": "00-0031588",
+     "name": "Stefon Diggs",
+     "team": "WAS",
+     "prob": 33.0
+    },
+    {
+     "id": "00-0037256",
+     "name": "Rachaad White",
+     "team": "WAS",
+     "prob": 29.9
+    },
+    {
+     "id": "00-0041040",
+     "name": "Antonio Williams",
+     "team": "WAS",
+     "prob": 26.9
+    },
+    {
+     "id": "00-0040676",
+     "name": "Cam Ward",
+     "team": "TEN",
+     "prob": 24.2
+    },
+    {
+     "id": "00-0041438",
+     "name": "Carnell Tate",
+     "team": "TEN",
+     "prob": 22.4
+    },
+    {
+     "id": "00-0040170",
+     "name": "Elic Ayomanor",
+     "team": "TEN",
+     "prob": 21.8
+    },
+    {
+     "id": "00-0040705",
+     "name": "Chimere Dike",
+     "team": "TEN",
+     "prob": 20.1
+    },
+    {
+     "id": "00-0037742",
+     "name": "Treylon Burks",
+     "team": "WAS",
+     "prob": 19.7
+    },
+    {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "team": "WAS",
+     "prob": 19.6
+    },
+    {
+     "id": "00-0040584",
+     "name": "Gunnar Helm",
+     "team": "TEN",
+     "prob": 13.0
+    }
+   ],
+   "wind_total": {
+    "line": 48.5,
+    "wind": 21
+   }
+  },
+  "2026_13_PHI_ARI": {
+   "season": 2026,
+   "week": 13,
+   "home": "ARI",
+   "away": "PHI",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "PHI",
+   "pick_home": false,
+   "open_prob": 67.2,
+   "open_fr": {
+    "price": 1.4,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 67.2,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0037744",
+     "name": "Trey McBride",
+     "team": "ARI",
+     "prob": 30.8
+    },
+    {
+     "id": "00-0034844",
+     "name": "Saquon Barkley",
+     "team": "PHI",
+     "prob": 30.3
+    },
+    {
+     "id": "00-0037263",
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "prob": 29.6
+    },
+    {
+     "id": "00-0036912",
+     "name": "DeVonta Smith",
+     "team": "PHI",
+     "prob": 28.6
+    },
+    {
+     "id": "00-0040867",
+     "name": "Makai Lemon",
+     "team": "PHI",
+     "prob": 26.4
+    },
+    {
+     "id": "00-0040024",
+     "name": "Darius Cooper",
+     "team": "PHI",
+     "prob": 22.7
+    },
+    {
+     "id": "00-0039746",
+     "name": "Will Shipley",
+     "team": "PHI",
+     "prob": 21.9
+    },
+    {
+     "id": "00-0039398",
+     "name": "Joe Milton III",
+     "team": "PHI",
+     "prob": 16.2
+    },
+    {
+     "id": "00-0036646",
+     "name": "Simi Fehoko",
+     "team": "ARI",
+     "prob": 13.9
+    },
+    {
+     "id": "00-0037157",
+     "name": "Bam Knight",
+     "team": "ARI",
+     "prob": 11.9
+    },
+    {
+     "id": "00-0039041",
+     "name": "Elijah Higgins",
+     "team": "ARI",
+     "prob": 10.0
+    },
+    {
+     "id": "00-0037277",
+     "name": "Teagan Quitoriano",
+     "team": "ARI",
+     "prob": 7.7
+    }
+   ]
+  },
+  "2026_13_MIA_DEN": {
+   "season": 2026,
+   "week": 13,
+   "home": "DEN",
+   "away": "MIA",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "DEN",
+   "pick_home": true,
+   "open_prob": 90.9,
+   "open_fr": {
+    "price": 1.04,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 90.9,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0041496",
+     "name": "Jonah Coleman",
+     "team": "DEN",
+     "prob": 59.5
+    },
+    {
+     "id": "00-0034348",
+     "name": "Courtland Sutton",
+     "team": "DEN",
+     "prob": 30.1
+    },
+    {
+     "id": "00-0039732",
+     "name": "Bo Nix",
+     "team": "DEN",
+     "prob": 21.6
+    },
+    {
+     "id": "00-0040134",
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "prob": 21.2
+    },
+    {
+     "id": "00-0036613",
+     "name": "Jaylen Waddle",
+     "team": "DEN",
+     "prob": 20.4
+    },
+    {
+     "id": "00-0036422",
+     "name": "Adam Trautman",
+     "team": "DEN",
+     "prob": 18.4
+    },
+    {
+     "id": "00-0040198",
+     "name": "Ollie Gordon II",
+     "team": "MIA",
+     "prob": 16.9
+    },
+    {
+     "id": "00-0041523",
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "prob": 11.4
+    },
+    {
+     "id": "00-0037252",
+     "name": "Greg Dulcich",
+     "team": "MIA",
+     "prob": 7.5
+    },
+    {
+     "id": "00-0039880",
+     "name": "Malik Washington",
+     "team": "MIA",
+     "prob": 6.3
+    },
+    {
+     "id": "00-0040014",
+     "name": "Kyle McCord",
+     "team": "MIA",
+     "prob": 5.8
+    },
+    {
+     "id": "00-0041529",
+     "name": "Kevin Coleman Jr.",
+     "team": "MIA",
+     "prob": 5.6
+    }
+   ]
+  },
+  "2026_13_CAR_MIN": {
+   "season": 2026,
+   "week": 13,
+   "home": "MIN",
+   "away": "CAR",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "MIN",
+   "pick_home": true,
+   "open_prob": 72.8,
+   "open_fr": {
+    "price": 1.2,
+    "book": "PMU (FR)"
+   },
+   "close_prob": 72.8,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0036555",
+     "name": "Chuba Hubbard",
+     "team": "CAR",
+     "prob": 52.7
+    },
+    {
+     "id": "00-0033293",
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "prob": 40.9
+    },
+    {
+     "id": "00-0036322",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "prob": 37.9
+    },
+    {
+     "id": "00-0037525",
+     "name": "Jordan Mason",
+     "team": "MIN",
+     "prob": 32.9
+    },
+    {
+     "id": "00-0035229",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "prob": 29.2
+    },
+    {
+     "id": "00-0040124",
+     "name": "Tetairoa McMillan",
+     "team": "CAR",
+     "prob": 24.8
+    },
+    {
+     "id": "00-0039491",
+     "name": "Jalen Coker",
+     "team": "CAR",
+     "prob": 23.9
+    },
+    {
+     "id": "00-0038994",
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "prob": 22.0
+    },
+    {
+     "id": "00-0029604",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "prob": 19.9
+    },
+    {
+     "id": "00-0037005",
+     "name": "Tommy Tremble",
+     "team": "CAR",
+     "prob": 15.9
+    },
+    {
+     "id": "00-0031610",
+     "name": "Darren Waller",
+     "team": "CAR",
+     "prob": 10.6
+    },
+    {
+     "id": "00-0040187",
+     "name": "Mitchell Evans",
+     "team": "CAR",
+     "prob": 10.0
+    }
+   ]
+  },
+  "2026_13_BUF_NE": {
+   "season": 2026,
+   "week": 13,
+   "home": "NE",
+   "away": "BUF",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "BUF",
+   "pick_home": false,
+   "open_prob": 81.2,
+   "open_fr": {
+    "price": 1.17,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 81.2,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0037248",
+     "name": "James Cook",
+     "team": "BUF",
+     "prob": 54.8
+    },
+    {
+     "id": "00-0034857",
+     "name": "Josh Allen",
+     "team": "BUF",
+     "prob": 33.4
+    },
+    {
+     "id": "00-0036875",
+     "name": "Rhamondre Stevenson",
+     "team": "NE",
+     "prob": 32.5
+    },
+    {
+     "id": "00-0034827",
+     "name": "DJ Moore",
+     "team": "BUF",
+     "prob": 31.1
+    },
+    {
+     "id": "00-0037261",
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "prob": 21.5
+    },
+    {
+     "id": "00-0039901",
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "prob": 20.6
+    },
+    {
+     "id": "00-0035537",
+     "name": "Ty Johnson",
+     "team": "BUF",
+     "prob": 19.7
+    },
+    {
+     "id": "00-0033555",
+     "name": "Mack Hollins",
+     "team": "NE",
+     "prob": 18.4
+    },
+    {
+     "id": "00-0038621",
+     "name": "DeMario Douglas",
+     "team": "NE",
+     "prob": 11.5
+    },
+    {
+     "id": "00-0033090",
+     "name": "Hunter Henry",
+     "team": "NE",
+     "prob": 10.8
+    },
+    {
+     "id": "00-0041395",
+     "name": "Eli Raridon",
+     "team": "NE",
+     "prob": 10.2
+    },
+    {
+     "id": "00-0040563",
+     "name": "Efton Chism III",
+     "team": "NE",
+     "prob": 9.5
+    }
+   ]
+  },
+  "2026_13_HOU_PIT": {
+   "season": 2026,
+   "week": 13,
+   "home": "PIT",
+   "away": "HOU",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "HOU",
+   "pick_home": false,
+   "open_prob": 58.2,
+   "open_fr": {
+    "price": 1.6,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 58.2,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0036554",
+     "name": "Nico Collins",
+     "team": "HOU",
+     "prob": 29.7
+    },
+    {
+     "id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "prob": 29.2
+    },
+    {
+     "id": "00-0037228",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "prob": 28.5
+    },
+    {
+     "id": "00-0035685",
+     "name": "David Montgomery",
+     "team": "HOU",
+     "prob": 28.3
+    },
+    {
+     "id": "00-0035640",
+     "name": "DK Metcalf",
+     "team": "PIT",
+     "prob": 24.3
+    },
+    {
+     "id": "00-0038618",
+     "name": "Xavier Hutchinson",
+     "team": "HOU",
+     "prob": 23.5
+    },
+    {
+     "id": "00-0041489",
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "prob": 20.6
+    },
+    {
+     "id": "00-0034383",
+     "name": "Dalton Schultz",
+     "team": "HOU",
+     "prob": 19.3
+    },
+    {
+     "id": "00-0036894",
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "prob": 18.6
+    },
+    {
+     "id": "00-0039849",
+     "name": "Marvin Harrison Jr.",
+     "team": "HOU",
+     "prob": 17.1
+    },
+    {
+     "id": "00-0036139",
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "prob": 16.0
+    },
+    {
+     "id": "00-0038558",
+     "name": "Darnell Washington",
+     "team": "PIT",
+     "prob": 14.3
+    }
+   ],
+   "wind_total": {
+    "line": 40.5,
+    "wind": 22
+   }
+  },
+  "2026_13_DAL_SEA": {
+   "season": 2026,
+   "week": 13,
+   "home": "SEA",
+   "away": "DAL",
+   "published_at": "2026-12-01T06:06+00:00",
+   "pick": "SEA",
+   "pick_home": true,
+   "open_prob": 73.7,
+   "open_fr": {
+    "price": 1.3,
+    "book": "Betclic (FR)"
+   },
+   "close_prob": 73.7,
+   "closed_at": "2026-12-01T06:06+00:00",
+   "scorers": [
+    {
+     "id": "00-0036997",
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "prob": 54.4
+    },
+    {
+     "id": "00-0038543",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prob": 50.1
+    },
+    {
+     "id": "00-0039793",
+     "name": "AJ Barner",
+     "team": "SEA",
+     "prob": 44.2
+    },
+    {
+     "id": "00-0038797",
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "prob": 39.6
+    },
+    {
+     "id": "00-0036358",
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "prob": 38.6
+    },
+    {
+     "id": "00-0033908",
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "prob": 37.2
+    },
+    {
+     "id": "00-0039165",
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "prob": 36.7
+    },
+    {
+     "id": "00-0037247",
+     "name": "George Pickens",
+     "team": "DAL",
+     "prob": 31.4
+    },
+    {
+     "id": "00-0041512",
+     "name": "Jadarian Price",
+     "team": "SEA",
+     "prob": 25.0
+    },
+    {
+     "id": "00-0039410",
+     "name": "Ryan Flournoy",
+     "team": "DAL",
+     "prob": 23.6
+    },
+    {
+     "id": "00-0033077",
+     "name": "Dak Prescott",
+     "team": "DAL",
+     "prob": 20.3
+    },
+    {
+     "id": "00-0038041",
+     "name": "Jake Ferguson",
+     "team": "DAL",
+     "prob": 14.6
     }
    ]
   }
