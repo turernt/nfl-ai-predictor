@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:06:13+00:00",
+  "generated_at": "2026-12-01T10:55:35+00:00",
   "season": 2026,
   "week": 13,
   "week_label": "Semaine 13",
@@ -11832,7 +11832,7 @@
         "roof": "retractable",
         "temp_c": 22,
         "wind_kmh": 15,
-        "precip_prob": 16,
+        "precip_prob": 18,
         "windy": false
       },
       "round": null,
@@ -13087,7 +13087,7 @@
         "roof": "open",
         "temp_c": 9,
         "wind_kmh": 11,
-        "precip_prob": 35,
+        "precip_prob": 39,
         "windy": false
       },
       "round": null,
@@ -14009,7 +14009,7 @@
           "games": 4,
           "snap": 51,
           "xtd": 0.42,
-          "depth": "WR5",
+          "depth": "WR4",
           "form": [
             {
               "week": 2,
@@ -14267,7 +14267,7 @@
           "games": 10,
           "snap": 99,
           "xtd": 0.1,
-          "depth": "QB1",
+          "depth": "QB4",
           "form": [
             {
               "week": 6,
@@ -14332,15 +14332,15 @@
         "roof": "open",
         "temp_c": 11,
         "wind_kmh": 10,
-        "precip_prob": 10,
+        "precip_prob": 8,
         "windy": false
       },
       "round": null,
       "lineup": {
         "home": [
           {
-            "player_id": "00-0033537",
-            "name": "Deshaun Watson",
+            "player_id": "00-0040668",
+            "name": "Shedeur Sanders",
             "pos": "QB",
             "rank": 1,
             "status": null,
@@ -16792,7 +16792,7 @@
         "roof": "open",
         "temp_c": 11,
         "wind_kmh": 12,
-        "precip_prob": 0,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -18597,7 +18597,7 @@
           "games": 10,
           "snap": 37,
           "xtd": 0.29,
-          "depth": "RB2",
+          "depth": "RB3",
           "form": [
             {
               "week": 8,
@@ -19198,7 +19198,7 @@
         "roof": "open",
         "temp_c": 19,
         "wind_kmh": 21,
-        "precip_prob": 55,
+        "precip_prob": 59,
         "windy": true
       },
       "round": null,
@@ -19221,8 +19221,8 @@
             "available": true
           },
           {
-            "player_id": "00-0037594",
-            "name": "Julius Chestnut",
+            "player_id": "00-0040886",
+            "name": "Nicholas Singleton",
             "pos": "RB",
             "rank": 2,
             "status": null,
@@ -19279,8 +19279,8 @@
             "available": true
           },
           {
-            "player_id": "00-0037256",
-            "name": "Rachaad White",
+            "player_id": "00-0033699",
+            "name": "Austin Ekeler",
             "pos": "RB",
             "rank": 2,
             "status": null,
@@ -20450,8 +20450,8 @@
             "available": true
           },
           {
-            "player_id": "00-0033891",
-            "name": "Zay Jones",
+            "player_id": "00-0036331",
+            "name": "Devin Duvernay",
             "pos": "WR",
             "rank": 3,
             "status": null,
@@ -21317,7 +21317,7 @@
           "games": 8,
           "snap": 81,
           "xtd": 0.38,
-          "depth": "WR2",
+          "depth": "WR1",
           "form": [
             {
               "week": 8,
@@ -21451,7 +21451,7 @@
           "games": 11,
           "snap": 59,
           "xtd": 0.18,
-          "depth": "WR1",
+          "depth": "WR6",
           "form": [
             {
               "week": 8,
@@ -21565,7 +21565,7 @@
           "games": 10,
           "snap": 41,
           "xtd": 0.27,
-          "depth": "WR4",
+          "depth": "WR3",
           "form": [
             {
               "week": 8,
@@ -21630,7 +21630,7 @@
         "roof": "open",
         "temp_c": 1,
         "wind_kmh": 5,
-        "precip_prob": 21,
+        "precip_prob": 30,
         "windy": false
       },
       "round": null,
@@ -21719,24 +21719,24 @@
             "available": true
           },
           {
-            "player_id": "00-0039880",
-            "name": "Malik Washington",
+            "player_id": "00-0041523",
+            "name": "Caleb Douglas",
             "pos": "WR",
             "rank": 1,
             "status": null,
             "available": true
           },
           {
-            "player_id": "00-0041523",
-            "name": "Caleb Douglas",
+            "player_id": "00-0041525",
+            "name": "Chris Bell",
             "pos": "WR",
             "rank": 2,
             "status": null,
             "available": true
           },
           {
-            "player_id": "00-0041525",
-            "name": "Chris Bell",
+            "player_id": "00-0041529",
+            "name": "Kevin Coleman Jr.",
             "pos": "WR",
             "rank": 3,
             "status": null,
@@ -22824,8 +22824,8 @@
             "available": true
           },
           {
-            "player_id": "00-0036259",
-            "name": "Jauan Jennings",
+            "player_id": "00-0040154",
+            "name": "Tai Felton",
             "pos": "WR",
             "rank": 3,
             "status": null,
@@ -23967,7 +23967,7 @@
           "games": 9,
           "snap": 47,
           "xtd": 0.17,
-          "depth": "WR3",
+          "depth": "WR4",
           "form": [
             {
               "week": 6,
@@ -24032,7 +24032,7 @@
         "roof": "open",
         "temp_c": 6,
         "wind_kmh": 9,
-        "precip_prob": 4,
+        "precip_prob": 2,
         "windy": false
       },
       "round": null,
@@ -24079,8 +24079,8 @@
             "available": true
           },
           {
-            "player_id": "00-0040563",
-            "name": "Efton Chism III",
+            "player_id": "00-0040131",
+            "name": "Kyle Williams",
             "pos": "WR",
             "rank": 3,
             "status": null,
@@ -25088,7 +25088,7 @@
           "games": 8,
           "snap": 56,
           "xtd": 0.17,
-          "depth": "WR5",
+          "depth": "WR4",
           "form": [
             {
               "week": 4,
@@ -25287,7 +25287,7 @@
         "roof": "open",
         "temp_c": 12,
         "wind_kmh": 22,
-        "precip_prob": 67,
+        "precip_prob": 72,
         "windy": true
       },
       "round": null,
@@ -25941,7 +25941,7 @@
           "games": 7,
           "snap": 45,
           "xtd": 0.53,
-          "depth": "RB4",
+          "depth": "RB3",
           "form": [
             {
               "week": 3,
@@ -26532,7 +26532,7 @@
         "roof": "open",
         "temp_c": 4,
         "wind_kmh": 2,
-        "precip_prob": 10,
+        "precip_prob": 6,
         "windy": false
       },
       "round": null,
@@ -28066,7 +28066,7 @@
     "type": "consensus",
     "games": 14,
     "books": 28,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-01T06:06:07+00:00",
     "credits": "494"
   },
@@ -37883,7 +37883,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-01T06:06:13+00:00",
+    "generated_at": "2026-12-01T10:55:35+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2929
