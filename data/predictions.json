@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:47:29+00:00",
+  "generated_at": "2026-12-04T08:59:17+00:00",
   "season": 2026,
   "week": 13,
   "week_label": "Semaine 13",
@@ -11308,10 +11308,7 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 23,
-        "wind_kmh": 18,
-        "precip_prob": 36,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -12581,10 +12578,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 21,
-        "precip_prob": 95,
-        "windy": true
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -12709,7 +12703,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -13844,10 +13838,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 14,
-        "wind_kmh": 20,
-        "precip_prob": 5,
-        "windy": true
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -13972,7 +13963,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -16340,10 +16331,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 16,
-        "precip_prob": 4,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -17613,10 +17601,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 29,
-        "wind_kmh": 15,
-        "precip_prob": 0,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -18886,10 +18871,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 21,
-        "wind_kmh": 24,
-        "precip_prob": 98,
-        "windy": true
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -19014,7 +18996,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -20109,10 +20091,7 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 17,
-        "wind_kmh": 7,
-        "precip_prob": 0,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -21354,10 +21333,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 2,
-        "wind_kmh": 14,
-        "precip_prob": 51,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -23896,10 +23872,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 4,
-        "wind_kmh": 10,
-        "precip_prob": 0,
-        "windy": false
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -25169,10 +25142,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 16,
-        "wind_kmh": 20,
-        "precip_prob": 99,
-        "windy": true
+        "error": true
       },
       "round": null,
       "lineup": {
@@ -25297,7 +25267,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -26434,7 +26404,7 @@
         "roof": "open",
         "temp_c": 8,
         "wind_kmh": 7,
-        "precip_prob": 7,
+        "precip_prob": 19,
         "windy": false
       },
       "round": null,
@@ -27993,7 +27963,7 @@
   "sources": {
     "injuries": 7,
     "lineups": 32,
-    "weather_errors": 0
+    "weather_errors": 10
   },
   "archive_ids": [
     "2026_10_BUF_NYJ",
@@ -37801,7 +37771,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-04T08:47:29+00:00",
+    "generated_at": "2026-12-04T08:59:17+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2930
