@@ -4941,8 +4941,8 @@
     "price": 1.4,
     "book": "Betclic (FR)"
    },
-   "close_prob": 73.6,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 74.2,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -5031,8 +5031,8 @@
     "price": 1.48,
     "book": "Betclic (FR)"
    },
-   "close_prob": 60.6,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 61.0,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0036275",
@@ -5106,7 +5106,11 @@
      "team": "CHI",
      "prob": 14.0
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 43.5,
+    "wind": 20
+   }
   },
   "2026_13_CIN_CLE": {
    "season": 2026,
@@ -5121,8 +5125,8 @@
     "price": 1.25,
     "book": "Betclic (FR)"
    },
-   "close_prob": 76.0,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 75.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0038597",
@@ -5211,8 +5215,8 @@
     "price": 1.28,
     "book": "Betclic (FR)"
    },
-   "close_prob": 71.4,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 71.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0039424",
@@ -5301,80 +5305,80 @@
     "price": 1.38,
     "book": "Betclic (FR)"
    },
-   "close_prob": 73.8,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 74.9,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 62.4
+     "prob": 62.9
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 42.3
+     "prob": 42.7
     },
     {
      "id": "00-0037838",
      "name": "Isaiah Likely",
      "team": "NYG",
-     "prob": 27.0
+     "prob": 26.6
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 23.6
-    },
-    {
-     "id": "00-0035250",
-     "name": "Devin Singletary",
-     "team": "NYG",
-     "prob": 22.8
+     "prob": 24.0
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
+     "prob": 22.8
+    },
+    {
+     "id": "00-0035250",
+     "name": "Devin Singletary",
+     "team": "NYG",
      "prob": 22.4
     },
     {
      "id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
-     "prob": 21.7
+     "prob": 21.4
     },
     {
      "id": "00-0031408",
      "name": "Mike Evans",
      "team": "SF",
-     "prob": 18.7
+     "prob": 18.9
     },
     {
      "id": "00-0037834",
      "name": "Brock Purdy",
      "team": "SF",
-     "prob": 17.9
+     "prob": 18.1
     },
     {
      "id": "00-0039337",
      "name": "Malik Nabers",
      "team": "NYG",
-     "prob": 17.6
+     "prob": 17.3
     },
     {
      "id": "00-0033376",
      "name": "Patrick Ricard",
      "team": "NYG",
-     "prob": 8.1
+     "prob": 7.9
     },
     {
      "id": "00-0036309",
      "name": "Darnell Mooney",
      "team": "NYG",
-     "prob": 8.0
+     "prob": 7.8
     }
    ]
   },
@@ -5391,8 +5395,8 @@
     "price": 1.17,
     "book": "PMU (FR)"
    },
-   "close_prob": 72.8,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 71.7,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0039361",
@@ -5481,86 +5485,82 @@
     "price": 1.38,
     "book": "Betclic (FR)"
    },
-   "close_prob": 65.8,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 65.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0035261",
      "name": "Tony Pollard",
      "team": "TEN",
-     "prob": 45.9
+     "prob": 44.9
     },
     {
      "id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 37.7
+     "prob": 36.9
     },
     {
      "id": "00-0031588",
      "name": "Stefon Diggs",
      "team": "WAS",
-     "prob": 29.7
+     "prob": 29.0
     },
     {
      "id": "00-0037256",
      "name": "Rachaad White",
      "team": "WAS",
-     "prob": 25.2
+     "prob": 24.6
     },
     {
      "id": "00-0040676",
      "name": "Cam Ward",
      "team": "TEN",
-     "prob": 21.9
+     "prob": 21.2
     },
     {
      "id": "00-0040170",
      "name": "Elic Ayomanor",
      "team": "TEN",
-     "prob": 20.8
+     "prob": 20.2
     },
     {
      "id": "00-0037742",
      "name": "Treylon Burks",
      "team": "WAS",
-     "prob": 17.3
+     "prob": 16.9
     },
     {
      "id": "00-0037809",
      "name": "Chig Okonkwo",
      "team": "WAS",
-     "prob": 16.9
+     "prob": 16.5
     },
     {
      "id": "00-0039910",
      "name": "Jayden Daniels",
      "team": "WAS",
-     "prob": 16.7
+     "prob": 16.2
     },
     {
      "id": "00-0041438",
      "name": "Carnell Tate",
      "team": "TEN",
-     "prob": 15.0
+     "prob": 14.5
     },
     {
      "id": "00-0040584",
      "name": "Gunnar Helm",
      "team": "TEN",
-     "prob": 12.3
+     "prob": 11.9
     },
     {
      "id": "00-0038115",
      "name": "Daniel Bellinger",
      "team": "TEN",
-     "prob": 11.5
+     "prob": 11.1
     }
-   ],
-   "wind_total": {
-    "line": 43.5,
-    "wind": 21
-   }
+   ]
   },
   "2026_13_PHI_ARI": {
    "season": 2026,
@@ -5575,80 +5575,80 @@
     "price": 1.4,
     "book": "Betclic (FR)"
    },
-   "close_prob": 66.5,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 65.5,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0037263",
      "name": "Tyler Allgeier",
      "team": "ARI",
-     "prob": 30.1
+     "prob": 30.7
     },
     {
      "id": "00-0037744",
      "name": "Trey McBride",
      "team": "ARI",
-     "prob": 29.9
+     "prob": 30.4
     },
     {
      "id": "00-0034844",
      "name": "Saquon Barkley",
      "team": "PHI",
-     "prob": 29.6
+     "prob": 29.1
     },
     {
      "id": "00-0040867",
      "name": "Makai Lemon",
      "team": "PHI",
-     "prob": 26.7
+     "prob": 26.3
     },
     {
      "id": "00-0040024",
      "name": "Darius Cooper",
      "team": "PHI",
-     "prob": 23.0
+     "prob": 22.6
     },
     {
      "id": "00-0039746",
      "name": "Will Shipley",
      "team": "PHI",
-     "prob": 21.4
+     "prob": 21.0
     },
     {
      "id": "00-0036912",
      "name": "DeVonta Smith",
      "team": "PHI",
-     "prob": 20.9
+     "prob": 20.5
     },
     {
      "id": "00-0039398",
      "name": "Joe Milton III",
      "team": "PHI",
-     "prob": 15.8
+     "prob": 15.6
     },
     {
      "id": "00-0036646",
      "name": "Simi Fehoko",
      "team": "ARI",
-     "prob": 13.4
+     "prob": 13.7
     },
     {
      "id": "00-0039041",
      "name": "Elijah Higgins",
      "team": "ARI",
-     "prob": 9.7
+     "prob": 9.9
     },
     {
      "id": "00-0037277",
      "name": "Teagan Quitoriano",
      "team": "ARI",
-     "prob": 7.4
+     "prob": 7.6
     },
     {
      "id": "00-0041070",
      "name": "Reggie Virgil",
      "team": "ARI",
-     "prob": 5.4
+     "prob": 5.5
     }
    ]
   },
@@ -5665,80 +5665,80 @@
     "price": 1.04,
     "book": "Betclic (FR)"
    },
-   "close_prob": 92.5,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 92.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0041496",
      "name": "Jonah Coleman",
      "team": "DEN",
-     "prob": 61.3
+     "prob": 61.7
     },
     {
      "id": "00-0034348",
      "name": "Courtland Sutton",
      "team": "DEN",
-     "prob": 31.4
+     "prob": 31.7
     },
     {
      "id": "00-0039732",
      "name": "Bo Nix",
      "team": "DEN",
-     "prob": 22.5
+     "prob": 22.6
     },
     {
      "id": "00-0040134",
      "name": "Pat Bryant",
      "team": "DEN",
-     "prob": 22.2
+     "prob": 22.4
     },
     {
      "id": "00-0036613",
      "name": "Jaylen Waddle",
      "team": "DEN",
-     "prob": 21.4
+     "prob": 21.6
     },
     {
      "id": "00-0036422",
      "name": "Adam Trautman",
      "team": "DEN",
-     "prob": 19.4
+     "prob": 19.6
     },
     {
      "id": "00-0040198",
      "name": "Ollie Gordon II",
      "team": "MIA",
-     "prob": 17.3
+     "prob": 16.7
     },
     {
      "id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
-     "prob": 11.8
+     "prob": 11.4
     },
     {
      "id": "00-0037252",
      "name": "Greg Dulcich",
      "team": "MIA",
-     "prob": 7.8
+     "prob": 7.5
     },
     {
      "id": "00-0040014",
      "name": "Kyle McCord",
      "team": "MIA",
-     "prob": 6.0
+     "prob": 5.8
     },
     {
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 5.8
+     "prob": 5.6
     },
     {
      "id": "00-0041525",
      "name": "Chris Bell",
      "team": "MIA",
-     "prob": 3.0
+     "prob": 2.9
     }
    ]
   },
@@ -5756,7 +5756,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 74.3,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -5845,80 +5845,80 @@
     "price": 1.17,
     "book": "Betclic (FR)"
    },
-   "close_prob": 80.8,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 80.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0037248",
      "name": "James Cook",
      "team": "BUF",
-     "prob": 55.8
+     "prob": 55.3
     },
     {
      "id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "team": "NE",
-     "prob": 35.3
+     "prob": 35.9
     },
     {
      "id": "00-0034857",
      "name": "Josh Allen",
      "team": "BUF",
-     "prob": 34.5
+     "prob": 34.3
     },
     {
      "id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
-     "prob": 32.1
+     "prob": 31.8
     },
     {
      "id": "00-0037261",
      "name": "Khalil Shakir",
      "team": "BUF",
-     "prob": 22.2
+     "prob": 22.0
     },
     {
      "id": "00-0039901",
      "name": "Keon Coleman",
      "team": "BUF",
-     "prob": 21.3
-    },
-    {
-     "id": "00-0035537",
-     "name": "Ty Johnson",
-     "team": "BUF",
-     "prob": 20.4
+     "prob": 21.1
     },
     {
      "id": "00-0033555",
      "name": "Mack Hollins",
      "team": "NE",
-     "prob": 20.2
+     "prob": 20.5
+    },
+    {
+     "id": "00-0035537",
+     "name": "Ty Johnson",
+     "team": "BUF",
+     "prob": 20.0
     },
     {
      "id": "00-0038621",
      "name": "DeMario Douglas",
      "team": "NE",
-     "prob": 12.7
+     "prob": 12.9
     },
     {
      "id": "00-0033090",
      "name": "Hunter Henry",
      "team": "NE",
-     "prob": 11.9
+     "prob": 12.1
     },
     {
      "id": "00-0041395",
      "name": "Eli Raridon",
      "team": "NE",
-     "prob": 11.3
+     "prob": 11.5
     },
     {
      "id": "00-0040563",
      "name": "Efton Chism III",
      "team": "NE",
-     "prob": 10.5
+     "prob": 10.7
     }
    ]
   },
@@ -5935,80 +5935,80 @@
     "price": 1.6,
     "book": "Betclic (FR)"
    },
-   "close_prob": 55.1,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 54.6,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 27.4
-    },
-    {
-     "id": "00-0040583",
-     "name": "Woody Marks",
-     "team": "HOU",
-     "prob": 25.7
+     "prob": 27.0
     },
     {
      "id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
-     "prob": 25.6
+     "prob": 26.1
+    },
+    {
+     "id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "prob": 25.3
     },
     {
      "id": "00-0035685",
      "name": "David Montgomery",
      "team": "HOU",
-     "prob": 25.0
+     "prob": 24.5
     },
     {
      "id": "00-0035640",
      "name": "DK Metcalf",
      "team": "PIT",
-     "prob": 21.6
+     "prob": 21.9
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 21.5
+     "prob": 21.1
     },
     {
      "id": "00-0041489",
      "name": "Germie Bernard",
      "team": "PIT",
-     "prob": 18.2
+     "prob": 18.6
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 17.6
+     "prob": 17.3
     },
     {
      "id": "00-0036139",
      "name": "Rico Dowdle",
      "team": "PIT",
-     "prob": 14.2
+     "prob": 14.5
     },
     {
      "id": "00-0038558",
      "name": "Darnell Washington",
      "team": "PIT",
-     "prob": 12.5
+     "prob": 12.8
     },
     {
      "id": "00-0034981",
      "name": "Foster Moreau",
      "team": "HOU",
-     "prob": 11.7
+     "prob": 11.5
     },
     {
      "id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
-     "prob": 11.2
+     "prob": 11.5
     }
    ]
   },
@@ -6025,8 +6025,8 @@
     "price": 1.3,
     "book": "Betclic (FR)"
    },
-   "close_prob": 72.9,
-   "closed_at": "2026-12-05T14:21+00:00",
+   "close_prob": 74.3,
+   "closed_at": "2026-12-05T22:43+00:00",
    "scorers": [
     {
      "id": "00-0036997",
