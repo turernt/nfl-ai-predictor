@@ -49,6 +49,12 @@
    "prob_home": 25.8,
    "spread": 6.5,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 26.7,
+   "spread": 6.5,
+   "books": 28
   }
  ],
  "2026_13_JAX_CHI": [
@@ -79,6 +85,12 @@
   {
    "date": "2026-12-05",
    "prob_home": 61.0,
+   "spread": -3.0,
+   "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 61.1,
    "spread": -3.0,
    "books": 28
   }
@@ -113,6 +125,12 @@
    "prob_home": 24.4,
    "spread": 7.0,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 24.6,
+   "spread": 7.0,
+   "books": 28
   }
  ],
  "2026_13_GB_NO": [
@@ -144,6 +162,12 @@
    "date": "2026-12-05",
    "prob_home": 28.4,
    "spread": 6.0,
+   "books": 27
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 27.4,
+   "spread": 6.5,
    "books": 27
   }
  ],
@@ -177,6 +201,12 @@
    "prob_home": 25.1,
    "spread": 7.0,
    "books": 27
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 23.9,
+   "spread": 7.5,
+   "books": 27
   }
  ],
  "2026_13_LAC_TB": [
@@ -207,6 +237,12 @@
   {
    "date": "2026-12-05",
    "prob_home": 71.7,
+   "spread": -6.0,
+   "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 72.4,
    "spread": -6.0,
    "books": 28
   }
@@ -241,6 +277,12 @@
    "prob_home": 34.4,
    "spread": 3.5,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 34.5,
+   "spread": 3.5,
+   "books": 28
   }
  ],
  "2026_13_PHI_ARI": [
@@ -273,6 +315,12 @@
    "prob_home": 34.5,
    "spread": 4.0,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 34.4,
+   "spread": 3.75,
+   "books": 28
   }
  ],
  "2026_13_MIA_DEN": [
@@ -302,6 +350,12 @@
   },
   {
    "date": "2026-12-05",
+   "prob_home": 92.6,
+   "spread": -17.0,
+   "books": 27
+  },
+  {
+   "date": "2026-12-06",
    "prob_home": 92.6,
    "spread": -17.0,
    "books": 27
@@ -337,6 +391,12 @@
    "prob_home": 74.3,
    "spread": -7.0,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 73.7,
+   "spread": -6.5,
+   "books": 28
   }
  ],
  "2026_13_BUF_NE": [
@@ -367,6 +427,12 @@
   {
    "date": "2026-12-05",
    "prob_home": 19.4,
+   "spread": 8.5,
+   "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 20.1,
    "spread": 8.5,
    "books": 28
   }
@@ -401,6 +467,12 @@
    "prob_home": 45.4,
    "spread": 2.0,
    "books": 28
+  },
+  {
+   "date": "2026-12-06",
+   "prob_home": 45.4,
+   "spread": 2.25,
+   "books": 28
   }
  ],
  "2026_13_DAL_SEA": [
@@ -430,6 +502,12 @@
   },
   {
    "date": "2026-12-05",
+   "prob_home": 74.3,
+   "spread": -6.5,
+   "books": 28
+  },
+  {
+   "date": "2026-12-06",
    "prob_home": 74.3,
    "spread": -6.5,
    "books": 28
