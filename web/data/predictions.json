@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:45:32+00:00",
+  "generated_at": "2026-12-06T16:55:58+00:00",
   "season": 2026,
   "week": 13,
   "week_label": "Semaine 13",
@@ -14325,7 +14325,7 @@
       "model_spread": 4.7,
       "model_prob_home": 34.2,
       "vegas_spread": 6.5,
-      "vegas_total": 45.5,
+      "vegas_total": 44.5,
       "odds": {
         "n_books": 27,
         "books": [
@@ -14560,7 +14560,7 @@
         "fair_away": 1.38
       },
       "projected_score": {
-        "home": 20,
+        "home": 19,
         "away": 26
       },
       "confidence_score": "Élevée",
@@ -14584,79 +14584,12 @@
       },
       "scorers": [
         {
-          "player_id": "00-0039424",
-          "name": "Devaughn Vele",
-          "team": "NO",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt1phcijlgeilrf4zpef",
-          "prob": 33.6,
-          "season_tds": 4,
-          "status": null,
-          "games": 11,
-          "snap": 90,
-          "xtd": 0.6,
-          "depth": "WR3",
-          "form": [
-            {
-              "week": 7,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 5,
-              "rec": 5,
-              "yds": 54,
-              "td": 1,
-              "snap": 89
-            },
-            {
-              "week": 9,
-              "opp": "CLE",
-              "car": 0,
-              "tgt": 4,
-              "rec": 2,
-              "yds": 17,
-              "td": 0,
-              "snap": 93
-            },
-            {
-              "week": 10,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 14,
-              "td": 0,
-              "snap": 87
-            },
-            {
-              "week": 11,
-              "opp": "CHI",
-              "car": 0,
-              "tgt": 7,
-              "rec": 7,
-              "yds": 76,
-              "td": 0,
-              "snap": 89
-            },
-            {
-              "week": 12,
-              "opp": "CIN",
-              "car": 0,
-              "tgt": 8,
-              "rec": 3,
-              "yds": 27,
-              "td": 1,
-              "snap": 90
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0038996",
           "name": "Tucker Kraft",
           "team": "GB",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6vu44jbq31rydoaadaq",
-          "prob": 33.3,
+          "prob": 32.7,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -14718,12 +14651,79 @@
           "scored_last": 2
         },
         {
+          "player_id": "00-0039424",
+          "name": "Devaughn Vele",
+          "team": "NO",
+          "position": "WR",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt1phcijlgeilrf4zpef",
+          "prob": 32.7,
+          "season_tds": 4,
+          "status": null,
+          "games": 11,
+          "snap": 90,
+          "xtd": 0.6,
+          "depth": "WR3",
+          "form": [
+            {
+              "week": 7,
+              "opp": "PIT",
+              "car": 0,
+              "tgt": 5,
+              "rec": 5,
+              "yds": 54,
+              "td": 1,
+              "snap": 89
+            },
+            {
+              "week": 9,
+              "opp": "CLE",
+              "car": 0,
+              "tgt": 4,
+              "rec": 2,
+              "yds": 17,
+              "td": 0,
+              "snap": 93
+            },
+            {
+              "week": 10,
+              "opp": "CAR",
+              "car": 0,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 14,
+              "td": 0,
+              "snap": 87
+            },
+            {
+              "week": 11,
+              "opp": "CHI",
+              "car": 0,
+              "tgt": 7,
+              "rec": 7,
+              "yds": 76,
+              "td": 0,
+              "snap": 89
+            },
+            {
+              "week": 12,
+              "opp": "CIN",
+              "car": 0,
+              "tgt": 8,
+              "rec": 3,
+              "yds": 27,
+              "td": 1,
+              "snap": 90
+            }
+          ],
+          "scored_last": 2
+        },
+        {
           "player_id": "00-0035700",
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",
-          "prob": 31.8,
+          "prob": 31.1,
           "season_tds": 3,
           "status": "Questionable",
           "games": 3,
@@ -14770,7 +14770,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbjki6b0swksr7mk17wk",
-          "prob": 30.1,
+          "prob": 29.5,
           "season_tds": 5,
           "status": "Questionable",
           "games": 11,
@@ -14832,79 +14832,12 @@
           "scored_last": 2
         },
         {
-          "player_id": "00-0036973",
-          "name": "Travis Etienne",
-          "team": "NO",
-          "position": "RB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pwko5dybmjie8qqo4qz2",
-          "prob": 24.7,
-          "season_tds": 0,
-          "status": null,
-          "games": 6,
-          "snap": 40,
-          "xtd": 1.06,
-          "depth": "RB1",
-          "form": [
-            {
-              "week": 2,
-              "opp": "BAL",
-              "car": 8,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 31,
-              "td": 0,
-              "snap": 54
-            },
-            {
-              "week": 3,
-              "opp": "LV",
-              "car": 13,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 70,
-              "td": 0,
-              "snap": 38
-            },
-            {
-              "week": 10,
-              "opp": "CAR",
-              "car": 8,
-              "tgt": 5,
-              "rec": 3,
-              "yds": 34,
-              "td": 0,
-              "snap": 33
-            },
-            {
-              "week": 11,
-              "opp": "CHI",
-              "car": 14,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 76,
-              "td": 0,
-              "snap": 44
-            },
-            {
-              "week": 12,
-              "opp": "CIN",
-              "car": 15,
-              "tgt": 5,
-              "rec": 5,
-              "yds": 69,
-              "td": 0,
-              "snap": 39
-            }
-          ],
-          "scored_last": 0
-        },
-        {
           "player_id": "00-0038124",
           "name": "Christian Watson",
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tumeg4d32sirkab2xzu5",
-          "prob": 24.6,
+          "prob": 24.0,
           "season_tds": 8,
           "status": "Questionable",
           "games": 11,
@@ -14966,12 +14899,79 @@
           "scored_last": 2
         },
         {
+          "player_id": "00-0036973",
+          "name": "Travis Etienne",
+          "team": "NO",
+          "position": "RB",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pwko5dybmjie8qqo4qz2",
+          "prob": 24.0,
+          "season_tds": 0,
+          "status": null,
+          "games": 6,
+          "snap": 40,
+          "xtd": 1.06,
+          "depth": "RB1",
+          "form": [
+            {
+              "week": 2,
+              "opp": "BAL",
+              "car": 8,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 31,
+              "td": 0,
+              "snap": 54
+            },
+            {
+              "week": 3,
+              "opp": "LV",
+              "car": 13,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 70,
+              "td": 0,
+              "snap": 38
+            },
+            {
+              "week": 10,
+              "opp": "CAR",
+              "car": 8,
+              "tgt": 5,
+              "rec": 3,
+              "yds": 34,
+              "td": 0,
+              "snap": 33
+            },
+            {
+              "week": 11,
+              "opp": "CHI",
+              "car": 14,
+              "tgt": 1,
+              "rec": 0,
+              "yds": 76,
+              "td": 0,
+              "snap": 44
+            },
+            {
+              "week": 12,
+              "opp": "CIN",
+              "car": 15,
+              "tgt": 5,
+              "rec": 5,
+              "yds": 69,
+              "td": 0,
+              "snap": 39
+            }
+          ],
+          "scored_last": 0
+        },
+        {
           "player_id": "00-0037239",
           "name": "Chris Olave",
           "team": "NO",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u1wdmijwkbobujmw7kbb",
-          "prob": 22.7,
+          "prob": 22.0,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -15038,7 +15038,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vmfywjn8szdf8m3aqnkf",
-          "prob": 22.3,
+          "prob": 21.8,
           "season_tds": 1,
           "status": null,
           "games": 9,
@@ -15105,7 +15105,7 @@
           "team": "NO",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hedvtdbdgdyf4lo5e12p",
-          "prob": 20.1,
+          "prob": 19.4,
           "season_tds": 6,
           "status": null,
           "games": 10,
@@ -15172,7 +15172,7 @@
           "team": "NO",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lcoend1mysjfhl8f4rrt",
-          "prob": 19.8,
+          "prob": 19.2,
           "season_tds": 2,
           "status": null,
           "games": 4,
@@ -15229,7 +15229,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xp8sd4enimuk4zd0aqgu",
-          "prob": 18.8,
+          "prob": 18.3,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -15296,7 +15296,7 @@
           "team": "NO",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xajxem9ad7btdgu9d9yk",
-          "prob": 15.8,
+          "prob": 15.3,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -29154,7 +29154,7 @@
     "type": "consensus",
     "games": 13,
     "books": 28,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-06T16:45:27+00:00",
     "credits": "464"
   },
@@ -38969,7 +38969,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-06T16:45:32+00:00",
+    "generated_at": "2026-12-06T16:55:58+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2930
