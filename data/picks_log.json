@@ -5688,75 +5688,90 @@
      "id": "00-0037263",
      "name": "Tyler Allgeier",
      "team": "ARI",
-     "prob": 32.0
+     "prob": 32.0,
+     "scored": true
     },
     {
      "id": "00-0037744",
      "name": "Trey McBride",
      "team": "ARI",
-     "prob": 31.7
+     "prob": 31.7,
+     "scored": true
     },
     {
      "id": "00-0034844",
      "name": "Saquon Barkley",
      "team": "PHI",
-     "prob": 29.6
+     "prob": 29.6,
+     "scored": true
     },
     {
      "id": "00-0040867",
      "name": "Makai Lemon",
      "team": "PHI",
-     "prob": 26.9
+     "prob": 26.9,
+     "scored": false
     },
     {
      "id": "00-0040024",
      "name": "Darius Cooper",
      "team": "PHI",
-     "prob": 23.1
+     "prob": 23.1,
+     "scored": true
     },
     {
      "id": "00-0039746",
      "name": "Will Shipley",
      "team": "PHI",
-     "prob": 21.4
+     "prob": 21.4,
+     "scored": false
     },
     {
      "id": "00-0036912",
      "name": "DeVonta Smith",
      "team": "PHI",
-     "prob": 21.0
+     "prob": 21.0,
+     "scored": true
     },
     {
      "id": "00-0039398",
      "name": "Joe Milton III",
      "team": "PHI",
-     "prob": 16.0
+     "prob": 16.0,
+     "scored": false
     },
     {
      "id": "00-0036646",
      "name": "Simi Fehoko",
      "team": "ARI",
-     "prob": 14.3
+     "prob": 14.3,
+     "scored": false
     },
     {
      "id": "00-0039041",
      "name": "Elijah Higgins",
      "team": "ARI",
-     "prob": 10.4
+     "prob": 10.4,
+     "scored": false
     },
     {
      "id": "00-0037277",
      "name": "Teagan Quitoriano",
      "team": "ARI",
-     "prob": 8.0
+     "prob": 8.0,
+     "scored": false
     },
     {
      "id": "00-0041070",
      "name": "Reggie Virgil",
      "team": "ARI",
-     "prob": 5.8
+     "prob": 5.8,
+     "scored": true
     }
-   ]
+   ],
+   "result": "D",
+   "score": "38-39",
+   "close_mkt": 65.6
   },
   "2026_13_MIA_DEN": {
    "season": 2026,
@@ -5778,75 +5793,90 @@
      "id": "00-0041496",
      "name": "Jonah Coleman",
      "team": "DEN",
-     "prob": 61.7
+     "prob": 61.7,
+     "scored": true
     },
     {
      "id": "00-0034348",
      "name": "Courtland Sutton",
      "team": "DEN",
-     "prob": 31.7
+     "prob": 31.7,
+     "scored": false
     },
     {
      "id": "00-0039732",
      "name": "Bo Nix",
      "team": "DEN",
-     "prob": 22.6
+     "prob": 22.6,
+     "scored": false
     },
     {
      "id": "00-0040134",
      "name": "Pat Bryant",
      "team": "DEN",
-     "prob": 22.4
+     "prob": 22.4,
+     "scored": true
     },
     {
      "id": "00-0036613",
      "name": "Jaylen Waddle",
      "team": "DEN",
-     "prob": 21.6
+     "prob": 21.6,
+     "scored": false
     },
     {
      "id": "00-0036422",
      "name": "Adam Trautman",
      "team": "DEN",
-     "prob": 19.6
+     "prob": 19.6,
+     "scored": false
     },
     {
      "id": "00-0040198",
      "name": "Ollie Gordon II",
      "team": "MIA",
-     "prob": 16.7
+     "prob": 16.7,
+     "scored": false
     },
     {
      "id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
-     "prob": 11.4
+     "prob": 11.4,
+     "scored": false
     },
     {
      "id": "00-0037252",
      "name": "Greg Dulcich",
      "team": "MIA",
-     "prob": 7.5
+     "prob": 7.5,
+     "scored": false
     },
     {
      "id": "00-0040014",
      "name": "Kyle McCord",
      "team": "MIA",
-     "prob": 5.8
+     "prob": 5.8,
+     "scored": false
     },
     {
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 5.6
+     "prob": 5.6,
+     "scored": false
     },
     {
      "id": "00-0041525",
      "name": "Chris Bell",
      "team": "MIA",
-     "prob": 2.9
+     "prob": 2.9,
+     "scored": true
     }
-   ]
+   ],
+   "result": "V",
+   "score": "10-41",
+   "close_mkt": 93.1
   },
   "2026_13_CAR_MIN": {
    "season": 2026,
@@ -5868,75 +5898,90 @@
      "id": "00-0036555",
      "name": "Chuba Hubbard",
      "team": "CAR",
-     "prob": 54.6
+     "prob": 54.6,
+     "scored": false
     },
     {
      "id": "00-0033293",
      "name": "Aaron Jones",
      "team": "MIN",
-     "prob": 41.5
+     "prob": 41.5,
+     "scored": true
     },
     {
      "id": "00-0036322",
      "name": "Justin Jefferson",
      "team": "MIN",
-     "prob": 38.4
+     "prob": 38.4,
+     "scored": true
     },
     {
      "id": "00-0037525",
      "name": "Jordan Mason",
      "team": "MIN",
-     "prob": 33.4
+     "prob": 33.4,
+     "scored": true
     },
     {
      "id": "00-0035229",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "prob": 29.7
+     "prob": 29.7,
+     "scored": false
     },
     {
      "id": "00-0040124",
      "name": "Tetairoa McMillan",
      "team": "CAR",
-     "prob": 26.1
+     "prob": 26.1,
+     "scored": true
     },
     {
      "id": "00-0039491",
      "name": "Jalen Coker",
      "team": "CAR",
-     "prob": 24.1
+     "prob": 24.1,
+     "scored": false
     },
     {
      "id": "00-0029604",
      "name": "Kirk Cousins",
      "team": "MIN",
-     "prob": 20.3
+     "prob": 20.3,
+     "scored": false
     },
     {
      "id": "00-0037005",
      "name": "Tommy Tremble",
      "team": "CAR",
-     "prob": 17.2
+     "prob": 17.2,
+     "scored": false
     },
     {
      "id": "00-0038994",
      "name": "Jordan Addison",
      "team": "MIN",
-     "prob": 15.7
+     "prob": 15.7,
+     "scored": false
     },
     {
      "id": "00-0040187",
      "name": "Mitchell Evans",
      "team": "CAR",
-     "prob": 11.2
+     "prob": 11.2,
+     "scored": false
     },
     {
      "id": "00-0031610",
      "name": "Darren Waller",
      "team": "CAR",
-     "prob": 11.0
+     "prob": 11.0,
+     "scored": true
     }
-   ]
+   ],
+   "result": "V",
+   "score": "17-30",
+   "close_mkt": 72.5
   },
   "2026_13_BUF_NE": {
    "season": 2026,
@@ -5958,75 +6003,90 @@
      "id": "00-0037248",
      "name": "James Cook",
      "team": "BUF",
-     "prob": 55.3
+     "prob": 55.3,
+     "scored": true
     },
     {
      "id": "00-0036875",
      "name": "Rhamondre Stevenson",
      "team": "NE",
-     "prob": 35.9
+     "prob": 35.9,
+     "scored": false
     },
     {
      "id": "00-0034857",
      "name": "Josh Allen",
      "team": "BUF",
-     "prob": 34.3
+     "prob": 34.3,
+     "scored": false
     },
     {
      "id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
-     "prob": 31.8
+     "prob": 31.8,
+     "scored": false
     },
     {
      "id": "00-0037261",
      "name": "Khalil Shakir",
      "team": "BUF",
-     "prob": 22.0
+     "prob": 22.0,
+     "scored": true
     },
     {
      "id": "00-0039901",
      "name": "Keon Coleman",
      "team": "BUF",
-     "prob": 21.1
+     "prob": 21.1,
+     "scored": false
     },
     {
      "id": "00-0033555",
      "name": "Mack Hollins",
      "team": "NE",
-     "prob": 20.5
+     "prob": 20.5,
+     "scored": false
     },
     {
      "id": "00-0035537",
      "name": "Ty Johnson",
      "team": "BUF",
-     "prob": 20.0
+     "prob": 20.0,
+     "scored": false
     },
     {
      "id": "00-0038621",
      "name": "DeMario Douglas",
      "team": "NE",
-     "prob": 12.9
+     "prob": 12.9,
+     "scored": false
     },
     {
      "id": "00-0033090",
      "name": "Hunter Henry",
      "team": "NE",
-     "prob": 12.1
+     "prob": 12.1,
+     "scored": true
     },
     {
      "id": "00-0041395",
      "name": "Eli Raridon",
      "team": "NE",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": true
     },
     {
      "id": "00-0040563",
      "name": "Efton Chism III",
      "team": "NE",
-     "prob": 10.7
+     "prob": 10.7,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "24-26",
+   "close_mkt": 80.2
   },
   "2026_13_HOU_PIT": {
    "season": 2026,
@@ -6042,7 +6102,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 54.4,
-   "closed_at": "2026-12-07T00:05+00:00",
+   "closed_at": "2026-12-07T01:05+00:00",
    "scorers": [
     {
      "id": "00-0036554",
@@ -6116,7 +6176,11 @@
      "team": "PIT",
      "prob": 11.5
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 36.5,
+    "wind": 25
+   }
   },
   "2026_13_DAL_SEA": {
    "season": 2026,
@@ -6132,7 +6196,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 74.3,
-   "closed_at": "2026-12-07T00:05+00:00",
+   "closed_at": "2026-12-07T01:05+00:00",
    "scorers": [
     {
      "id": "00-0036997",
