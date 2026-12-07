@@ -6108,79 +6108,95 @@
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 27.0
+     "prob": 27.0,
+     "scored": false
     },
     {
      "id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
-     "prob": 26.1
+     "prob": 26.1,
+     "scored": false
     },
     {
      "id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
-     "prob": 25.3
+     "prob": 25.3,
+     "scored": false
     },
     {
      "id": "00-0035685",
      "name": "David Montgomery",
      "team": "HOU",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": false
     },
     {
      "id": "00-0035640",
      "name": "DK Metcalf",
      "team": "PIT",
-     "prob": 21.9
+     "prob": 21.9,
+     "scored": false
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 21.1
+     "prob": 21.1,
+     "scored": false
     },
     {
      "id": "00-0041489",
      "name": "Germie Bernard",
      "team": "PIT",
-     "prob": 18.6
+     "prob": 18.6,
+     "scored": false
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 17.3
+     "prob": 17.3,
+     "scored": false
     },
     {
      "id": "00-0036139",
      "name": "Rico Dowdle",
      "team": "PIT",
-     "prob": 14.5
+     "prob": 14.5,
+     "scored": false
     },
     {
      "id": "00-0038558",
      "name": "Darnell Washington",
      "team": "PIT",
-     "prob": 12.8
+     "prob": 12.8,
+     "scored": false
     },
     {
      "id": "00-0034981",
      "name": "Foster Moreau",
      "team": "HOU",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": false
     },
     {
      "id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": true
     }
    ],
    "wind_total": {
     "line": 36.5,
-    "wind": 25
-   }
+    "wind": 25,
+    "under": true
+   },
+   "result": "D",
+   "score": "10-13",
+   "close_mkt": 54.5
   },
   "2026_13_DAL_SEA": {
    "season": 2026,
@@ -6196,7 +6212,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 74.3,
-   "closed_at": "2026-12-07T01:05+00:00",
+   "closed_at": "2026-12-07T16:59+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -6270,7 +6286,11 @@
      "team": "DAL",
      "prob": 14.8
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 51.5,
+    "wind": 21
+   }
   }
  }
 }
