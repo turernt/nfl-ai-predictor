@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:48:05+00:00",
+  "generated_at": "2026-12-11T21:57:36+00:00",
   "season": 2026,
   "week": 14,
   "week_label": "Semaine 14",
@@ -11865,7 +11865,7 @@
           "name": "Jacoby Brissett",
           "team": "BAL",
           "position": "QB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qjswiunczrn5xmdiqhlz",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hcfyuh47s3um8k7gwq7z",
           "prob": 13.5,
           "season_tds": 1,
           "status": null,
@@ -11935,8 +11935,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
-        "wind_kmh": 15,
+        "temp_c": 13,
+        "wind_kmh": 16,
         "precip_prob": 0,
         "windy": false
       },
@@ -13201,8 +13201,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 14,
-        "wind_kmh": 7,
-        "precip_prob": 4,
+        "wind_kmh": 6,
+        "precip_prob": 2,
         "windy": false
       },
       "round": null,
@@ -14068,7 +14068,7 @@
           "name": "Denzel Boston",
           "team": "CLE",
           "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/loaz6dx5hkl1r5nxi4sg",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gewglvesah4ng9bznotk",
           "prob": 19.0,
           "season_tds": 3,
           "status": null,
@@ -14473,10 +14473,10 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 8,
-        "wind_kmh": 21,
-        "precip_prob": 48,
-        "windy": true
+        "temp_c": 7,
+        "wind_kmh": 18,
+        "precip_prob": 66,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -14601,7 +14601,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -16998,8 +16998,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 27,
-        "wind_kmh": 33,
-        "precip_prob": 5,
+        "wind_kmh": 31,
+        "precip_prob": 6,
         "windy": true
       },
       "round": null,
@@ -17660,6 +17660,73 @@
           "scored_last": 1
         },
         {
+          "player_id": "00-0040134",
+          "name": "Pat Bryant",
+          "team": "DEN",
+          "position": "WR",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
+          "prob": 26.4,
+          "season_tds": 4,
+          "status": null,
+          "games": 8,
+          "snap": 60,
+          "xtd": 0.44,
+          "depth": "WR2",
+          "form": [
+            {
+              "week": 4,
+              "opp": "SF",
+              "car": 0,
+              "tgt": 3,
+              "rec": 3,
+              "yds": 47,
+              "td": 0,
+              "snap": 36
+            },
+            {
+              "week": 9,
+              "opp": "CAR",
+              "car": 0,
+              "tgt": 5,
+              "rec": 4,
+              "yds": 56,
+              "td": 1,
+              "snap": 68
+            },
+            {
+              "week": 11,
+              "opp": "LV",
+              "car": 0,
+              "tgt": 4,
+              "rec": 3,
+              "yds": 32,
+              "td": 0,
+              "snap": 55
+            },
+            {
+              "week": 12,
+              "opp": "PIT",
+              "car": 0,
+              "tgt": 7,
+              "rec": 4,
+              "yds": 42,
+              "td": 0,
+              "snap": 59
+            },
+            {
+              "week": 13,
+              "opp": "MIA",
+              "car": 0,
+              "tgt": 8,
+              "rec": 8,
+              "yds": 115,
+              "td": 2,
+              "snap": 61
+            }
+          ],
+          "scored_last": 2
+        },
+        {
           "player_id": "00-0037740",
           "name": "Garrett Wilson",
           "team": "NYJ",
@@ -17727,79 +17794,12 @@
           "scored_last": 0
         },
         {
-          "player_id": "00-0040134",
-          "name": "Pat Bryant",
-          "team": "DEN",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
-          "prob": 26.3,
-          "season_tds": 4,
-          "status": null,
-          "games": 8,
-          "snap": 60,
-          "xtd": 0.44,
-          "depth": "WR2",
-          "form": [
-            {
-              "week": 4,
-              "opp": "SF",
-              "car": 0,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 47,
-              "td": 0,
-              "snap": 36
-            },
-            {
-              "week": 9,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 56,
-              "td": 1,
-              "snap": 68
-            },
-            {
-              "week": 11,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 32,
-              "td": 0,
-              "snap": 55
-            },
-            {
-              "week": 12,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 7,
-              "rec": 4,
-              "yds": 42,
-              "td": 0,
-              "snap": 59
-            },
-            {
-              "week": 13,
-              "opp": "MIA",
-              "car": 0,
-              "tgt": 8,
-              "rec": 8,
-              "yds": 115,
-              "td": 2,
-              "snap": 61
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0034348",
           "name": "Courtland Sutton",
           "team": "DEN",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqwmqcrlrwmqcvfuguhs",
-          "prob": 23.2,
+          "prob": 23.3,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -17866,7 +17866,7 @@
           "team": "DEN",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",
-          "prob": 21.7,
+          "prob": 21.8,
           "season_tds": 3,
           "status": null,
           "games": 7,
@@ -18191,7 +18191,7 @@
           "team": "DEN",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gkh7m1jedon9mwn5jlf1",
-          "prob": 15.1,
+          "prob": 15.2,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -18261,7 +18261,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 12,
-        "wind_kmh": 15,
+        "wind_kmh": 16,
         "precip_prob": 0,
         "windy": false
       },
@@ -19698,7 +19698,7 @@
       "model_spread": 2.0,
       "model_prob_home": 43.0,
       "vegas_spread": 3.0,
-      "vegas_total": 44.5,
+      "vegas_total": 45.5,
       "odds": {
         "n_books": 27,
         "books": [
@@ -19962,7 +19962,7 @@
           "team": "WAS",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qew4qhlj4yuf50voko61",
-          "prob": 34.5,
+          "prob": 35.4,
           "season_tds": 6,
           "status": null,
           "games": 8,
@@ -20029,7 +20029,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
-          "prob": 33.4,
+          "prob": 34.1,
           "season_tds": 6,
           "status": null,
           "games": 10,
@@ -20096,7 +20096,7 @@
           "team": "HOU",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",
-          "prob": 30.8,
+          "prob": 31.5,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -20163,7 +20163,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
-          "prob": 26.5,
+          "prob": 27.2,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -20230,7 +20230,7 @@
           "team": "WAS",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpmpctgbwlvgyzg3opli",
-          "prob": 24.0,
+          "prob": 24.7,
           "season_tds": 6,
           "status": null,
           "games": 11,
@@ -20297,7 +20297,7 @@
           "team": "HOU",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
-          "prob": 20.5,
+          "prob": 21.0,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -20364,7 +20364,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-          "prob": 19.3,
+          "prob": 19.8,
           "season_tds": 3,
           "status": null,
           "games": 9,
@@ -20431,7 +20431,7 @@
           "team": "WAS",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/noywrsgaqoqlv64c12yw",
-          "prob": 18.9,
+          "prob": 19.4,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -20498,7 +20498,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "prob": 17.3,
+          "prob": 17.8,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -20565,7 +20565,7 @@
           "team": "WAS",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wtdhs50gcl2p6vngsnre",
-          "prob": 16.7,
+          "prob": 17.2,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -20632,7 +20632,7 @@
           "team": "WAS",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmozbzdxgnnwdniuvgnn",
-          "prob": 14.1,
+          "prob": 14.5,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -20699,7 +20699,7 @@
           "team": "WAS",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pzcez6pi9tpdqkmjjnzk",
-          "prob": 13.3,
+          "prob": 13.7,
           "season_tds": 0,
           "status": null,
           "games": 10,
@@ -20768,8 +20768,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
-        "wind_kmh": 15,
+        "temp_c": 13,
+        "wind_kmh": 17,
         "precip_prob": 0,
         "windy": false
       },
@@ -22041,9 +22041,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 10,
-        "wind_kmh": 9,
-        "precip_prob": 87,
+        "temp_c": 9,
+        "wind_kmh": 10,
+        "precip_prob": 83,
         "windy": false
       },
       "round": null,
@@ -25366,7 +25366,7 @@
           "name": "Deebo Samuel Sr.",
           "team": "SF",
           "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntgyhqg6hq7fanhhsqiw",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",
           "prob": 24.2,
           "season_tds": 5,
           "status": null,
@@ -25799,7 +25799,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 14,
-        "wind_kmh": 6,
+        "wind_kmh": 5,
         "precip_prob": 0,
         "windy": false
       },
@@ -27062,7 +27062,7 @@
       "weather": {
         "roof": "open",
         "temp_c": -1,
-        "wind_kmh": 9,
+        "wind_kmh": 11,
         "precip_prob": 0,
         "windy": false
       },
@@ -28334,10 +28334,10 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 18,
-        "wind_kmh": 3,
-        "precip_prob": 56,
-        "windy": false
+        "temp_c": 19,
+        "wind_kmh": 20,
+        "precip_prob": 90,
+        "windy": true
       },
       "round": null,
       "lineup": {
@@ -28462,7 +28462,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": false,
+        "windy": true,
         "dome": false
       },
       "line_history": [
@@ -39774,7 +39774,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-11T07:48:05+00:00",
+    "generated_at": "2026-12-11T21:57:36+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2944

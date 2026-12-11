@@ -6427,7 +6427,7 @@
     "book": "NetBet"
    },
    "close_prob": 55.7,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0039361",
@@ -6517,7 +6517,7 @@
     "book": "NetBet"
    },
    "close_prob": 69.4,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -6607,7 +6607,7 @@
     "book": "NetBet"
    },
    "close_prob": 61.8,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0038542",
@@ -6681,11 +6681,7 @@
      "team": "ATL",
      "prob": 7.6
     }
-   ],
-   "wind_total": {
-    "line": 35.5,
-    "wind": 21
-   }
+   ]
   },
   "2026_14_TEN_DET": {
    "season": 2026,
@@ -6701,7 +6697,7 @@
     "book": "NetBet"
    },
    "close_prob": 81.2,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -6791,7 +6787,7 @@
     "book": "NetBet"
    },
    "close_prob": 92.3,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0036275",
@@ -6868,7 +6864,7 @@
    ],
    "wind_total": {
     "line": 40.5,
-    "wind": 33
+    "wind": 31
    }
   },
   "2026_14_DEN_NYJ": {
@@ -6885,7 +6881,7 @@
     "book": "NetBet"
    },
    "close_prob": 59.1,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0041496",
@@ -6906,28 +6902,28 @@
      "prob": 27.4
     },
     {
+     "id": "00-0040134",
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "prob": 26.4
+    },
+    {
      "id": "00-0037740",
      "name": "Garrett Wilson",
      "team": "NYJ",
      "prob": 26.4
     },
     {
-     "id": "00-0040134",
-     "name": "Pat Bryant",
-     "team": "DEN",
-     "prob": 26.3
-    },
-    {
      "id": "00-0034348",
      "name": "Courtland Sutton",
      "team": "DEN",
-     "prob": 23.2
+     "prob": 23.3
     },
     {
      "id": "00-0040730",
      "name": "RJ Harvey",
      "team": "DEN",
-     "prob": 21.7
+     "prob": 21.8
     },
     {
      "id": "00-0039890",
@@ -6957,7 +6953,7 @@
      "id": "00-0036613",
      "name": "Jaylen Waddle",
      "team": "DEN",
-     "prob": 15.1
+     "prob": 15.2
     }
    ]
   },
@@ -6975,7 +6971,7 @@
     "book": "NetBet"
    },
    "close_prob": 59.1,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -7065,79 +7061,79 @@
     "book": "NetBet"
    },
    "close_prob": 60.4,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 34.5
+     "prob": 35.4
     },
     {
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 33.4
+     "prob": 34.1
     },
     {
      "id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
-     "prob": 30.8
+     "prob": 31.5
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 26.5
+     "prob": 27.2
     },
     {
      "id": "00-0031588",
      "name": "Stefon Diggs",
      "team": "WAS",
-     "prob": 24.0
+     "prob": 24.7
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 20.5
+     "prob": 21.0
     },
     {
      "id": "00-0039849",
      "name": "Marvin Harrison Jr.",
      "team": "HOU",
-     "prob": 19.3
+     "prob": 19.8
     },
     {
      "id": "00-0041040",
      "name": "Antonio Williams",
      "team": "WAS",
-     "prob": 18.9
+     "prob": 19.4
     },
     {
      "id": "00-0038608",
      "name": "Kayshon Boutte",
      "team": "HOU",
-     "prob": 17.3
+     "prob": 17.8
     },
     {
      "id": "00-0037256",
      "name": "Rachaad White",
      "team": "WAS",
-     "prob": 16.7
+     "prob": 17.2
     },
     {
      "id": "00-0037742",
      "name": "Treylon Burks",
      "team": "WAS",
-     "prob": 14.1
+     "prob": 14.5
     },
     {
      "id": "00-0037809",
      "name": "Chig Okonkwo",
      "team": "WAS",
-     "prob": 13.3
+     "prob": 13.7
     }
    ]
   },
@@ -7155,7 +7151,7 @@
     "book": "NetBet"
    },
    "close_prob": 57.5,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -7245,7 +7241,7 @@
     "book": "NetBet"
    },
    "close_prob": 60.6,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0040122",
@@ -7332,7 +7328,7 @@
    "open_prob": 75.4,
    "open_fr": null,
    "close_prob": 78.6,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0039165",
@@ -7422,7 +7418,7 @@
     "book": "NetBet"
    },
    "close_prob": 70.2,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0033280",
@@ -7512,7 +7508,7 @@
     "book": "NetBet"
    },
    "close_prob": 57.4,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -7602,7 +7598,7 @@
     "book": "NetBet"
    },
    "close_prob": 73.1,
-   "closed_at": "2026-12-11T07:48+00:00",
+   "closed_at": "2026-12-11T21:57+00:00",
    "scorers": [
     {
      "id": "00-0040719",
@@ -7676,7 +7672,11 @@
      "team": "PIT",
      "prob": 9.8
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 38.5,
+    "wind": 20
+   }
   }
  }
 }
