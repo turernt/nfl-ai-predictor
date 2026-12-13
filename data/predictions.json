@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:51:51+00:00",
+  "generated_at": "2026-12-13T06:25:38+00:00",
   "season": 2026,
   "week": 14,
   "week_label": "Semaine 14",
@@ -11999,8 +11999,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 13,
-        "wind_kmh": 16,
+        "temp_c": 12,
+        "wind_kmh": 14,
         "precip_prob": 2,
         "windy": false
       },
@@ -12165,6 +12165,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 55.8,
+          "spread": -2.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 55.8,
           "spread": -2.5,
           "books": 29
@@ -13348,9 +13354,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
+        "temp_c": 11,
         "wind_kmh": 7,
-        "precip_prob": 2,
+        "precip_prob": 22,
         "windy": false
       },
       "round": null,
@@ -13517,6 +13523,12 @@
           "prob_home": 69.3,
           "spread": -5.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-13",
+          "prob_home": 69.3,
+          "spread": -5.5,
+          "books": 28
         }
       ]
     },
@@ -13557,7 +13569,7 @@
       "model_spread": -4.2,
       "model_prob_home": 64.3,
       "vegas_spread": -3.5,
-      "vegas_total": 35.5,
+      "vegas_total": 36.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -13837,7 +13849,7 @@
           "team": "ATL",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zaxetgy0p0ul6evlsf63",
-          "prob": 39.3,
+          "prob": 40.4,
           "season_tds": 8,
           "status": null,
           "games": 12,
@@ -13904,7 +13916,7 @@
           "team": "CLE",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/den1hzzomdxfcsgk88o5",
-          "prob": 24.4,
+          "prob": 25.2,
           "season_tds": 1,
           "status": null,
           "games": 7,
@@ -13971,7 +13983,7 @@
           "team": "CLE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/evzxqxsyr1m3ohchqcan",
-          "prob": 23.9,
+          "prob": 24.6,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -14038,7 +14050,7 @@
           "team": "ATL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y5mkxrljhsglpwl3ky94",
-          "prob": 23.5,
+          "prob": 24.4,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -14105,7 +14117,7 @@
           "team": "CLE",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxublmpnxx9uggsddwik",
-          "prob": 22.6,
+          "prob": 23.3,
           "season_tds": 4,
           "status": null,
           "games": 12,
@@ -14172,7 +14184,7 @@
           "team": "CLE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szca1v9butuqkjs7ekpm",
-          "prob": 21.0,
+          "prob": 21.7,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -14239,7 +14251,7 @@
           "team": "CLE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gewglvesah4ng9bznotk",
-          "prob": 19.0,
+          "prob": 19.6,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -14306,7 +14318,7 @@
           "team": "ATL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mzzh72ip9p7gqhkpsn4u",
-          "prob": 13.0,
+          "prob": 13.5,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -14373,7 +14385,7 @@
           "team": "ATL",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xczipzxvytnmvgznhhb4",
-          "prob": 11.5,
+          "prob": 12.0,
           "season_tds": 4,
           "status": "Questionable",
           "games": 12,
@@ -14440,7 +14452,7 @@
           "team": "ATL",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wubpwkurzpoj7n5gkvga",
-          "prob": 9.8,
+          "prob": 10.3,
           "season_tds": 1,
           "status": null,
           "games": 9,
@@ -14507,7 +14519,7 @@
           "team": "ATL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/unvrabuns2qjrjotregw",
-          "prob": 7.6,
+          "prob": 8.0,
           "season_tds": 0,
           "status": null,
           "games": 9,
@@ -14574,7 +14586,7 @@
           "team": "CLE",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",
-          "prob": 7.2,
+          "prob": 7.5,
           "season_tds": 0,
           "status": null,
           "games": 7,
@@ -14706,8 +14718,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 8,
-        "wind_kmh": 16,
-        "precip_prob": 17,
+        "wind_kmh": 15,
+        "precip_prob": 31,
         "windy": false
       },
       "round": null,
@@ -14871,6 +14883,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 61.2,
+          "spread": -3.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 61.2,
           "spread": -3.5,
           "books": 29
@@ -16243,6 +16261,12 @@
           "prob_home": 81.7,
           "spread": -9.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-13",
+          "prob_home": 81.7,
+          "spread": -9.5,
+          "books": 29
         }
       ]
     },
@@ -16283,7 +16307,7 @@
       "model_spread": 11.2,
       "model_prob_home": 16.6,
       "vegas_spread": 15.5,
-      "vegas_total": 40.5,
+      "vegas_total": 39.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -16563,7 +16587,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-          "prob": 45.1,
+          "prob": 44.4,
           "season_tds": 12,
           "status": "Questionable",
           "games": 12,
@@ -16630,7 +16654,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqxetflykjn9clz04k68",
-          "prob": 44.8,
+          "prob": 44.1,
           "season_tds": 5,
           "status": null,
           "games": 12,
@@ -16697,7 +16721,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdrq7yje01g4fvsikoga",
-          "prob": 41.6,
+          "prob": 40.9,
           "season_tds": 5,
           "status": null,
           "games": 7,
@@ -16764,7 +16788,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
-          "prob": 28.0,
+          "prob": 27.5,
           "season_tds": 4,
           "status": null,
           "games": 12,
@@ -16831,7 +16855,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/trqs4qje1ctnwxs9shwd",
-          "prob": 16.7,
+          "prob": 16.3,
           "season_tds": 1,
           "status": null,
           "games": 12,
@@ -16898,7 +16922,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mzfm6qlgvsa9i5bstqoa",
-          "prob": 15.9,
+          "prob": 15.5,
           "season_tds": 1,
           "status": null,
           "games": 8,
@@ -16965,7 +16989,7 @@
           "team": "MIA",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h0ds6lir4svszjcpc3hr",
-          "prob": 14.4,
+          "prob": 13.6,
           "season_tds": 2,
           "status": null,
           "games": 9,
@@ -17032,7 +17056,7 @@
           "team": "MIA",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nzqdkcpzcnspgfpflxcu",
-          "prob": 10.1,
+          "prob": 9.5,
           "season_tds": 1,
           "status": null,
           "games": 11,
@@ -17099,7 +17123,7 @@
           "team": "MIA",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nqqd4zjnxephjb4qziww",
-          "prob": 8.0,
+          "prob": 7.5,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -17166,7 +17190,7 @@
           "team": "MIA",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fm5rlhfcjhiiaaf1y5ss",
-          "prob": 7.7,
+          "prob": 7.3,
           "season_tds": 1,
           "status": null,
           "games": 11,
@@ -17233,7 +17257,7 @@
           "team": "MIA",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dyekrxw6yeuspzik5pg3",
-          "prob": 7.7,
+          "prob": 7.3,
           "season_tds": 1,
           "status": null,
           "games": 4,
@@ -17290,7 +17314,7 @@
           "team": "MIA",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sqj7ywvb2lymgykhzr7r",
-          "prob": 6.8,
+          "prob": 6.4,
           "season_tds": 0,
           "status": null,
           "games": 10,
@@ -17421,9 +17445,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 28,
-        "wind_kmh": 26,
-        "precip_prob": 8,
+        "temp_c": 27,
+        "wind_kmh": 25,
+        "precip_prob": 5,
         "windy": true
       },
       "round": null,
@@ -17598,6 +17622,12 @@
           "prob_home": 7.7,
           "spread": 15.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-13",
+          "prob_home": 7.7,
+          "spread": 15.5,
+          "books": 29
         }
       ]
     },
@@ -17638,7 +17668,7 @@
       "model_spread": 4.4,
       "model_prob_home": 35.1,
       "vegas_spread": 2.5,
-      "vegas_total": 42.5,
+      "vegas_total": 43.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -17890,7 +17920,7 @@
       },
       "projected_score": {
         "home": 20,
-        "away": 22
+        "away": 23
       },
       "confidence_score": "Faible",
       "tier": "Serré",
@@ -17918,7 +17948,7 @@
           "team": "DEN",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",
-          "prob": 46.3,
+          "prob": 47.2,
           "season_tds": 7,
           "status": null,
           "games": 8,
@@ -17985,7 +18015,7 @@
           "team": "NYJ",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pb9i8clrmkhwwjs7jndy",
-          "prob": 28.4,
+          "prob": 29.2,
           "season_tds": 2,
           "status": null,
           "games": 7,
@@ -18052,7 +18082,7 @@
           "team": "NYJ",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x78ebxfvyyuemrxyank1",
-          "prob": 27.4,
+          "prob": 28.1,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -18114,79 +18144,12 @@
           "scored_last": 1
         },
         {
-          "player_id": "00-0040134",
-          "name": "Pat Bryant",
-          "team": "DEN",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
-          "prob": 26.4,
-          "season_tds": 4,
-          "status": null,
-          "games": 8,
-          "snap": 60,
-          "xtd": 0.44,
-          "depth": "WR2",
-          "form": [
-            {
-              "week": 4,
-              "opp": "SF",
-              "car": 0,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 47,
-              "td": 0,
-              "snap": 36
-            },
-            {
-              "week": 9,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 56,
-              "td": 1,
-              "snap": 68
-            },
-            {
-              "week": 11,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 32,
-              "td": 0,
-              "snap": 55
-            },
-            {
-              "week": 12,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 7,
-              "rec": 4,
-              "yds": 42,
-              "td": 0,
-              "snap": 59
-            },
-            {
-              "week": 13,
-              "opp": "MIA",
-              "car": 0,
-              "tgt": 8,
-              "rec": 8,
-              "yds": 115,
-              "td": 2,
-              "snap": 61
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0037740",
           "name": "Garrett Wilson",
           "team": "NYJ",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bo2gf1ohffbzo0rd71kp",
-          "prob": 26.4,
+          "prob": 27.1,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -18248,12 +18211,79 @@
           "scored_last": 0
         },
         {
+          "player_id": "00-0040134",
+          "name": "Pat Bryant",
+          "team": "DEN",
+          "position": "WR",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
+          "prob": 27.0,
+          "season_tds": 4,
+          "status": null,
+          "games": 8,
+          "snap": 60,
+          "xtd": 0.44,
+          "depth": "WR2",
+          "form": [
+            {
+              "week": 4,
+              "opp": "SF",
+              "car": 0,
+              "tgt": 3,
+              "rec": 3,
+              "yds": 47,
+              "td": 0,
+              "snap": 36
+            },
+            {
+              "week": 9,
+              "opp": "CAR",
+              "car": 0,
+              "tgt": 5,
+              "rec": 4,
+              "yds": 56,
+              "td": 1,
+              "snap": 68
+            },
+            {
+              "week": 11,
+              "opp": "LV",
+              "car": 0,
+              "tgt": 4,
+              "rec": 3,
+              "yds": 32,
+              "td": 0,
+              "snap": 55
+            },
+            {
+              "week": 12,
+              "opp": "PIT",
+              "car": 0,
+              "tgt": 7,
+              "rec": 4,
+              "yds": 42,
+              "td": 0,
+              "snap": 59
+            },
+            {
+              "week": 13,
+              "opp": "MIA",
+              "car": 0,
+              "tgt": 8,
+              "rec": 8,
+              "yds": 115,
+              "td": 2,
+              "snap": 61
+            }
+          ],
+          "scored_last": 2
+        },
+        {
           "player_id": "00-0034348",
           "name": "Courtland Sutton",
           "team": "DEN",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqwmqcrlrwmqcvfuguhs",
-          "prob": 23.3,
+          "prob": 23.9,
           "season_tds": 2,
           "status": null,
           "games": 11,
@@ -18320,7 +18350,7 @@
           "team": "DEN",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",
-          "prob": 21.8,
+          "prob": 22.3,
           "season_tds": 3,
           "status": null,
           "games": 7,
@@ -18387,7 +18417,7 @@
           "team": "NYJ",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwwacoa3pqapd7pgahfx",
-          "prob": 20.6,
+          "prob": 21.2,
           "season_tds": 2,
           "status": null,
           "games": 8,
@@ -18454,7 +18484,7 @@
           "team": "NYJ",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lmua2lbg0m77ibvydvaq",
-          "prob": 20.1,
+          "prob": 20.7,
           "season_tds": 2,
           "status": null,
           "games": 4,
@@ -18511,7 +18541,7 @@
           "team": "DEN",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvo9xatffmqn9lnukpgk",
-          "prob": 16.8,
+          "prob": 17.3,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -18578,7 +18608,7 @@
           "team": "NYJ",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lejmnygqgkeu7ujr7x36",
-          "prob": 15.7,
+          "prob": 16.2,
           "season_tds": 2,
           "status": null,
           "games": 9,
@@ -18645,7 +18675,7 @@
           "team": "DEN",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gkh7m1jedon9mwn5jlf1",
-          "prob": 15.2,
+          "prob": 15.6,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -18752,9 +18782,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
-        "wind_kmh": 18,
-        "precip_prob": 2,
+        "temp_c": 11,
+        "wind_kmh": 14,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -18910,6 +18940,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 40.8,
+          "spread": 2.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 40.8,
           "spread": 2.5,
           "books": 29
@@ -20084,8 +20120,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 11,
-        "wind_kmh": 15,
-        "precip_prob": 2,
+        "wind_kmh": 13,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -20249,6 +20285,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 58.2,
+          "spread": -2.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 58.2,
           "spread": -2.5,
           "books": 29
@@ -21424,9 +21466,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 13,
-        "wind_kmh": 18,
-        "precip_prob": 2,
+        "temp_c": 12,
+        "wind_kmh": 16,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -21590,6 +21632,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 39.9,
+          "spread": 3.0,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 39.9,
           "spread": 3.0,
           "books": 29
@@ -22732,9 +22780,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 10,
-        "precip_prob": 34,
+        "temp_c": 10,
+        "wind_kmh": 13,
+        "precip_prob": 35,
         "windy": false
       },
       "round": null,
@@ -22890,6 +22938,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 43.0,
+          "spread": 2.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 43.0,
           "spread": 2.5,
           "books": 29
@@ -24226,6 +24280,12 @@
           "prob_home": 60.6,
           "spread": -3.0,
           "books": 29
+        },
+        {
+          "date": "2026-12-13",
+          "prob_home": 60.6,
+          "spread": -3.0,
+          "books": 29
         }
       ]
     },
@@ -25379,8 +25439,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 8,
-        "wind_kmh": 7,
-        "precip_prob": 70,
+        "wind_kmh": 10,
+        "precip_prob": 58,
         "windy": false
       },
       "round": null,
@@ -25536,6 +25596,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 79.9,
+          "spread": -9.5,
+          "books": 28
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 79.9,
           "spread": -9.5,
           "books": 28
@@ -26669,8 +26735,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 14,
-        "wind_kmh": 16,
+        "temp_c": 15,
+        "wind_kmh": 14,
         "precip_prob": 0,
         "windy": false
       },
@@ -26827,6 +26893,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 70.4,
+          "spread": -6.0,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 70.4,
           "spread": -6.0,
           "books": 29
@@ -27996,8 +28068,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": -4,
-        "wind_kmh": 7,
+        "temp_c": -3,
+        "wind_kmh": 9,
         "precip_prob": 0,
         "windy": false
       },
@@ -28157,6 +28229,12 @@
           "prob_home": 42.9,
           "spread": 2.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-13",
+          "prob_home": 42.9,
+          "spread": 2.5,
+          "books": 29
         }
       ]
     },
@@ -28197,7 +28275,7 @@
       "model_spread": -2.5,
       "model_prob_home": 58.6,
       "vegas_spread": -6.5,
-      "vegas_total": 38.5,
+      "vegas_total": 37.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -28477,7 +28555,7 @@
           "team": "JAX",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
-          "prob": 38.5,
+          "prob": 37.6,
           "season_tds": 8,
           "status": null,
           "games": 10,
@@ -28544,7 +28622,7 @@
           "team": "JAX",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pknd5uajvpvfd8c744im",
-          "prob": 31.4,
+          "prob": 30.6,
           "season_tds": 7,
           "status": null,
           "games": 12,
@@ -28611,7 +28689,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
-          "prob": 30.0,
+          "prob": 29.3,
           "season_tds": 6,
           "status": null,
           "games": 10,
@@ -28678,7 +28756,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zrs4ij8mvw7wr1uujwew",
-          "prob": 27.8,
+          "prob": 27.1,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -28745,7 +28823,7 @@
           "team": "PIT",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dkiteytgnxar1mpaxcxv",
-          "prob": 23.8,
+          "prob": 22.9,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -28812,7 +28890,7 @@
           "team": "PIT",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kxql4sjfelubhxawu2zh",
-          "prob": 20.1,
+          "prob": 19.4,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -28879,7 +28957,7 @@
           "team": "PIT",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyrdsypgggjshiaygkr7",
-          "prob": 19.2,
+          "prob": 18.4,
           "season_tds": 7,
           "status": null,
           "games": 12,
@@ -28946,7 +29024,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwb3wyhoqqq52mfiyxxc",
-          "prob": 18.2,
+          "prob": 17.7,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -29013,7 +29091,7 @@
           "team": "JAX",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
-          "prob": 17.7,
+          "prob": 17.2,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -29080,7 +29158,7 @@
           "team": "PIT",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rsbtypbsvxux94vokb5q",
-          "prob": 15.6,
+          "prob": 15.0,
           "season_tds": 1,
           "status": null,
           "games": 11,
@@ -29147,7 +29225,7 @@
           "team": "PIT",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/inwx7uipfktapaump5pj",
-          "prob": 13.1,
+          "prob": 12.6,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -29214,7 +29292,7 @@
           "team": "PIT",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mx2bxccuzmdvzbksypws",
-          "prob": 9.8,
+          "prob": 9.4,
           "season_tds": 1,
           "status": null,
           "games": 9,
@@ -29283,9 +29361,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 16,
+        "temp_c": 18,
         "wind_kmh": 8,
-        "precip_prob": 71,
+        "precip_prob": 97,
         "windy": false
       },
       "round": null,
@@ -29441,6 +29519,12 @@
         },
         {
           "date": "2026-12-12",
+          "prob_home": 73.1,
+          "spread": -6.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-13",
           "prob_home": 73.1,
           "spread": -6.5,
           "books": 29
@@ -30519,7 +30603,7 @@
         "team": "DEN",
         "position": "RB",
         "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",
-        "prob": 46.3,
+        "prob": 47.2,
         "season_tds": 7,
         "status": null,
         "games": 8,
@@ -30581,7 +30665,7 @@
         "scored_last": 4,
         "game_id": "2026_14_DEN_NYJ",
         "opponent": "NYJ",
-        "fair_odds": 2.16,
+        "fair_odds": 2.12,
         "hist": {
           "label": "40 à 50 %",
           "min": 40,
@@ -30591,74 +30675,74 @@
         }
       },
       {
-        "player_id": "00-0036275",
-        "name": "D'Andre Swift",
-        "team": "CHI",
-        "position": "RB",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-        "prob": 45.1,
-        "season_tds": 12,
-        "status": "Questionable",
+        "player_id": "00-0036963",
+        "name": "Amon-Ra St. Brown",
+        "team": "DET",
+        "position": "WR",
+        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
+        "prob": 44.7,
+        "season_tds": 8,
+        "status": null,
         "games": 12,
-        "snap": 53,
-        "xtd": 0.78,
-        "depth": "RB1",
+        "snap": 81,
+        "xtd": 0.41,
+        "depth": "WR1",
         "form": [
           {
-            "week": 8,
-            "opp": "SEA",
-            "car": 27,
-            "tgt": 3,
-            "rec": 2,
-            "yds": 79,
-            "td": 3,
-            "snap": 77
+            "week": 9,
+            "opp": "MIA",
+            "car": 0,
+            "tgt": 10,
+            "rec": 8,
+            "yds": 86,
+            "td": 0,
+            "snap": 75
           },
           {
-            "week": 9,
-            "opp": "TB",
-            "car": 12,
-            "tgt": 1,
-            "rec": 0,
-            "yds": 31,
-            "td": 0,
-            "snap": 72
+            "week": 10,
+            "opp": "NE",
+            "car": 0,
+            "tgt": 5,
+            "rec": 4,
+            "yds": 98,
+            "td": 2,
+            "snap": 66
           },
           {
             "week": 11,
-            "opp": "NO",
-            "car": 13,
-            "tgt": 2,
-            "rec": 2,
-            "yds": 59,
+            "opp": "TB",
+            "car": 0,
+            "tgt": 6,
+            "rec": 5,
+            "yds": 37,
             "td": 1,
-            "snap": 46
+            "snap": 79
           },
           {
             "week": 12,
-            "opp": "DET",
-            "car": 9,
-            "tgt": 8,
+            "opp": "CHI",
+            "car": 0,
+            "tgt": 10,
             "rec": 7,
-            "yds": 162,
-            "td": 1,
-            "snap": 49
+            "yds": 146,
+            "td": 0,
+            "snap": 86
           },
           {
             "week": 13,
-            "opp": "JAX",
-            "car": 12,
-            "tgt": 1,
-            "rec": 0,
-            "yds": 35,
+            "opp": "ATL",
+            "car": 0,
+            "tgt": 9,
+            "rec": 6,
+            "yds": 61,
             "td": 0,
-            "snap": 47
+            "snap": 86
           }
         ],
-        "scored_last": 3,
-        "game_id": "2026_14_CHI_MIA",
-        "opponent": "MIA",
-        "fair_odds": 2.22,
+        "scored_last": 2,
+        "game_id": "2026_14_TEN_DET",
+        "opponent": "TEN",
+        "fair_odds": 2.24,
         "hist": {
           "label": "40 à 50 %",
           "min": 40,
@@ -30707,7 +30791,7 @@
     "type": "consensus",
     "games": 14,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-12T11:51:47+00:00",
     "credits": "434"
   },
@@ -31487,7 +31571,7 @@
       "team": "DEN",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",
-      "prob": 46.3,
+      "prob": 47.2,
       "season_tds": 7,
       "status": null,
       "games": 8,
@@ -31551,73 +31635,73 @@
       "opponent": "NYJ"
     },
     {
-      "player_id": "00-0036275",
-      "name": "D'Andre Swift",
-      "team": "CHI",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-      "prob": 45.1,
-      "season_tds": 12,
-      "status": "Questionable",
+      "player_id": "00-0036963",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
+      "prob": 44.7,
+      "season_tds": 8,
+      "status": null,
       "games": 12,
-      "snap": 53,
-      "xtd": 0.78,
-      "depth": "RB1",
+      "snap": 81,
+      "xtd": 0.41,
+      "depth": "WR1",
       "form": [
         {
-          "week": 8,
-          "opp": "SEA",
-          "car": 27,
-          "tgt": 3,
-          "rec": 2,
-          "yds": 79,
-          "td": 3,
-          "snap": 77
+          "week": 9,
+          "opp": "MIA",
+          "car": 0,
+          "tgt": 10,
+          "rec": 8,
+          "yds": 86,
+          "td": 0,
+          "snap": 75
         },
         {
-          "week": 9,
-          "opp": "TB",
-          "car": 12,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 31,
-          "td": 0,
-          "snap": 72
+          "week": 10,
+          "opp": "NE",
+          "car": 0,
+          "tgt": 5,
+          "rec": 4,
+          "yds": 98,
+          "td": 2,
+          "snap": 66
         },
         {
           "week": 11,
-          "opp": "NO",
-          "car": 13,
-          "tgt": 2,
-          "rec": 2,
-          "yds": 59,
+          "opp": "TB",
+          "car": 0,
+          "tgt": 6,
+          "rec": 5,
+          "yds": 37,
           "td": 1,
-          "snap": 46
+          "snap": 79
         },
         {
           "week": 12,
-          "opp": "DET",
-          "car": 9,
-          "tgt": 8,
+          "opp": "CHI",
+          "car": 0,
+          "tgt": 10,
           "rec": 7,
-          "yds": 162,
-          "td": 1,
-          "snap": 49
+          "yds": 146,
+          "td": 0,
+          "snap": 86
         },
         {
           "week": 13,
-          "opp": "JAX",
-          "car": 12,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 35,
+          "opp": "ATL",
+          "car": 0,
+          "tgt": 9,
+          "rec": 6,
+          "yds": 61,
           "td": 0,
-          "snap": 47
+          "snap": 86
         }
       ],
-      "scored_last": 3,
-      "game_id": "2026_14_CHI_MIA",
-      "opponent": "MIA"
+      "scored_last": 2,
+      "game_id": "2026_14_TEN_DET",
+      "opponent": "TEN"
     }
   ],
   "scorer_model": {
@@ -40729,7 +40813,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-12T11:51:51+00:00",
+    "generated_at": "2026-12-13T06:25:38+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2944
