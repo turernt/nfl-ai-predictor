@@ -6433,75 +6433,90 @@
      "id": "00-0039361",
      "name": "Bucky Irving",
      "team": "TB",
-     "prob": 51.9
+     "prob": 51.9,
+     "scored": false
     },
     {
      "id": "00-0032764",
      "name": "Derrick Henry",
      "team": "BAL",
-     "prob": 48.2
+     "prob": 48.2,
+     "scored": true
     },
     {
      "id": "00-0039064",
      "name": "Zay Flowers",
      "team": "BAL",
-     "prob": 31.6
+     "prob": 31.6,
+     "scored": true
     },
     {
      "id": "00-0034975",
      "name": "Justice Hill",
      "team": "BAL",
-     "prob": 28.8
+     "prob": 28.8,
+     "scored": false
     },
     {
      "id": "00-0040129",
      "name": "Emeka Egbuka",
      "team": "TB",
-     "prob": 26.9
+     "prob": 26.9,
+     "scored": false
     },
     {
      "id": "00-0038129",
      "name": "Cade Otton",
      "team": "TB",
-     "prob": 17.4
+     "prob": 17.4,
+     "scored": true
     },
     {
      "id": "00-0034753",
      "name": "Mark Andrews",
      "team": "BAL",
-     "prob": 17.1
+     "prob": 17.1,
+     "scored": false
     },
     {
      "id": "00-0041048",
      "name": "Ted Hurst III",
      "team": "TB",
-     "prob": 17.0
+     "prob": 17.0,
+     "scored": true
     },
     {
      "id": "00-0034855",
      "name": "Baker Mayfield",
      "team": "TB",
-     "prob": 16.7
+     "prob": 16.7,
+     "scored": false
     },
     {
      "id": "00-0040870",
      "name": "Ja'Kobi Lane",
      "team": "BAL",
-     "prob": 13.6
+     "prob": 13.6,
+     "scored": false
     },
     {
      "id": "00-0033119",
      "name": "Jacoby Brissett",
      "team": "BAL",
-     "prob": 13.5
+     "prob": 13.5,
+     "scored": false
     },
     {
      "id": "00-0033921",
      "name": "Chris Godwin Jr.",
      "team": "TB",
-     "prob": 11.5
+     "prob": 11.5,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "33-32",
+   "close_mkt": 55.4
   },
   "2026_14_NO_CAR": {
    "season": 2026,
@@ -6523,75 +6538,90 @@
      "id": "00-0036555",
      "name": "Chuba Hubbard",
      "team": "CAR",
-     "prob": 66.9
+     "prob": 66.9,
+     "scored": true
     },
     {
      "id": "00-0040124",
      "name": "Tetairoa McMillan",
      "team": "CAR",
-     "prob": 38.6
+     "prob": 38.6,
+     "scored": true
     },
     {
      "id": "00-0039424",
      "name": "Devaughn Vele",
      "team": "NO",
-     "prob": 36.2
+     "prob": 36.2,
+     "scored": false
     },
     {
      "id": "00-0039491",
      "name": "Jalen Coker",
      "team": "CAR",
-     "prob": 34.2
+     "prob": 34.2,
+     "scored": false
     },
     {
      "id": "00-0037005",
      "name": "Tommy Tremble",
      "team": "CAR",
-     "prob": 24.4
+     "prob": 24.4,
+     "scored": true
     },
     {
      "id": "00-0036973",
      "name": "Travis Etienne",
      "team": "NO",
-     "prob": 23.7
+     "prob": 23.7,
+     "scored": true
     },
     {
      "id": "00-0037239",
      "name": "Chris Olave",
      "team": "NO",
-     "prob": 21.8
+     "prob": 21.8,
+     "scored": true
     },
     {
      "id": "00-0039373",
      "name": "Audric Estime",
      "team": "NO",
-     "prob": 20.2
+     "prob": 20.2,
+     "scored": false
     },
     {
      "id": "00-0033906",
      "name": "Alvin Kamara",
      "team": "NO",
-     "prob": 18.6
+     "prob": 18.6,
+     "scored": false
     },
     {
      "id": "00-0035644",
      "name": "Noah Fant",
      "team": "NO",
-     "prob": 17.7
+     "prob": 17.7,
+     "scored": false
     },
     {
      "id": "00-0040187",
      "name": "Mitchell Evans",
      "team": "CAR",
-     "prob": 14.8
+     "prob": 14.8,
+     "scored": false
     },
     {
      "id": "00-0031610",
      "name": "Darren Waller",
      "team": "CAR",
-     "prob": 14.7
+     "prob": 14.7,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "35-52",
+   "close_mkt": 71.6
   },
   "2026_14_ATL_CLE": {
    "season": 2026,
@@ -6613,75 +6643,90 @@
      "id": "00-0038542",
      "name": "Bijan Robinson",
      "team": "ATL",
-     "prob": 40.4
+     "prob": 40.4,
+     "scored": true
     },
     {
      "id": "00-0040162",
      "name": "Dylan Sampson",
      "team": "CLE",
-     "prob": 25.2
+     "prob": 25.2,
+     "scored": false
     },
     {
      "id": "00-0041547",
      "name": "KC Concepcion",
      "team": "CLE",
-     "prob": 24.6
+     "prob": 24.6,
+     "scored": false
     },
     {
      "id": "00-0037238",
      "name": "Drake London",
      "team": "ATL",
-     "prob": 24.4
+     "prob": 24.4,
+     "scored": true
     },
     {
      "id": "00-0040663",
      "name": "Harold Fannin Jr.",
      "team": "CLE",
-     "prob": 23.3
+     "prob": 23.3,
+     "scored": true
     },
     {
      "id": "00-0036407",
      "name": "Jerry Jeudy",
      "team": "CLE",
-     "prob": 21.7
+     "prob": 21.7,
+     "scored": false
     },
     {
      "id": "00-0041037",
      "name": "Denzel Boston",
      "team": "CLE",
-     "prob": 19.6
+     "prob": 19.6,
+     "scored": false
     },
     {
      "id": "00-0037741",
      "name": "Jahan Dotson",
      "team": "ATL",
-     "prob": 13.5
+     "prob": 13.5,
+     "scored": false
     },
     {
      "id": "00-0036970",
      "name": "Kyle Pitts",
      "team": "ATL",
-     "prob": 12.0
+     "prob": 12.0,
+     "scored": false
     },
     {
      "id": "00-0036429",
      "name": "Charlie Woerner",
      "team": "ATL",
-     "prob": 10.3
+     "prob": 10.3,
+     "scored": false
     },
     {
      "id": "00-0036463",
      "name": "Chris Blair",
      "team": "ATL",
-     "prob": 8.0
+     "prob": 8.0,
+     "scored": false
     },
     {
      "id": "00-0040466",
      "name": "Raheim Sanders",
      "team": "CLE",
-     "prob": 7.5
+     "prob": 7.5,
+     "scored": true
     }
-   ]
+   ],
+   "result": "V",
+   "score": "13-27",
+   "close_mkt": 63.3
   },
   "2026_14_TEN_DET": {
    "season": 2026,
@@ -6703,75 +6748,90 @@
      "id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "prob": 63.4
+     "prob": 63.4,
+     "scored": false
     },
     {
      "id": "00-0035261",
      "name": "Tony Pollard",
      "team": "TEN",
-     "prob": 49.5
+     "prob": 49.5,
+     "scored": true
     },
     {
      "id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "prob": 44.7
+     "prob": 44.7,
+     "scored": true
     },
     {
      "id": "00-0037240",
      "name": "Jameson Williams",
      "team": "DET",
-     "prob": 42.2
+     "prob": 42.2,
+     "scored": true
     },
     {
      "id": "00-0039065",
      "name": "Sam LaPorta",
      "team": "DET",
-     "prob": 39.3
+     "prob": 39.3,
+     "scored": false
     },
     {
      "id": "00-0040669",
      "name": "Isaac TeSlaa",
      "team": "DET",
-     "prob": 28.8
+     "prob": 28.8,
+     "scored": false
     },
     {
      "id": "00-0040676",
      "name": "Cam Ward",
      "team": "TEN",
-     "prob": 28.3
+     "prob": 28.3,
+     "scored": false
     },
     {
      "id": "00-0041438",
      "name": "Carnell Tate",
      "team": "TEN",
-     "prob": 25.9
+     "prob": 25.9,
+     "scored": true
     },
     {
      "id": "00-0040170",
      "name": "Elic Ayomanor",
      "team": "TEN",
-     "prob": 23.8
+     "prob": 23.8,
+     "scored": false
     },
     {
      "id": "00-0039364",
      "name": "Sione Vaki",
      "team": "DET",
-     "prob": 14.9
+     "prob": 14.9,
+     "scored": false
     },
     {
      "id": "00-0038115",
      "name": "Daniel Bellinger",
      "team": "TEN",
-     "prob": 13.0
+     "prob": 13.0,
+     "scored": false
     },
     {
      "id": "00-0040584",
      "name": "Gunnar Helm",
      "team": "TEN",
-     "prob": 12.9
+     "prob": 12.9,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "24-31",
+   "close_mkt": 82.2
   },
   "2026_14_CHI_MIA": {
    "season": 2026,
@@ -6793,79 +6853,95 @@
      "id": "00-0036275",
      "name": "D'Andre Swift",
      "team": "CHI",
-     "prob": 44.4
+     "prob": 44.4,
+     "scored": false
     },
     {
      "id": "00-0039919",
      "name": "Rome Odunze",
      "team": "CHI",
-     "prob": 44.1
+     "prob": 44.1,
+     "scored": false
     },
     {
      "id": "00-0040236",
      "name": "Kyle Monangai",
      "team": "CHI",
-     "prob": 40.9
+     "prob": 40.9,
+     "scored": true
     },
     {
      "id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
-     "prob": 27.5
+     "prob": 27.5,
+     "scored": true
     },
     {
      "id": "00-0032464",
      "name": "Kalif Raymond",
      "team": "CHI",
-     "prob": 16.3
+     "prob": 16.3,
+     "scored": true
     },
     {
      "id": "00-0039021",
      "name": "Roschon Johnson",
      "team": "CHI",
-     "prob": 15.5
+     "prob": 15.5,
+     "scored": false
     },
     {
      "id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
-     "prob": 13.6
+     "prob": 13.6,
+     "scored": true
     },
     {
      "id": "00-0037252",
      "name": "Greg Dulcich",
      "team": "MIA",
-     "prob": 9.5
+     "prob": 9.5,
+     "scored": false
     },
     {
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 7.5
+     "prob": 7.5,
+     "scored": false
     },
     {
      "id": "00-0041525",
      "name": "Chris Bell",
      "team": "MIA",
-     "prob": 7.3
+     "prob": 7.3,
+     "scored": false
     },
     {
      "id": "00-0040014",
      "name": "Kyle McCord",
      "team": "MIA",
-     "prob": 7.3
+     "prob": 7.3,
+     "scored": false
     },
     {
      "id": "00-0039874",
      "name": "Jaylen Wright",
      "team": "MIA",
-     "prob": 6.4
+     "prob": 6.4,
+     "scored": true
     }
    ],
    "wind_total": {
     "line": 39.5,
-    "wind": 25
-   }
+    "wind": 25,
+    "under": false
+   },
+   "result": "V",
+   "score": "29-23",
+   "close_mkt": 92.0
   },
   "2026_14_DEN_NYJ": {
    "season": 2026,
@@ -6887,75 +6963,90 @@
      "id": "00-0041496",
      "name": "Jonah Coleman",
      "team": "DEN",
-     "prob": 47.2
+     "prob": 47.2,
+     "scored": true
     },
     {
      "id": "00-0038120",
      "name": "Breece Hall",
      "team": "NYJ",
-     "prob": 29.2
+     "prob": 29.2,
+     "scored": false
     },
     {
      "id": "00-0039794",
      "name": "Braelon Allen",
      "team": "NYJ",
-     "prob": 28.1
+     "prob": 28.1,
+     "scored": false
     },
     {
      "id": "00-0037740",
      "name": "Garrett Wilson",
      "team": "NYJ",
-     "prob": 27.1
+     "prob": 27.1,
+     "scored": false
     },
     {
      "id": "00-0040134",
      "name": "Pat Bryant",
      "team": "DEN",
-     "prob": 27.0
+     "prob": 27.0,
+     "scored": true
     },
     {
      "id": "00-0034348",
      "name": "Courtland Sutton",
      "team": "DEN",
-     "prob": 23.9
+     "prob": 23.9,
+     "scored": false
     },
     {
      "id": "00-0040730",
      "name": "RJ Harvey",
      "team": "DEN",
-     "prob": 22.3
+     "prob": 22.3,
+     "scored": false
     },
     {
      "id": "00-0039890",
      "name": "Adonai Mitchell",
      "team": "NYJ",
-     "prob": 21.2
+     "prob": 21.2,
+     "scored": true
     },
     {
      "id": "00-0041511",
      "name": "Omar Cooper Jr.",
      "team": "NYJ",
-     "prob": 20.7
+     "prob": 20.7,
+     "scored": false
     },
     {
      "id": "00-0039732",
      "name": "Bo Nix",
      "team": "DEN",
-     "prob": 17.3
+     "prob": 17.3,
+     "scored": false
     },
     {
      "id": "00-0040736",
      "name": "Mason Taylor",
      "team": "NYJ",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": false
     },
     {
      "id": "00-0036613",
      "name": "Jaylen Waddle",
      "team": "DEN",
-     "prob": 15.6
+     "prob": 15.6,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "24-22",
+   "close_mkt": 62.8
   },
   "2026_14_IND_PHI": {
    "season": 2026,
@@ -6977,75 +7068,90 @@
      "id": "00-0036223",
      "name": "Jonathan Taylor",
      "team": "IND",
-     "prob": 48.1
+     "prob": 48.1,
+     "scored": true
     },
     {
      "id": "00-0036912",
      "name": "DeVonta Smith",
      "team": "PHI",
-     "prob": 35.1
+     "prob": 35.1,
+     "scored": false
     },
     {
      "id": "00-0034844",
      "name": "Saquon Barkley",
      "team": "PHI",
-     "prob": 34.4
+     "prob": 34.4,
+     "scored": false
     },
     {
      "id": "00-0040867",
      "name": "Makai Lemon",
      "team": "PHI",
-     "prob": 26.1
+     "prob": 26.1,
+     "scored": false
     },
     {
      "id": "00-0040024",
      "name": "Darius Cooper",
      "team": "PHI",
-     "prob": 25.1
+     "prob": 25.1,
+     "scored": false
     },
     {
      "id": "00-0039746",
      "name": "Will Shipley",
      "team": "PHI",
-     "prob": 22.2
+     "prob": 22.2,
+     "scored": false
     },
     {
      "id": "00-0040128",
      "name": "Tyler Warren",
      "team": "IND",
-     "prob": 21.8
+     "prob": 21.8,
+     "scored": false
     },
     {
      "id": "00-0032951",
      "name": "Laquon Treadwell",
      "team": "IND",
-     "prob": 18.2
+     "prob": 18.2,
+     "scored": false
     },
     {
      "id": "00-0039398",
      "name": "Joe Milton III",
      "team": "PHI",
-     "prob": 15.0
+     "prob": 15.0,
+     "scored": false
     },
     {
      "id": "00-0039164",
      "name": "Anthony Richardson",
      "team": "IND",
-     "prob": 13.5
+     "prob": 13.5,
+     "scored": false
     },
     {
      "id": "00-0041125",
      "name": "Seth McGowan",
      "team": "IND",
-     "prob": 10.9
+     "prob": 10.9,
+     "scored": false
     },
     {
      "id": "00-0035021",
      "name": "Ashton Dulin",
      "team": "IND",
-     "prob": 6.8
+     "prob": 6.8,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "27-0",
+   "close_mkt": 59.0
   },
   "2026_14_HOU_WAS": {
    "season": 2026,
@@ -7067,75 +7173,90 @@
      "id": "00-0040242",
      "name": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 35.4
+     "prob": 35.4,
+     "scored": false
     },
     {
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 35.3
+     "prob": 35.3,
+     "scored": false
     },
     {
      "id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
-     "prob": 31.5
+     "prob": 31.5,
+     "scored": false
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 28.1
+     "prob": 28.1,
+     "scored": true
     },
     {
      "id": "00-0031588",
      "name": "Stefon Diggs",
      "team": "WAS",
-     "prob": 25.9
+     "prob": 25.9,
+     "scored": false
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 21.8
+     "prob": 21.8,
+     "scored": false
     },
     {
      "id": "00-0039849",
      "name": "Marvin Harrison Jr.",
      "team": "HOU",
-     "prob": 20.6
+     "prob": 20.6,
+     "scored": false
     },
     {
      "id": "00-0037256",
      "name": "Rachaad White",
      "team": "WAS",
-     "prob": 17.2
+     "prob": 17.2,
+     "scored": false
     },
     {
      "id": "00-0041472",
      "name": "Marlin Klein",
      "team": "HOU",
-     "prob": 16.0
+     "prob": 16.0,
+     "scored": false
     },
     {
      "id": "00-0037742",
      "name": "Treylon Burks",
      "team": "WAS",
-     "prob": 15.2
+     "prob": 15.2,
+     "scored": false
     },
     {
      "id": "00-0037809",
      "name": "Chig Okonkwo",
      "team": "WAS",
-     "prob": 14.3
+     "prob": 14.3,
+     "scored": false
     },
     {
      "id": "00-0033699",
      "name": "Austin Ekeler",
      "team": "WAS",
-     "prob": 10.7
+     "prob": 10.7,
+     "scored": true
     }
-   ]
+   ],
+   "result": "D",
+   "score": "19-22",
+   "close_mkt": 59.9
   },
   "2026_14_KC_CIN": {
    "season": 2026,
@@ -7157,75 +7278,90 @@
      "id": "00-0038134",
      "name": "Kenneth Walker III",
      "team": "KC",
-     "prob": 54.3
+     "prob": 54.3,
+     "scored": false
     },
     {
      "id": "00-0041013",
      "name": "Emmett Johnson",
      "team": "KC",
-     "prob": 42.0
+     "prob": 42.0,
+     "scored": false
     },
     {
      "id": "00-0036900",
      "name": "Ja'Marr Chase",
      "team": "CIN",
-     "prob": 37.3
+     "prob": 37.3,
+     "scored": false
     },
     {
      "id": "00-0038597",
      "name": "Chase Brown",
      "team": "CIN",
-     "prob": 34.4
+     "prob": 34.4,
+     "scored": true
     },
     {
      "id": "00-0036410",
      "name": "Tee Higgins",
      "team": "CIN",
-     "prob": 32.6
+     "prob": 32.6,
+     "scored": false
     },
     {
      "id": "00-0030506",
      "name": "Travis Kelce",
      "team": "KC",
-     "prob": 29.3
+     "prob": 29.3,
+     "scored": true
     },
     {
      "id": "00-0033526",
      "name": "Samaje Perine",
      "team": "CIN",
-     "prob": 28.3
+     "prob": 28.3,
+     "scored": false
     },
     {
      "id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
-     "prob": 24.6
+     "prob": 24.6,
+     "scored": false
     },
     {
      "id": "00-0039894",
      "name": "Xavier Worthy",
      "team": "KC",
-     "prob": 23.5
+     "prob": 23.5,
+     "scored": false
     },
     {
      "id": "00-0036442",
      "name": "Joe Burrow",
      "team": "CIN",
-     "prob": 22.7
+     "prob": 22.7,
+     "scored": true
     },
     {
      "id": "00-0038997",
      "name": "Josh Downs",
      "team": "KC",
-     "prob": 18.2
+     "prob": 18.2,
+     "scored": false
     },
     {
      "id": "00-0041069",
      "name": "Colbie Young",
      "team": "CIN",
-     "prob": 17.6
+     "prob": 17.6,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "20-30",
+   "close_mkt": 54.7
   },
   "2026_14_LAC_LV": {
    "season": 2026,
@@ -7507,80 +7643,80 @@
     "price": 1.61,
     "book": "NetBet"
    },
-   "close_prob": 57.1,
-   "closed_at": "2026-12-13T06:25+00:00",
+   "close_prob": 57.8,
+   "closed_at": "2026-12-14T00:05+00:00",
    "scorers": [
     {
      "id": "00-0037248",
      "name": "James Cook",
      "team": "BUF",
-     "prob": 54.4
+     "prob": 55.2
     },
     {
      "id": "00-0040667",
      "name": "Matthew Golden",
      "team": "GB",
-     "prob": 36.5
+     "prob": 37.3
     },
     {
      "id": "00-0034857",
      "name": "Josh Allen",
      "team": "BUF",
-     "prob": 35.9
+     "prob": 36.6
     },
     {
      "id": "00-0038124",
      "name": "Christian Watson",
      "team": "GB",
-     "prob": 31.6
+     "prob": 32.3
     },
     {
      "id": "00-0035700",
      "name": "Josh Jacobs",
      "team": "GB",
-     "prob": 30.0
+     "prob": 30.7
     },
     {
      "id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
-     "prob": 29.8
+     "prob": 30.4
     },
     {
      "id": "00-0038996",
      "name": "Tucker Kraft",
      "team": "GB",
-     "prob": 28.7
+     "prob": 29.4
     },
     {
      "id": "00-0037261",
      "name": "Khalil Shakir",
      "team": "BUF",
-     "prob": 25.5
+     "prob": 26.0
     },
     {
      "id": "00-0038933",
      "name": "Dalton Kincaid",
      "team": "BUF",
-     "prob": 20.3
+     "prob": 20.8
     },
     {
      "id": "00-0039901",
      "name": "Keon Coleman",
      "team": "BUF",
-     "prob": 20.0
+     "prob": 20.4
     },
     {
      "id": "00-0040142",
      "name": "Kaleb Johnson",
      "team": "GB",
-     "prob": 17.2
+     "prob": 17.6
     },
     {
      "id": "00-0039811",
      "name": "MarShawn Lloyd",
      "team": "GB",
-     "prob": 14.5
+     "prob": 14.9
     }
    ]
   },
@@ -7597,15 +7733,9 @@
     "price": 1.29,
     "book": "NetBet"
    },
-   "close_prob": 73.1,
-   "closed_at": "2026-12-13T06:25+00:00",
+   "close_prob": 72.6,
+   "closed_at": "2026-12-14T00:05+00:00",
    "scorers": [
-    {
-     "id": "00-0040719",
-     "name": "Bhayshul Tuten",
-     "team": "JAX",
-     "prob": 37.6
-    },
     {
      "id": "00-0038611",
      "name": "Chris Rodriguez Jr.",
@@ -7613,16 +7743,16 @@
      "prob": 30.6
     },
     {
-     "id": "00-0038606",
-     "name": "Parker Washington",
-     "team": "JAX",
-     "prob": 29.3
-    },
-    {
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 27.1
+     "prob": 29.4
+    },
+    {
+     "id": "00-0040719",
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "prob": 28.6
     },
     {
      "id": "00-0037228",
@@ -7637,22 +7767,28 @@
      "prob": 19.4
     },
     {
+     "id": "00-0041100",
+     "name": "Josh Cameron",
+     "team": "JAX",
+     "prob": 19.4
+    },
+    {
      "id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
      "prob": 18.4
     },
     {
-     "id": "00-0041100",
-     "name": "Josh Cameron",
+     "id": "00-0038935",
+     "name": "Brenton Strange",
      "team": "JAX",
-     "prob": 17.7
+     "prob": 18.4
     },
     {
-     "id": "00-0036971",
-     "name": "Trevor Lawrence",
+     "id": "00-0039893",
+     "name": "Brian Thomas Jr.",
      "team": "JAX",
-     "prob": 17.2
+     "prob": 17.5
     },
     {
      "id": "00-0041489",
@@ -7670,7 +7806,7 @@
      "id": "00-0036139",
      "name": "Rico Dowdle",
      "team": "PIT",
-     "prob": 9.4
+     "prob": 6.4
     }
    ]
   }

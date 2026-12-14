@@ -511,6 +511,12 @@
    "prob_home": 42.9,
    "spread": 2.5,
    "books": 29
+  },
+  {
+   "date": "2026-12-14",
+   "prob_home": 42.2,
+   "spread": 2.5,
+   "books": 29
   }
  ],
  "2026_14_PIT_JAX": [
@@ -547,6 +553,12 @@
   {
    "date": "2026-12-13",
    "prob_home": 73.1,
+   "spread": -6.5,
+   "books": 29
+  },
+  {
+   "date": "2026-12-14",
+   "prob_home": 72.6,
    "spread": -6.5,
    "books": 29
   }
