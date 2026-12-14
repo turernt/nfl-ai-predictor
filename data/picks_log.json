@@ -7383,75 +7383,90 @@
      "id": "00-0040122",
      "name": "Ashton Jeanty",
      "team": "LV",
-     "prob": 44.1
+     "prob": 44.1,
+     "scored": false
     },
     {
      "id": "00-0040666",
      "name": "Omarion Hampton",
      "team": "LAC",
-     "prob": 35.4
+     "prob": 35.4,
+     "scored": true
     },
     {
      "id": "00-0039915",
      "name": "Ladd McConkey",
      "team": "LAC",
-     "prob": 24.0
+     "prob": 24.0,
+     "scored": true
     },
     {
      "id": "00-0038563",
      "name": "Tre Tucker",
      "team": "LV",
-     "prob": 22.9
+     "prob": 22.9,
+     "scored": true
     },
     {
      "id": "00-0037291",
      "name": "Jalen Nailor",
      "team": "LV",
-     "prob": 22.7
+     "prob": 22.7,
+     "scored": false
     },
     {
      "id": "00-0039338",
      "name": "Brock Bowers",
      "team": "LV",
-     "prob": 21.1
+     "prob": 21.1,
+     "scored": false
     },
     {
      "id": "00-0040878",
      "name": "Mike Washington Jr.",
      "team": "LV",
-     "prob": 20.8
+     "prob": 20.8,
+     "scored": false
     },
     {
      "id": "00-0039066",
      "name": "Michael Mayer",
      "team": "LV",
-     "prob": 20.6
+     "prob": 20.6,
+     "scored": false
     },
     {
      "id": "00-0036355",
      "name": "Justin Herbert",
      "team": "LAC",
-     "prob": 17.1
+     "prob": 17.1,
+     "scored": true
     },
     {
      "id": "00-0038544",
      "name": "Quentin Johnston",
      "team": "LAC",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": true
     },
     {
      "id": "00-0033885",
      "name": "David Njoku",
      "team": "LAC",
-     "prob": 12.2
+     "prob": 12.2,
+     "scored": false
     },
     {
      "id": "00-0038454",
      "name": "Keaton Mitchell",
      "team": "LAC",
-     "prob": 12.0
+     "prob": 12.0,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "41-18",
+   "close_mkt": 60.2
   },
   "2026_14_NYG_SEA": {
    "season": 2026,
@@ -7470,75 +7485,90 @@
      "id": "00-0039165",
      "name": "Zach Charbonnet",
      "team": "SEA",
-     "prob": 49.0
+     "prob": 49.0,
+     "scored": true
     },
     {
      "id": "00-0039793",
      "name": "AJ Barner",
      "team": "SEA",
-     "prob": 44.0
+     "prob": 44.0,
+     "scored": false
     },
     {
      "id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
-     "prob": 36.1
+     "prob": 36.1,
+     "scored": true
     },
     {
      "id": "00-0038797",
      "name": "Emanuel Wilson",
      "team": "SEA",
-     "prob": 28.6
+     "prob": 28.6,
+     "scored": false
     },
     {
      "id": "00-0033908",
      "name": "Cooper Kupp",
      "team": "SEA",
-     "prob": 23.9
+     "prob": 23.9,
+     "scored": true
     },
     {
      "id": "00-0040715",
      "name": "Cam Skattebo",
      "team": "NYG",
-     "prob": 23.0
+     "prob": 23.0,
+     "scored": false
     },
     {
      "id": "00-0037838",
      "name": "Isaiah Likely",
      "team": "NYG",
-     "prob": 20.1
+     "prob": 20.1,
+     "scored": true
     },
     {
      "id": "00-0035250",
      "name": "Devin Singletary",
      "team": "NYG",
-     "prob": 16.9
+     "prob": 16.9,
+     "scored": false
     },
     {
      "id": "00-0039337",
      "name": "Malik Nabers",
      "team": "NYG",
-     "prob": 15.4
+     "prob": 15.4,
+     "scored": false
     },
     {
      "id": "00-0037545",
      "name": "Rashid Shaheed",
      "team": "SEA",
-     "prob": 14.9
+     "prob": 14.9,
+     "scored": false
     },
     {
      "id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
-     "prob": 14.7
+     "prob": 14.7,
+     "scored": false
     },
     {
      "id": "00-0033376",
      "name": "Patrick Ricard",
      "team": "NYG",
-     "prob": 5.9
+     "prob": 5.9,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "10-38",
+   "close_mkt": 80.4
   },
   "2026_14_LA_SF": {
    "season": 2026,
@@ -7560,75 +7590,90 @@
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 62.7
+     "prob": 62.7,
+     "scored": false
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 41.6
+     "prob": 41.6,
+     "scored": true
     },
     {
      "id": "00-0039738",
      "name": "Blake Corum",
      "team": "LA",
-     "prob": 40.7
+     "prob": 40.7,
+     "scored": false
     },
     {
      "id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
-     "prob": 36.5
+     "prob": 36.5,
+     "scored": false
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 21.2
+     "prob": 21.2,
+     "scored": false
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 20.8
+     "prob": 20.8,
+     "scored": true
     },
     {
      "id": "00-0031408",
      "name": "Mike Evans",
      "team": "SF",
-     "prob": 19.5
+     "prob": 19.5,
+     "scored": false
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 19.4
+     "prob": 19.4,
+     "scored": true
     },
     {
      "id": "00-0036244",
      "name": "Colby Parkinson",
      "team": "LA",
-     "prob": 18.4
+     "prob": 18.4,
+     "scored": false
     },
     {
      "id": "00-0033110",
      "name": "Tyler Higbee",
      "team": "LA",
-     "prob": 17.5
+     "prob": 17.5,
+     "scored": false
     },
     {
      "id": "00-0040590",
      "name": "Konata Mumpfield",
      "team": "LA",
-     "prob": 14.3
+     "prob": 14.3,
+     "scored": false
     },
     {
      "id": "00-0041510",
      "name": "Max Klare",
      "team": "LA",
-     "prob": 12.7
+     "prob": 12.7,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "12-27",
+   "close_mkt": 68.7
   },
   "2026_14_BUF_GB": {
    "season": 2026,
@@ -7734,7 +7779,7 @@
     "book": "NetBet"
    },
    "close_prob": 72.6,
-   "closed_at": "2026-12-14T00:05+00:00",
+   "closed_at": "2026-12-14T02:29+00:00",
    "scorers": [
     {
      "id": "00-0038611",
