@@ -7695,75 +7695,90 @@
      "id": "00-0037248",
      "name": "James Cook",
      "team": "BUF",
-     "prob": 55.2
+     "prob": 55.2,
+     "scored": true
     },
     {
      "id": "00-0040667",
      "name": "Matthew Golden",
      "team": "GB",
-     "prob": 37.3
+     "prob": 37.3,
+     "scored": true
     },
     {
      "id": "00-0034857",
      "name": "Josh Allen",
      "team": "BUF",
-     "prob": 36.6
+     "prob": 36.6,
+     "scored": true
     },
     {
      "id": "00-0038124",
      "name": "Christian Watson",
      "team": "GB",
-     "prob": 32.3
+     "prob": 32.3,
+     "scored": true
     },
     {
      "id": "00-0035700",
      "name": "Josh Jacobs",
      "team": "GB",
-     "prob": 30.7
+     "prob": 30.7,
+     "scored": true
     },
     {
      "id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
-     "prob": 30.4
+     "prob": 30.4,
+     "scored": true
     },
     {
      "id": "00-0038996",
      "name": "Tucker Kraft",
      "team": "GB",
-     "prob": 29.4
+     "prob": 29.4,
+     "scored": false
     },
     {
      "id": "00-0037261",
      "name": "Khalil Shakir",
      "team": "BUF",
-     "prob": 26.0
+     "prob": 26.0,
+     "scored": true
     },
     {
      "id": "00-0038933",
      "name": "Dalton Kincaid",
      "team": "BUF",
-     "prob": 20.8
+     "prob": 20.8,
+     "scored": false
     },
     {
      "id": "00-0039901",
      "name": "Keon Coleman",
      "team": "BUF",
-     "prob": 20.4
+     "prob": 20.4,
+     "scored": false
     },
     {
      "id": "00-0040142",
      "name": "Kaleb Johnson",
      "team": "GB",
-     "prob": 17.6
+     "prob": 17.6,
+     "scored": false
     },
     {
      "id": "00-0039811",
      "name": "MarShawn Lloyd",
      "team": "GB",
-     "prob": 14.9
+     "prob": 14.9,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "40-37",
+   "close_mkt": 58.1
   },
   "2026_14_PIT_JAX": {
    "season": 2026,
@@ -7778,80 +7793,80 @@
     "price": 1.29,
     "book": "NetBet"
    },
-   "close_prob": 72.6,
-   "closed_at": "2026-12-14T02:29+00:00",
+   "close_prob": 70.6,
+   "closed_at": "2026-12-15T00:00+00:00",
    "scorers": [
     {
      "id": "00-0038611",
      "name": "Chris Rodriguez Jr.",
      "team": "JAX",
-     "prob": 30.6
+     "prob": 29.6
     },
     {
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 29.4
+     "prob": 28.7
     },
     {
      "id": "00-0040719",
      "name": "Bhayshul Tuten",
      "team": "JAX",
-     "prob": 28.6
+     "prob": 27.7
     },
     {
      "id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
-     "prob": 22.9
+     "prob": 24.0
     },
     {
      "id": "00-0035640",
      "name": "DK Metcalf",
      "team": "PIT",
-     "prob": 19.4
-    },
-    {
-     "id": "00-0041100",
-     "name": "Josh Cameron",
-     "team": "JAX",
-     "prob": 19.4
+     "prob": 20.1
     },
     {
      "id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
-     "prob": 18.4
+     "prob": 19.2
+    },
+    {
+     "id": "00-0041100",
+     "name": "Josh Cameron",
+     "team": "JAX",
+     "prob": 18.9
     },
     {
      "id": "00-0038935",
      "name": "Brenton Strange",
      "team": "JAX",
-     "prob": 18.4
+     "prob": 17.9
     },
     {
      "id": "00-0039893",
      "name": "Brian Thomas Jr.",
      "team": "JAX",
-     "prob": 17.5
+     "prob": 17.0
     },
     {
      "id": "00-0041489",
      "name": "Germie Bernard",
      "team": "PIT",
-     "prob": 15.0
+     "prob": 15.6
     },
     {
      "id": "00-0038558",
      "name": "Darnell Washington",
      "team": "PIT",
-     "prob": 12.6
+     "prob": 13.1
     },
     {
      "id": "00-0036139",
      "name": "Rico Dowdle",
      "team": "PIT",
-     "prob": 6.4
+     "prob": 6.8
     }
    ]
   }
