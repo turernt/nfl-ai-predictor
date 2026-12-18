@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:17:59+00:00",
+  "generated_at": "2026-12-18T16:50:24+00:00",
   "season": 2026,
   "week": 15,
   "week_label": "Semaine 15",
@@ -12680,7 +12680,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 2,
-        "wind_kmh": 6,
+        "wind_kmh": 8,
         "precip_prob": 0,
         "windy": false
       },
@@ -14024,9 +14024,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": -1,
+        "temp_c": -2,
         "wind_kmh": 14,
-        "precip_prob": 13,
+        "precip_prob": 6,
         "windy": false
       },
       "round": null,
@@ -15295,8 +15295,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 11,
-        "wind_kmh": 10,
+        "temp_c": 10,
+        "wind_kmh": 11,
         "precip_prob": 0,
         "windy": false
       },
@@ -16569,9 +16569,9 @@
       "weather": {
         "roof": "open",
         "temp_c": 4,
-        "wind_kmh": 20,
+        "wind_kmh": 19,
         "precip_prob": 14,
-        "windy": true
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -16696,7 +16696,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -16763,7 +16763,7 @@
       "model_spread": 2.0,
       "model_prob_home": 43.3,
       "vegas_spread": -3.0,
-      "vegas_total": 41.5,
+      "vegas_total": 40.5,
       "odds": {
         "n_books": 28,
         "books": [
@@ -17030,79 +17030,12 @@
       },
       "scorers": [
         {
-          "player_id": "00-0040719",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "position": "RB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
-          "prob": 32.5,
-          "season_tds": 9,
-          "status": null,
-          "games": 11,
-          "snap": 55,
-          "xtd": 0.81,
-          "depth": "RB1",
-          "form": [
-            {
-              "week": 8,
-              "opp": "IND",
-              "car": 16,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 159,
-              "td": 2,
-              "snap": 50
-            },
-            {
-              "week": 9,
-              "opp": "BAL",
-              "car": 12,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 29,
-              "td": 1,
-              "snap": 36
-            },
-            {
-              "week": 10,
-              "opp": "TEN",
-              "car": 26,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 113,
-              "td": 1,
-              "snap": 70
-            },
-            {
-              "week": 11,
-              "opp": "NYG",
-              "car": 10,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 53,
-              "td": 0,
-              "snap": 43
-            },
-            {
-              "week": 14,
-              "opp": "PIT",
-              "car": 20,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 79,
-              "td": 1,
-              "snap": 58
-            }
-          ],
-          "scored_last": 4
-        },
-        {
           "player_id": "00-0036554",
           "name": "Nico Collins",
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
-          "prob": 32.5,
+          "prob": 31.7,
           "season_tds": 6,
           "status": null,
           "games": 11,
@@ -17169,7 +17102,7 @@
           "team": "HOU",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",
-          "prob": 32.4,
+          "prob": 31.7,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -17231,12 +17164,79 @@
           "scored_last": 0
         },
         {
+          "player_id": "00-0040719",
+          "name": "Bhayshul Tuten",
+          "team": "JAX",
+          "position": "RB",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
+          "prob": 31.6,
+          "season_tds": 9,
+          "status": null,
+          "games": 11,
+          "snap": 55,
+          "xtd": 0.81,
+          "depth": "RB1",
+          "form": [
+            {
+              "week": 8,
+              "opp": "IND",
+              "car": 16,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 159,
+              "td": 2,
+              "snap": 50
+            },
+            {
+              "week": 9,
+              "opp": "BAL",
+              "car": 12,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 29,
+              "td": 1,
+              "snap": 36
+            },
+            {
+              "week": 10,
+              "opp": "TEN",
+              "car": 26,
+              "tgt": 4,
+              "rec": 3,
+              "yds": 113,
+              "td": 1,
+              "snap": 70
+            },
+            {
+              "week": 11,
+              "opp": "NYG",
+              "car": 10,
+              "tgt": 3,
+              "rec": 3,
+              "yds": 53,
+              "td": 0,
+              "snap": 43
+            },
+            {
+              "week": 14,
+              "opp": "PIT",
+              "car": 20,
+              "tgt": 1,
+              "rec": 0,
+              "yds": 79,
+              "td": 1,
+              "snap": 58
+            }
+          ],
+          "scored_last": 4
+        },
+        {
           "player_id": "00-0038618",
           "name": "Xavier Hutchinson",
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
-          "prob": 27.1,
+          "prob": 26.4,
           "season_tds": 4,
           "status": null,
           "games": 13,
@@ -17303,7 +17303,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zrs4ij8mvw7wr1uujwew",
-          "prob": 27.0,
+          "prob": 26.2,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -17370,7 +17370,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
-          "prob": 24.3,
+          "prob": 23.6,
           "season_tds": 6,
           "status": null,
           "games": 10,
@@ -17437,7 +17437,7 @@
           "team": "JAX",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pknd5uajvpvfd8c744im",
-          "prob": 23.1,
+          "prob": 22.4,
           "season_tds": 7,
           "status": null,
           "games": 12,
@@ -17504,7 +17504,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-          "prob": 20.2,
+          "prob": 19.6,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -17571,7 +17571,7 @@
           "team": "HOU",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
-          "prob": 18.7,
+          "prob": 18.2,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -17638,7 +17638,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwb3wyhoqqq52mfiyxxc",
-          "prob": 16.4,
+          "prob": 15.8,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -17700,79 +17700,12 @@
           "scored_last": 1
         },
         {
-          "player_id": "00-0036971",
-          "name": "Trevor Lawrence",
-          "team": "JAX",
-          "position": "QB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
-          "prob": 15.4,
-          "season_tds": 2,
-          "status": null,
-          "games": 13,
-          "snap": 99,
-          "xtd": 0.14,
-          "depth": "QB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "TEN",
-              "car": 4,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 27,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 11,
-              "opp": "NYG",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 7,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 12,
-              "opp": "TEN",
-              "car": 2,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 1,
-              "td": 1,
-              "snap": 100
-            },
-            {
-              "week": 13,
-              "opp": "CHI",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 46,
-              "td": 1,
-              "snap": 100
-            },
-            {
-              "week": 14,
-              "opp": "PIT",
-              "car": 7,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 2,
-              "td": 0,
-              "snap": 100
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0038608",
           "name": "Kayshon Boutte",
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "prob": 15.4,
+          "prob": 15.0,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -17832,6 +17765,73 @@
             }
           ],
           "scored_last": 2
+        },
+        {
+          "player_id": "00-0036971",
+          "name": "Trevor Lawrence",
+          "team": "JAX",
+          "position": "QB",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
+          "prob": 14.9,
+          "season_tds": 2,
+          "status": null,
+          "games": 13,
+          "snap": 99,
+          "xtd": 0.14,
+          "depth": "QB1",
+          "form": [
+            {
+              "week": 10,
+              "opp": "TEN",
+              "car": 4,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 27,
+              "td": 0,
+              "snap": 100
+            },
+            {
+              "week": 11,
+              "opp": "NYG",
+              "car": 3,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 7,
+              "td": 0,
+              "snap": 100
+            },
+            {
+              "week": 12,
+              "opp": "TEN",
+              "car": 2,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 1,
+              "td": 1,
+              "snap": 100
+            },
+            {
+              "week": 13,
+              "opp": "CHI",
+              "car": 5,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 46,
+              "td": 1,
+              "snap": 100
+            },
+            {
+              "week": 14,
+              "opp": "PIT",
+              "car": 7,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 2,
+              "td": 0,
+              "snap": 100
+            }
+          ],
+          "scored_last": 2
         }
       ],
       "commentary": "Avantage Texans (61 %), à domicile. Notre modèle maison voit plutôt l’autre équipe gagner : signal de prudence.",
@@ -17841,9 +17841,9 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 16,
-        "wind_kmh": 13,
-        "precip_prob": 46,
+        "temp_c": 15,
+        "wind_kmh": 14,
+        "precip_prob": 35,
         "windy": false
       },
       "round": null,
@@ -19106,7 +19106,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 7,
+        "temp_c": 6,
         "wind_kmh": 18,
         "precip_prob": 0,
         "windy": false
@@ -20381,7 +20381,7 @@
         "roof": "open",
         "temp_c": 6,
         "wind_kmh": 16,
-        "precip_prob": 1,
+        "precip_prob": 0,
         "windy": false
       },
       "round": null,
@@ -21644,8 +21644,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 17,
-        "wind_kmh": 11,
+        "temp_c": 18,
+        "wind_kmh": 9,
         "precip_prob": 0,
         "windy": false
       },
@@ -22891,8 +22891,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
-        "wind_kmh": 13,
+        "temp_c": 11,
+        "wind_kmh": 14,
         "precip_prob": 0,
         "windy": false
       },
@@ -24165,7 +24165,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 9,
-        "wind_kmh": 16,
+        "wind_kmh": 15,
         "precip_prob": 0,
         "windy": false
       },
@@ -30479,7 +30479,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 15,
+        "temp_c": 13,
         "wind_kmh": 33,
         "precip_prob": 0,
         "windy": true
@@ -42177,7 +42177,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-18T11:17:59+00:00",
+    "generated_at": "2026-12-18T16:50:24+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2959
