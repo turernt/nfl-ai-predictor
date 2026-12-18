@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:03:12+00:00",
+  "generated_at": "2026-12-18T01:29:51+00:00",
   "season": 2026,
   "week": 15,
   "week_label": "Semaine 15",
@@ -11064,58 +11064,6 @@
           "snap": 74,
           "xtd": 0.96,
           "depth": "RB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "DAL",
-              "car": 13,
-              "tgt": 4,
-              "rec": 4,
-              "yds": 223,
-              "td": 3,
-              "snap": 60
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 12,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 62,
-              "td": 1,
-              "snap": 65
-            },
-            {
-              "week": 12,
-              "opp": "SEA",
-              "car": 13,
-              "tgt": 6,
-              "rec": 5,
-              "yds": 81,
-              "td": 1,
-              "snap": 84
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 15,
-              "tgt": 8,
-              "rec": 5,
-              "yds": 138,
-              "td": 1,
-              "snap": 81
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 16,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 106,
-              "td": 0,
-              "snap": 74
-            }
-          ],
           "scored_last": 4
         },
         {
@@ -11131,58 +11079,6 @@
           "snap": 87,
           "xtd": 0.48,
           "depth": "TE1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "DAL",
-              "car": 0,
-              "tgt": 9,
-              "rec": 6,
-              "yds": 74,
-              "td": 0,
-              "snap": 94
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 0,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 34,
-              "td": 2,
-              "snap": 74
-            },
-            {
-              "week": 12,
-              "opp": "SEA",
-              "car": 0,
-              "tgt": 8,
-              "rec": 2,
-              "yds": 55,
-              "td": 1,
-              "snap": 92
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 5,
-              "rec": 3,
-              "yds": 58,
-              "td": 1,
-              "snap": 88
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 0,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 20,
-              "td": 1,
-              "snap": 87
-            }
-          ],
           "scored_last": 4
         },
         {
@@ -11198,58 +11094,6 @@
           "snap": 61,
           "xtd": 0.61,
           "depth": "RB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "BAL",
-              "car": 22,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 105,
-              "td": 1,
-              "snap": 63
-            },
-            {
-              "week": 11,
-              "opp": "NYJ",
-              "car": 14,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 93,
-              "td": 0,
-              "snap": 55
-            },
-            {
-              "week": 12,
-              "opp": "NE",
-              "car": 22,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 119,
-              "td": 1,
-              "snap": 68
-            },
-            {
-              "week": 13,
-              "opp": "TB",
-              "car": 16,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 49,
-              "td": 0,
-              "snap": 54
-            },
-            {
-              "week": 14,
-              "opp": "LV",
-              "car": 16,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 59,
-              "td": 1,
-              "snap": 74
-            }
-          ],
           "scored_last": 3
         },
         {
@@ -11265,58 +11109,6 @@
           "snap": 50,
           "xtd": 0.25,
           "depth": null,
-          "form": [
-            {
-              "week": 7,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 11,
-              "td": 1,
-              "snap": 48
-            },
-            {
-              "week": 9,
-              "opp": "LV",
-              "car": 1,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 4,
-              "td": 0,
-              "snap": 52
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 0,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 13,
-              "td": 0,
-              "snap": 43
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 49
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 1,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 11,
-              "td": 1,
-              "snap": 52
-            }
-          ],
           "scored_last": 2
         },
         {
@@ -11332,58 +11124,6 @@
           "snap": 24,
           "xtd": 0.2,
           "depth": "RB2",
-          "form": [
-            {
-              "week": 10,
-              "opp": "DAL",
-              "car": 11,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 66,
-              "td": 1,
-              "snap": 40
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 6,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 15,
-              "td": 0,
-              "snap": 30
-            },
-            {
-              "week": 12,
-              "opp": "SEA",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 6,
-              "td": 0,
-              "snap": 16
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 6,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 31,
-              "td": 0,
-              "snap": 19
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 6,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 60,
-              "td": 1,
-              "snap": 24
-            }
-          ],
           "scored_last": 2
         },
         {
@@ -11399,58 +11139,6 @@
           "snap": 76,
           "xtd": 0.24,
           "depth": "WR1",
-          "form": [
-            {
-              "week": 8,
-              "opp": "LA",
-              "car": 0,
-              "tgt": 6,
-              "rec": 4,
-              "yds": 86,
-              "td": 0,
-              "snap": 90
-            },
-            {
-              "week": 11,
-              "opp": "NYJ",
-              "car": 0,
-              "tgt": 8,
-              "rec": 5,
-              "yds": 37,
-              "td": 2,
-              "snap": 78
-            },
-            {
-              "week": 12,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 6,
-              "rec": 2,
-              "yds": 38,
-              "td": 0,
-              "snap": 77
-            },
-            {
-              "week": 13,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 9,
-              "rec": 6,
-              "yds": 112,
-              "td": 0,
-              "snap": 78
-            },
-            {
-              "week": 14,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 7,
-              "rec": 6,
-              "yds": 60,
-              "td": 1,
-              "snap": 78
-            }
-          ],
           "scored_last": 2
         },
         {
@@ -11466,58 +11154,6 @@
           "snap": 55,
           "xtd": 0.22,
           "depth": "WR3",
-          "form": [
-            {
-              "week": 10,
-              "opp": "DAL",
-              "car": 0,
-              "tgt": 7,
-              "rec": 5,
-              "yds": 61,
-              "td": 0,
-              "snap": 48
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 0,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 38,
-              "td": 0,
-              "snap": 57
-            },
-            {
-              "week": 12,
-              "opp": "SEA",
-              "car": 0,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 13,
-              "td": 0,
-              "snap": 53
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 7,
-              "rec": 7,
-              "yds": 99,
-              "td": 1,
-              "snap": 63
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 0,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 29,
-              "td": 0,
-              "snap": 50
-            }
-          ],
           "scored_last": 1
         },
         {
@@ -11533,58 +11169,6 @@
           "snap": 99,
           "xtd": 0.23,
           "depth": "QB1",
-          "form": [
-            {
-              "week": 9,
-              "opp": "HOU",
-              "car": 1,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 7,
-              "td": 0,
-              "snap": 79
-            },
-            {
-              "week": 10,
-              "opp": "BAL",
-              "car": 7,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 51,
-              "td": 1,
-              "snap": 100
-            },
-            {
-              "week": 11,
-              "opp": "NYJ",
-              "car": 8,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 32,
-              "td": 1,
-              "snap": 100
-            },
-            {
-              "week": 13,
-              "opp": "TB",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 14,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 14,
-              "opp": "LV",
-              "car": 9,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 57,
-              "td": 1,
-              "snap": 100
-            }
-          ],
           "scored_last": 3
         },
         {
@@ -11600,58 +11184,6 @@
           "snap": 63,
           "xtd": 0.41,
           "depth": "WR1",
-          "form": [
-            {
-              "week": 6,
-              "opp": "WAS",
-              "car": 0,
-              "tgt": 5,
-              "rec": 3,
-              "yds": 94,
-              "td": 0,
-              "snap": 40
-            },
-            {
-              "week": 11,
-              "opp": "MIN",
-              "car": 0,
-              "tgt": 7,
-              "rec": 6,
-              "yds": 109,
-              "td": 1,
-              "snap": 43
-            },
-            {
-              "week": 12,
-              "opp": "SEA",
-              "car": 0,
-              "tgt": 8,
-              "rec": 2,
-              "yds": 39,
-              "td": 0,
-              "snap": 67
-            },
-            {
-              "week": 13,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 6,
-              "rec": 4,
-              "yds": 54,
-              "td": 0,
-              "snap": 66
-            },
-            {
-              "week": 14,
-              "opp": "LA",
-              "car": 0,
-              "tgt": 3,
-              "rec": 1,
-              "yds": 18,
-              "td": 0,
-              "snap": 68
-            }
-          ],
           "scored_last": 1
         },
         {
@@ -11667,58 +11199,6 @@
           "snap": 74,
           "xtd": 0.1,
           "depth": "WR2",
-          "form": [
-            {
-              "week": 10,
-              "opp": "BAL",
-              "car": 0,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 6,
-              "td": 0,
-              "snap": 77
-            },
-            {
-              "week": 11,
-              "opp": "NYJ",
-              "car": 1,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 10,
-              "td": 0,
-              "snap": 77
-            },
-            {
-              "week": 12,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 3,
-              "rec": 1,
-              "yds": 22,
-              "td": 0,
-              "snap": 70
-            },
-            {
-              "week": 13,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 4,
-              "rec": 2,
-              "yds": 19,
-              "td": 0,
-              "snap": 78
-            },
-            {
-              "week": 14,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 8,
-              "rec": 5,
-              "yds": 136,
-              "td": 1,
-              "snap": 69
-            }
-          ],
           "scored_last": 1
         },
         {
@@ -11734,58 +11214,6 @@
           "snap": 47,
           "xtd": 0.32,
           "depth": "TE1",
-          "form": [
-            {
-              "week": 2,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 3,
-              "rec": 1,
-              "yds": 9,
-              "td": 0,
-              "snap": 16
-            },
-            {
-              "week": 11,
-              "opp": "NYJ",
-              "car": 0,
-              "tgt": 4,
-              "rec": 2,
-              "yds": 21,
-              "td": 0,
-              "snap": 42
-            },
-            {
-              "week": 12,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 2,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 40
-            },
-            {
-              "week": 13,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 5,
-              "rec": 5,
-              "yds": 38,
-              "td": 0,
-              "snap": 50
-            },
-            {
-              "week": 14,
-              "opp": "LV",
-              "car": 0,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 24,
-              "td": 0,
-              "snap": 50
-            }
-          ],
           "scored_last": 0
         },
         {
@@ -11801,28 +11229,6 @@
           "snap": 80,
           "xtd": 0.37,
           "depth": "QB2",
-          "form": [
-            {
-              "week": 9,
-              "opp": "HOU",
-              "car": 0,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 21
-            },
-            {
-              "week": 12,
-              "opp": "NE",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 25,
-              "td": 0,
-              "snap": 100
-            }
-          ],
           "scored_last": 0
         }
       ],
@@ -12015,39 +11421,13 @@
           }
         ]
       },
-      "status": "upcoming",
+      "status": "live",
       "flags": {
         "value": false,
         "key_out": 1,
         "windy": false,
         "dome": true
-      },
-      "line_history": [
-        {
-          "date": "2026-12-15",
-          "prob_home": 13.4,
-          "spread": 11.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-16",
-          "prob_home": 14.3,
-          "spread": 11.0,
-          "books": 29
-        },
-        {
-          "date": "2026-12-17",
-          "prob_home": 14.5,
-          "spread": 10.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-18",
-          "prob_home": 18.5,
-          "spread": 10.0,
-          "books": 28
-        }
-      ]
+      }
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -31192,54 +30572,6 @@
       },
       {
         "best_fr": {
-          "price": 1.1,
-          "book": "PMU (FR)"
-        },
-        "ev": -10.3,
-        "source": "moyenne de 28 bookmakers",
-        "game_id": "2026_15_SF_LAC",
-        "gameday": "2026-12-17",
-        "gametime": "20:15",
-        "team": {
-          "abbr": "SF",
-          "name": "San Francisco 49ers",
-          "nick": "49ers",
-          "color": "#AA0000",
-          "color_dark": "#AA0000",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "elo": 1715.2,
-          "record": "12-1",
-          "off_rank": 1,
-          "def_rank": 15
-        },
-        "opponent": {
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers",
-          "nick": "Chargers",
-          "color": "#007BC7",
-          "color_dark": "#007BC7",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "elo": 1385.0,
-          "record": "2-11",
-          "off_rank": 28,
-          "def_rank": 18
-        },
-        "home": false,
-        "prob": 81.5,
-        "tier": "Très sûr",
-        "fair_odds": 1.23,
-        "hist": {
-          "tier": "Très sûr",
-          "min": 0.8,
-          "games": 459,
-          "predicted": 85.0,
-          "actual": 85.8
-        },
-        "model_agrees": true,
-        "model_prob": 78.6
-      },
-      {
-        "best_fr": {
           "price": 1.26,
           "book": "PMU (FR)"
         },
@@ -31434,83 +30766,6 @@
       }
     ],
     "scorers": [
-      {
-        "player_id": "00-0033280",
-        "name": "Christian McCaffrey",
-        "team": "SF",
-        "position": "RB",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
-        "prob": 66.9,
-        "season_tds": 16,
-        "status": null,
-        "games": 13,
-        "snap": 74,
-        "xtd": 0.96,
-        "depth": "RB1",
-        "form": [
-          {
-            "week": 10,
-            "opp": "DAL",
-            "car": 13,
-            "tgt": 4,
-            "rec": 4,
-            "yds": 223,
-            "td": 3,
-            "snap": 60
-          },
-          {
-            "week": 11,
-            "opp": "MIN",
-            "car": 12,
-            "tgt": 3,
-            "rec": 2,
-            "yds": 62,
-            "td": 1,
-            "snap": 65
-          },
-          {
-            "week": 12,
-            "opp": "SEA",
-            "car": 13,
-            "tgt": 6,
-            "rec": 5,
-            "yds": 81,
-            "td": 1,
-            "snap": 84
-          },
-          {
-            "week": 13,
-            "opp": "NYG",
-            "car": 15,
-            "tgt": 8,
-            "rec": 5,
-            "yds": 138,
-            "td": 1,
-            "snap": 81
-          },
-          {
-            "week": 14,
-            "opp": "LA",
-            "car": 16,
-            "tgt": 4,
-            "rec": 3,
-            "yds": 106,
-            "td": 0,
-            "snap": 74
-          }
-        ],
-        "scored_last": 4,
-        "game_id": "2026_15_SF_LAC",
-        "opponent": "LAC",
-        "fair_odds": 1.49,
-        "hist": {
-          "label": "50 % et plus",
-          "min": 50,
-          "n": 121,
-          "predicted": 58.2,
-          "actual": 61.2
-        }
-      },
       {
         "player_id": "00-0036555",
         "name": "Chuba Hubbard",
@@ -32357,6 +31612,83 @@
           "predicted": 58.2,
           "actual": 61.2
         }
+      },
+      {
+        "player_id": "00-0038597",
+        "name": "Chase Brown",
+        "team": "CIN",
+        "position": "RB",
+        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",
+        "prob": 50.5,
+        "season_tds": 4,
+        "status": null,
+        "games": 13,
+        "snap": 69,
+        "xtd": 0.5,
+        "depth": "RB1",
+        "form": [
+          {
+            "week": 10,
+            "opp": "PIT",
+            "car": 10,
+            "tgt": 9,
+            "rec": 8,
+            "yds": 83,
+            "td": 2,
+            "snap": 73
+          },
+          {
+            "week": 11,
+            "opp": "WAS",
+            "car": 6,
+            "tgt": 8,
+            "rec": 5,
+            "yds": 36,
+            "td": 0,
+            "snap": 59
+          },
+          {
+            "week": 12,
+            "opp": "NO",
+            "car": 12,
+            "tgt": 2,
+            "rec": 1,
+            "yds": 30,
+            "td": 0,
+            "snap": 59
+          },
+          {
+            "week": 13,
+            "opp": "CLE",
+            "car": 4,
+            "tgt": 5,
+            "rec": 4,
+            "yds": 63,
+            "td": 0,
+            "snap": 64
+          },
+          {
+            "week": 14,
+            "opp": "KC",
+            "car": 17,
+            "tgt": 5,
+            "rec": 4,
+            "yds": 110,
+            "td": 1,
+            "snap": 82
+          }
+        ],
+        "scored_last": 2,
+        "game_id": "2026_15_CIN_CAR",
+        "opponent": "CAR",
+        "fair_odds": 1.98,
+        "hist": {
+          "label": "50 % et plus",
+          "min": 50,
+          "n": 121,
+          "predicted": 58.2,
+          "actual": 61.2
+        }
       }
     ],
     "reliability": [
@@ -32396,7 +31728,7 @@
   },
   "odds_source": {
     "type": "consensus",
-    "games": 16,
+    "games": 15,
     "books": 28,
     "status": "cache",
     "fetched_at": "2026-12-18T00:00:17+00:00",
@@ -32498,75 +31830,6 @@
     "2026_15_SF_LAC"
   ],
   "top_scorers": [
-    {
-      "player_id": "00-0033280",
-      "name": "Christian McCaffrey",
-      "team": "SF",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
-      "prob": 66.9,
-      "season_tds": 16,
-      "status": null,
-      "games": 13,
-      "snap": 74,
-      "xtd": 0.96,
-      "depth": "RB1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "DAL",
-          "car": 13,
-          "tgt": 4,
-          "rec": 4,
-          "yds": 223,
-          "td": 3,
-          "snap": 60
-        },
-        {
-          "week": 11,
-          "opp": "MIN",
-          "car": 12,
-          "tgt": 3,
-          "rec": 2,
-          "yds": 62,
-          "td": 1,
-          "snap": 65
-        },
-        {
-          "week": 12,
-          "opp": "SEA",
-          "car": 13,
-          "tgt": 6,
-          "rec": 5,
-          "yds": 81,
-          "td": 1,
-          "snap": 84
-        },
-        {
-          "week": 13,
-          "opp": "NYG",
-          "car": 15,
-          "tgt": 8,
-          "rec": 5,
-          "yds": 138,
-          "td": 1,
-          "snap": 81
-        },
-        {
-          "week": 14,
-          "opp": "LA",
-          "car": 16,
-          "tgt": 4,
-          "rec": 3,
-          "yds": 106,
-          "td": 0,
-          "snap": 74
-        }
-      ],
-      "scored_last": 4,
-      "game_id": "2026_15_SF_LAC",
-      "opponent": "LAC"
-    },
     {
       "player_id": "00-0036555",
       "name": "Chuba Hubbard",
@@ -33325,6 +32588,75 @@
       "scored_last": 4,
       "game_id": "2026_15_DEN_LV",
       "opponent": "LV"
+    },
+    {
+      "player_id": "00-0038597",
+      "name": "Chase Brown",
+      "team": "CIN",
+      "position": "RB",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",
+      "prob": 50.5,
+      "season_tds": 4,
+      "status": null,
+      "games": 13,
+      "snap": 69,
+      "xtd": 0.5,
+      "depth": "RB1",
+      "form": [
+        {
+          "week": 10,
+          "opp": "PIT",
+          "car": 10,
+          "tgt": 9,
+          "rec": 8,
+          "yds": 83,
+          "td": 2,
+          "snap": 73
+        },
+        {
+          "week": 11,
+          "opp": "WAS",
+          "car": 6,
+          "tgt": 8,
+          "rec": 5,
+          "yds": 36,
+          "td": 0,
+          "snap": 59
+        },
+        {
+          "week": 12,
+          "opp": "NO",
+          "car": 12,
+          "tgt": 2,
+          "rec": 1,
+          "yds": 30,
+          "td": 0,
+          "snap": 59
+        },
+        {
+          "week": 13,
+          "opp": "CLE",
+          "car": 4,
+          "tgt": 5,
+          "rec": 4,
+          "yds": 63,
+          "td": 0,
+          "snap": 64
+        },
+        {
+          "week": 14,
+          "opp": "KC",
+          "car": 17,
+          "tgt": 5,
+          "rec": 4,
+          "yds": 110,
+          "td": 1,
+          "snap": 82
+        }
+      ],
+      "scored_last": 2,
+      "game_id": "2026_15_CIN_CAR",
+      "opponent": "CAR"
     }
   ],
   "scorer_model": {
@@ -33386,8 +32718,8 @@
         "playoff": 100.0,
         "division": 100.0,
         "seed1": 69.1,
-        "conf": 35.9,
-        "sb": 20.1,
+        "conf": 36.0,
+        "sb": 20.2,
         "if_win": 100.0,
         "if_lose": 100.0
       },
@@ -33675,9 +33007,9 @@
         "proj_wins": 15.0,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 93.4,
-        "conf": 37.0,
-        "sb": 19.9,
+        "seed1": 93.3,
+        "conf": 36.8,
+        "sb": 19.7,
         "if_win": 100.0,
         "if_lose": 100.0
       },
@@ -33844,7 +33176,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 48.8
+          "prob": 48.5
         },
         {
           "week": 17,
@@ -33854,7 +33186,7 @@
           "opp": "PHI",
           "opp_nick": "Eagles",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "prob": 84.9
+          "prob": 84.8
         },
         {
           "week": 18,
@@ -33864,7 +33196,7 @@
           "opp": "ARI",
           "opp_nick": "Cardinals",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-          "prob": 83.6
+          "prob": 83.5
         }
       ],
       "sim_history": [
@@ -34134,7 +33466,7 @@
           "opp": "LA",
           "opp_nick": "Rams",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "prob": 63.5
+          "prob": 63.6
         },
         {
           "week": 17,
@@ -34144,7 +33476,7 @@
           "opp": "CAR",
           "opp_nick": "Panthers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "prob": 67.4
+          "prob": 67.3
         },
         {
           "week": 18,
@@ -34255,8 +33587,8 @@
         "proj_wins": 13.2,
         "playoff": 99.7,
         "division": 48.1,
-        "seed1": 5.3,
-        "conf": 19.1,
+        "seed1": 5.4,
+        "conf": 19.2,
         "sb": 9.8,
         "if_win": 100.0,
         "if_lose": 99.5
@@ -34546,7 +33878,7 @@
         "playoff": 99.4,
         "division": 38.9,
         "seed1": 1.3,
-        "conf": 15.8,
+        "conf": 15.7,
         "sb": 7.7,
         "if_win": 99.9,
         "if_lose": 96.3
@@ -34714,7 +34046,7 @@
           "opp": "SF",
           "opp_nick": "49ers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "prob": 51.2
+          "prob": 51.5
         },
         {
           "week": 17,
@@ -34724,7 +34056,7 @@
           "opp": "LAC",
           "opp_nick": "Chargers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "prob": 74.8
+          "prob": 74.6
         },
         {
           "week": 18,
@@ -34836,7 +34168,7 @@
         "playoff": 99.5,
         "division": 99.4,
         "seed1": 3.3,
-        "conf": 15.2,
+        "conf": 15.1,
         "sb": 7.5,
         "if_win": 100.0,
         "if_lose": 99.1
@@ -35004,7 +34336,7 @@
           "opp": "DAL",
           "opp_nick": "Cowboys",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "prob": 59.5
+          "prob": 59.4
         },
         {
           "week": 17,
@@ -35127,9 +34459,9 @@
         "division": 61.1,
         "seed1": 23.9,
         "conf": 16.7,
-        "sb": 8.1,
+        "sb": 8.2,
         "if_win": 100.0,
-        "if_lose": 99.0
+        "if_lose": 99.1
       },
       "power": 3.7,
       "schedule": [
@@ -35314,7 +34646,7 @@
           "opp": "LAC",
           "opp_nick": "Chargers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "prob": 78.9
+          "prob": 78.8
         }
       ],
       "sim_history": [
@@ -35584,7 +34916,7 @@
           "opp": "SEA",
           "opp_nick": "Seahawks",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "prob": 36.5
+          "prob": 36.4
         },
         {
           "week": 17,
@@ -35594,7 +34926,7 @@
           "opp": "TB",
           "opp_nick": "Buccaneers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "prob": 58.1
+          "prob": 58.0
         },
         {
           "week": 18,
@@ -35711,7 +35043,7 @@
         "if_win": 100.0,
         "if_lose": 99.0
       },
-      "power": 3.3,
+      "power": 3.2,
       "schedule": [
         {
           "week": 1,
@@ -35884,7 +35216,7 @@
           "opp": "NYJ",
           "opp_nick": "Jets",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "prob": 65.6
+          "prob": 65.5
         },
         {
           "week": 18,
@@ -36577,9 +35909,9 @@
         "division": 13.9,
         "seed1": 0.5,
         "conf": 9.8,
-        "sb": 4.4,
+        "sb": 4.5,
         "if_win": 99.6,
-        "if_lose": 92.5
+        "if_lose": 92.6
       },
       "power": 2.8,
       "schedule": [
@@ -37324,7 +36656,7 @@
           "opp": "CAR",
           "opp_nick": "Panthers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "prob": 58.3
+          "prob": 58.4
         },
         {
           "week": 17,
@@ -37334,7 +36666,7 @@
           "opp": "TEN",
           "opp_nick": "Titans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "prob": 67.0
+          "prob": 66.9
         },
         {
           "week": 18,
@@ -37449,7 +36781,7 @@
         "conf": 0.2,
         "sb": 0.0,
         "if_win": 6.8,
-        "if_lose": 0.7
+        "if_lose": 0.6
       },
       "power": 0.1,
       "schedule": [
@@ -37614,7 +36946,7 @@
           "opp": "JAX",
           "opp_nick": "Jaguars",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "prob": 40.5
+          "prob": 40.6
         },
         {
           "week": 17,
@@ -37738,7 +37070,7 @@
         "seed1": 0.0,
         "conf": 1.5,
         "sb": 0.5,
-        "if_win": 79.2,
+        "if_win": 79.3,
         "if_lose": 44.3
       },
       "power": -0.1,
@@ -37904,7 +37236,7 @@
           "opp": "NYJ",
           "opp_nick": "Jets",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "prob": 54.4
+          "prob": 54.3
         },
         {
           "week": 17,
@@ -37924,7 +37256,7 @@
           "opp": "MIA",
           "opp_nick": "Dolphins",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "prob": 79.6
+          "prob": 79.7
         }
       ],
       "sim_history": [
@@ -38204,7 +37536,7 @@
           "opp": "LA",
           "opp_nick": "Rams",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "prob": 41.9
+          "prob": 42.0
         },
         {
           "week": 18,
@@ -38314,7 +37646,7 @@
       "sim": {
         "proj_wins": 8.8,
         "playoff": 86.9,
-        "division": 86.9,
+        "division": 86.8,
         "seed1": 0.0,
         "conf": 3.6,
         "sb": 1.1,
@@ -38484,7 +37816,7 @@
           "opp": "PIT",
           "opp_nick": "Steelers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 41.7
+          "prob": 41.6
         },
         {
           "week": 17,
@@ -38494,7 +37826,7 @@
           "opp": "SEA",
           "opp_nick": "Seahawks",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "prob": 32.6
+          "prob": 32.7
         },
         {
           "week": 18,
@@ -38861,6 +38193,296 @@
       ]
     },
     {
+      "abbr": "BAL",
+      "name": "Baltimore Ravens",
+      "nick": "Ravens",
+      "color": "#241773",
+      "color_dark": "#9E7C0C",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "elo": 1428.0,
+      "record": "4-9",
+      "off_rank": 19,
+      "def_rank": 20,
+      "history": [
+        1537.8,
+        1564.7,
+        1533.1,
+        1544.2,
+        1551.0,
+        1570.5,
+        1552.5,
+        1514.4,
+        1497.0,
+        1473.9,
+        1453.6,
+        1443.7,
+        1435.2,
+        1435.2,
+        1428.0,
+        1428.0
+      ],
+      "conf": "AFC",
+      "division": "AFC North",
+      "sim": {
+        "proj_wins": 5.8,
+        "playoff": 0.1,
+        "division": 0.0,
+        "seed1": 0.0,
+        "conf": 0.0,
+        "sb": 0.0,
+        "if_win": 0.2,
+        "if_lose": 0.0
+      },
+      "power": -1.4,
+      "schedule": [
+        {
+          "week": 1,
+          "game_id": "2026_01_BAL_IND",
+          "gameday": "2026-09-13",
+          "home": false,
+          "opp": "IND",
+          "opp_nick": "Colts",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+          "score": "41-23",
+          "result": "V"
+        },
+        {
+          "week": 2,
+          "game_id": "2026_02_NO_BAL",
+          "gameday": "2026-09-20",
+          "home": true,
+          "opp": "NO",
+          "opp_nick": "Saints",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+          "score": "17-24",
+          "result": "D"
+        },
+        {
+          "week": 3,
+          "game_id": "2026_03_BAL_DAL",
+          "gameday": "2026-09-27",
+          "home": false,
+          "opp": "DAL",
+          "opp_nick": "Cowboys",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+          "score": "34-31",
+          "result": "V"
+        },
+        {
+          "week": 4,
+          "game_id": "2026_04_TEN_BAL",
+          "gameday": "2026-10-04",
+          "home": true,
+          "opp": "TEN",
+          "opp_nick": "Titans",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+          "score": "24-18",
+          "result": "V"
+        },
+        {
+          "week": 5,
+          "game_id": "2026_05_BAL_ATL",
+          "gameday": "2026-10-11",
+          "home": false,
+          "opp": "ATL",
+          "opp_nick": "Falcons",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+          "score": "30-23",
+          "result": "V"
+        },
+        {
+          "week": 6,
+          "game_id": "2026_06_BAL_CLE",
+          "gameday": "2026-10-18",
+          "home": false,
+          "opp": "CLE",
+          "opp_nick": "Browns",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+          "score": "10-13",
+          "result": "D"
+        },
+        {
+          "week": 7,
+          "game_id": "2026_07_CIN_BAL",
+          "gameday": "2026-10-25",
+          "home": true,
+          "opp": "CIN",
+          "opp_nick": "Bengals",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "score": "13-35",
+          "result": "D"
+        },
+        {
+          "week": 8,
+          "game_id": "2026_08_BAL_BUF",
+          "gameday": "2026-11-01",
+          "home": false,
+          "opp": "BUF",
+          "opp_nick": "Bills",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+          "score": "10-36",
+          "result": "D"
+        },
+        {
+          "week": 9,
+          "game_id": "2026_09_JAX_BAL",
+          "gameday": "2026-11-05",
+          "home": true,
+          "opp": "JAX",
+          "opp_nick": "Jaguars",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+          "score": "10-33",
+          "result": "D"
+        },
+        {
+          "week": 10,
+          "game_id": "2026_10_LAC_BAL",
+          "gameday": "2026-11-16",
+          "home": true,
+          "opp": "LAC",
+          "opp_nick": "Chargers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+          "score": "20-23",
+          "result": "D"
+        },
+        {
+          "week": 11,
+          "game_id": "2026_11_BAL_CAR",
+          "gameday": "2026-11-22",
+          "home": false,
+          "opp": "CAR",
+          "opp_nick": "Panthers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
+          "score": "33-35",
+          "result": "D"
+        },
+        {
+          "week": 12,
+          "game_id": "2026_12_BAL_HOU",
+          "gameday": "2026-11-29",
+          "home": false,
+          "opp": "HOU",
+          "opp_nick": "Texans",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+          "score": "23-26",
+          "result": "D"
+        },
+        {
+          "week": 14,
+          "game_id": "2026_14_TB_BAL",
+          "gameday": "2026-12-13",
+          "home": true,
+          "opp": "TB",
+          "opp_nick": "Buccaneers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+          "score": "32-33",
+          "result": "D"
+        },
+        {
+          "week": 15,
+          "game_id": "2026_15_BAL_PIT",
+          "gameday": "2026-12-20",
+          "home": false,
+          "opp": "PIT",
+          "opp_nick": "Steelers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "prob": 43.4
+        },
+        {
+          "week": 16,
+          "game_id": "2026_16_CLE_BAL",
+          "gameday": "2026-12-27",
+          "home": true,
+          "opp": "CLE",
+          "opp_nick": "Browns",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+          "prob": 55.6
+        },
+        {
+          "week": 17,
+          "game_id": "2026_17_BAL_CIN",
+          "gameday": "2026-12-31",
+          "home": false,
+          "opp": "CIN",
+          "opp_nick": "Bengals",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+          "prob": 30.6
+        },
+        {
+          "week": 18,
+          "game_id": "2026_18_PIT_BAL",
+          "gameday": "2027-01-10",
+          "home": true,
+          "opp": "PIT",
+          "opp_nick": "Steelers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+          "prob": 49.4
+        }
+      ],
+      "sim_history": [
+        [
+          1,
+          65.9
+        ],
+        [
+          2,
+          76.8
+        ],
+        [
+          3,
+          71.5
+        ],
+        [
+          4,
+          78.6
+        ],
+        [
+          5,
+          74.0
+        ],
+        [
+          6,
+          76.2
+        ],
+        [
+          7,
+          57.0
+        ],
+        [
+          8,
+          45.9
+        ],
+        [
+          9,
+          27.1
+        ],
+        [
+          10,
+          16.1
+        ],
+        [
+          11,
+          4.4
+        ],
+        [
+          12,
+          1.0
+        ],
+        [
+          13,
+          0.7
+        ],
+        [
+          14,
+          0.1
+        ],
+        [
+          15,
+          0.1
+        ]
+      ]
+    },
+    {
       "abbr": "NYG",
       "name": "New York Giants",
       "nick": "Giants",
@@ -38899,9 +38521,9 @@
         "conf": 2.5,
         "sb": 0.8,
         "if_win": 79.5,
-        "if_lose": 51.0
+        "if_lose": 51.1
       },
-      "power": -1.3,
+      "power": -1.4,
       "schedule": [
         {
           "week": 1,
@@ -39151,296 +38773,6 @@
       ]
     },
     {
-      "abbr": "BAL",
-      "name": "Baltimore Ravens",
-      "nick": "Ravens",
-      "color": "#241773",
-      "color_dark": "#9E7C0C",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-      "elo": 1428.0,
-      "record": "4-9",
-      "off_rank": 19,
-      "def_rank": 20,
-      "history": [
-        1537.8,
-        1564.7,
-        1533.1,
-        1544.2,
-        1551.0,
-        1570.5,
-        1552.5,
-        1514.4,
-        1497.0,
-        1473.9,
-        1453.6,
-        1443.7,
-        1435.2,
-        1435.2,
-        1428.0,
-        1428.0
-      ],
-      "conf": "AFC",
-      "division": "AFC North",
-      "sim": {
-        "proj_wins": 5.8,
-        "playoff": 0.1,
-        "division": 0.0,
-        "seed1": 0.0,
-        "conf": 0.0,
-        "sb": 0.0,
-        "if_win": 0.2,
-        "if_lose": 0.0
-      },
-      "power": -1.4,
-      "schedule": [
-        {
-          "week": 1,
-          "game_id": "2026_01_BAL_IND",
-          "gameday": "2026-09-13",
-          "home": false,
-          "opp": "IND",
-          "opp_nick": "Colts",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-          "score": "41-23",
-          "result": "V"
-        },
-        {
-          "week": 2,
-          "game_id": "2026_02_NO_BAL",
-          "gameday": "2026-09-20",
-          "home": true,
-          "opp": "NO",
-          "opp_nick": "Saints",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "score": "17-24",
-          "result": "D"
-        },
-        {
-          "week": 3,
-          "game_id": "2026_03_BAL_DAL",
-          "gameday": "2026-09-27",
-          "home": false,
-          "opp": "DAL",
-          "opp_nick": "Cowboys",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "score": "34-31",
-          "result": "V"
-        },
-        {
-          "week": 4,
-          "game_id": "2026_04_TEN_BAL",
-          "gameday": "2026-10-04",
-          "home": true,
-          "opp": "TEN",
-          "opp_nick": "Titans",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "score": "24-18",
-          "result": "V"
-        },
-        {
-          "week": 5,
-          "game_id": "2026_05_BAL_ATL",
-          "gameday": "2026-10-11",
-          "home": false,
-          "opp": "ATL",
-          "opp_nick": "Falcons",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-          "score": "30-23",
-          "result": "V"
-        },
-        {
-          "week": 6,
-          "game_id": "2026_06_BAL_CLE",
-          "gameday": "2026-10-18",
-          "home": false,
-          "opp": "CLE",
-          "opp_nick": "Browns",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-          "score": "10-13",
-          "result": "D"
-        },
-        {
-          "week": 7,
-          "game_id": "2026_07_CIN_BAL",
-          "gameday": "2026-10-25",
-          "home": true,
-          "opp": "CIN",
-          "opp_nick": "Bengals",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "score": "13-35",
-          "result": "D"
-        },
-        {
-          "week": 8,
-          "game_id": "2026_08_BAL_BUF",
-          "gameday": "2026-11-01",
-          "home": false,
-          "opp": "BUF",
-          "opp_nick": "Bills",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "score": "10-36",
-          "result": "D"
-        },
-        {
-          "week": 9,
-          "game_id": "2026_09_JAX_BAL",
-          "gameday": "2026-11-05",
-          "home": true,
-          "opp": "JAX",
-          "opp_nick": "Jaguars",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "score": "10-33",
-          "result": "D"
-        },
-        {
-          "week": 10,
-          "game_id": "2026_10_LAC_BAL",
-          "gameday": "2026-11-16",
-          "home": true,
-          "opp": "LAC",
-          "opp_nick": "Chargers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "score": "20-23",
-          "result": "D"
-        },
-        {
-          "week": 11,
-          "game_id": "2026_11_BAL_CAR",
-          "gameday": "2026-11-22",
-          "home": false,
-          "opp": "CAR",
-          "opp_nick": "Panthers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "score": "33-35",
-          "result": "D"
-        },
-        {
-          "week": 12,
-          "game_id": "2026_12_BAL_HOU",
-          "gameday": "2026-11-29",
-          "home": false,
-          "opp": "HOU",
-          "opp_nick": "Texans",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "score": "23-26",
-          "result": "D"
-        },
-        {
-          "week": 14,
-          "game_id": "2026_14_TB_BAL",
-          "gameday": "2026-12-13",
-          "home": true,
-          "opp": "TB",
-          "opp_nick": "Buccaneers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "score": "32-33",
-          "result": "D"
-        },
-        {
-          "week": 15,
-          "game_id": "2026_15_BAL_PIT",
-          "gameday": "2026-12-20",
-          "home": false,
-          "opp": "PIT",
-          "opp_nick": "Steelers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 43.4
-        },
-        {
-          "week": 16,
-          "game_id": "2026_16_CLE_BAL",
-          "gameday": "2026-12-27",
-          "home": true,
-          "opp": "CLE",
-          "opp_nick": "Browns",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-          "prob": 55.5
-        },
-        {
-          "week": 17,
-          "game_id": "2026_17_BAL_CIN",
-          "gameday": "2026-12-31",
-          "home": false,
-          "opp": "CIN",
-          "opp_nick": "Bengals",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "prob": 30.6
-        },
-        {
-          "week": 18,
-          "game_id": "2026_18_PIT_BAL",
-          "gameday": "2027-01-10",
-          "home": true,
-          "opp": "PIT",
-          "opp_nick": "Steelers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 49.4
-        }
-      ],
-      "sim_history": [
-        [
-          1,
-          65.9
-        ],
-        [
-          2,
-          76.8
-        ],
-        [
-          3,
-          71.5
-        ],
-        [
-          4,
-          78.6
-        ],
-        [
-          5,
-          74.0
-        ],
-        [
-          6,
-          76.2
-        ],
-        [
-          7,
-          57.0
-        ],
-        [
-          8,
-          45.9
-        ],
-        [
-          9,
-          27.1
-        ],
-        [
-          10,
-          16.1
-        ],
-        [
-          11,
-          4.4
-        ],
-        [
-          12,
-          1.0
-        ],
-        [
-          13,
-          0.7
-        ],
-        [
-          14,
-          0.1
-        ],
-        [
-          15,
-          0.1
-        ]
-      ]
-    },
-    {
       "abbr": "CLE",
       "name": "Cleveland Browns",
       "nick": "Browns",
@@ -39479,7 +38811,7 @@
         "conf": 1.4,
         "sb": 0.4,
         "if_win": 81.7,
-        "if_lose": 56.3
+        "if_lose": 56.2
       },
       "power": -1.6,
       "schedule": [
@@ -39644,7 +38976,7 @@
           "opp": "BAL",
           "opp_nick": "Ravens",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-          "prob": 44.5
+          "prob": 44.4
         },
         {
           "week": 17,
@@ -39934,7 +39266,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 45.6
+          "prob": 45.7
         },
         {
           "week": 17,
@@ -39944,7 +39276,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 34.4
+          "prob": 34.5
         },
         {
           "week": 18,
@@ -40641,7 +39973,7 @@
         "if_win": 0.0,
         "if_lose": 0.0
       },
-      "power": -4.1,
+      "power": -4.0,
       "schedule": [
         {
           "week": 1,
@@ -40804,7 +40136,7 @@
           "opp": "MIA",
           "opp_nick": "Dolphins",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "prob": 59.2
+          "prob": 59.4
         },
         {
           "week": 17,
@@ -40814,7 +40146,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 25.2
+          "prob": 25.4
         },
         {
           "week": 18,
@@ -40824,7 +40156,7 @@
           "opp": "DEN",
           "opp_nick": "Broncos",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-          "prob": 21.1
+          "prob": 21.2
         }
       ],
       "sim_history": [
@@ -41104,7 +40436,7 @@
           "opp": "SF",
           "opp_nick": "49ers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "prob": 15.1
+          "prob": 15.2
         },
         {
           "week": 18,
@@ -41384,7 +40716,7 @@
           "opp": "ARI",
           "opp_nick": "Cardinals",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-          "prob": 62.5
+          "prob": 62.6
         },
         {
           "week": 17,
@@ -41674,7 +41006,7 @@
           "opp": "TEN",
           "opp_nick": "Titans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "prob": 61.1
+          "prob": 61.2
         },
         {
           "week": 17,
@@ -41964,7 +41296,7 @@
           "opp": "LV",
           "opp_nick": "Raiders",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-          "prob": 38.9
+          "prob": 38.8
         },
         {
           "week": 17,
@@ -41974,7 +41306,7 @@
           "opp": "PIT",
           "opp_nick": "Steelers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 33.0
+          "prob": 33.1
         },
         {
           "week": 18,
@@ -42254,7 +41586,7 @@
           "opp": "NO",
           "opp_nick": "Saints",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "prob": 37.5
+          "prob": 37.4
         },
         {
           "week": 17,
@@ -42274,7 +41606,7 @@
           "opp": "SF",
           "opp_nick": "49ers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "prob": 16.4
+          "prob": 16.5
         }
       ],
       "sim_history": [
@@ -42544,7 +41876,7 @@
           "opp": "LAC",
           "opp_nick": "Chargers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-          "prob": 40.8
+          "prob": 40.6
         },
         {
           "week": 17,
@@ -42564,7 +41896,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 20.4
+          "prob": 20.3
         }
       ],
       "sim_history": [
@@ -42632,7 +41964,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-18T00:03:12+00:00",
+    "generated_at": "2026-12-18T01:29:51+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2958
