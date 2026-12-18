@@ -7905,75 +7905,90 @@
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 66.9
+     "prob": 66.9,
+     "scored": true
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 47.0
+     "prob": 47.0,
+     "scored": true
     },
     {
      "id": "00-0040666",
      "name": "Omarion Hampton",
      "team": "LAC",
-     "prob": 36.2
+     "prob": 36.2,
+     "scored": false
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 34.7
+     "prob": 34.7,
+     "scored": true
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 26.2
+     "prob": 26.2,
+     "scored": true
     },
     {
      "id": "00-0039915",
      "name": "Ladd McConkey",
      "team": "LAC",
-     "prob": 25.0
+     "prob": 25.0,
+     "scored": false
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 23.3
+     "prob": 23.3,
+     "scored": false
     },
     {
      "id": "00-0036355",
      "name": "Justin Herbert",
      "team": "LAC",
-     "prob": 22.5
+     "prob": 22.5,
+     "scored": false
     },
     {
      "id": "00-0031408",
      "name": "Mike Evans",
      "team": "SF",
-     "prob": 22.1
+     "prob": 22.1,
+     "scored": false
     },
     {
      "id": "00-0038544",
      "name": "Quentin Johnston",
      "team": "LAC",
-     "prob": 18.2
+     "prob": 18.2,
+     "scored": false
     },
     {
      "id": "00-0033885",
      "name": "David Njoku",
      "team": "LAC",
-     "prob": 10.9
+     "prob": 10.9,
+     "scored": false
     },
     {
      "id": "00-0040464",
      "name": "DJ Uiagalelei",
      "team": "LAC",
-     "prob": 9.8
+     "prob": 9.8,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "31-21",
+   "close_mkt": 81.9
   },
   "2026_15_SEA_PHI": {
    "season": 2026,
@@ -7989,13 +8004,13 @@
     "book": "PMU (FR)"
    },
    "close_prob": 85.1,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0039165",
      "name": "Zach Charbonnet",
      "team": "SEA",
-     "prob": 52.3
+     "prob": 41.8
     },
     {
      "id": "00-0038543",
@@ -8025,7 +8040,7 @@
      "id": "00-0036912",
      "name": "DeVonta Smith",
      "team": "PHI",
-     "prob": 17.5
+     "prob": 19.6
     },
     {
      "id": "00-0034844",
@@ -8043,13 +8058,7 @@
      "id": "00-0040867",
      "name": "Makai Lemon",
      "team": "PHI",
-     "prob": 13.0
-    },
-    {
-     "id": "00-0040024",
-     "name": "Darius Cooper",
-     "team": "PHI",
-     "prob": 11.4
+     "prob": 14.4
     },
     {
      "id": "00-0039746",
@@ -8062,6 +8071,12 @@
      "name": "Joe Milton III",
      "team": "PHI",
      "prob": 7.2
+    },
+    {
+     "id": "00-0038555",
+     "name": "Tank Bigsby",
+     "team": "PHI",
+     "prob": 7.0
     }
    ]
   },
@@ -8079,7 +8094,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 59.7,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -8109,49 +8124,49 @@
      "id": "00-0039919",
      "name": "Rome Odunze",
      "team": "CHI",
-     "prob": 39.2
+     "prob": 40.8
     },
     {
      "id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
-     "prob": 36.9
+     "prob": 37.2
     },
     {
      "id": "00-0037261",
      "name": "Khalil Shakir",
      "team": "BUF",
-     "prob": 33.9
+     "prob": 34.2
     },
     {
      "id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
-     "prob": 28.8
-    },
-    {
-     "id": "00-0040126",
-     "name": "Colston Loveland",
-     "team": "CHI",
-     "prob": 22.9
+     "prob": 30.1
     },
     {
      "id": "00-0038933",
      "name": "Dalton Kincaid",
      "team": "BUF",
-     "prob": 22.8
+     "prob": 23.0
     },
     {
      "id": "00-0039901",
      "name": "Keon Coleman",
      "team": "BUF",
-     "prob": 22.5
+     "prob": 22.8
     },
     {
      "id": "00-0032464",
      "name": "Kalif Raymond",
      "team": "CHI",
-     "prob": 19.3
+     "prob": 20.3
+    },
+    {
+     "id": "00-0039918",
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "prob": 12.5
     }
    ]
   },
@@ -8169,7 +8184,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.4,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -8259,7 +8274,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 88.1,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0035700",
@@ -8353,7 +8368,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 39.0,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0040719",
@@ -8443,7 +8458,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 59.6,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0037838",
@@ -8533,7 +8548,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 56.6,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0032764",
@@ -8623,7 +8638,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 73.2,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0039361",
@@ -8713,7 +8728,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 47.8,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -8803,7 +8818,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 69.8,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0040242",
@@ -8893,7 +8908,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 68.5,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0039794",
@@ -8983,7 +8998,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.1,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -9073,7 +9088,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 73.7,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0041496",
@@ -9163,7 +9178,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 66.5,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -9253,7 +9268,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 84.3,
-   "closed_at": "2026-12-18T01:29+00:00",
+   "closed_at": "2026-12-18T11:17+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -9330,7 +9345,7 @@
    ],
    "wind_total": {
     "line": 37.5,
-    "wind": 36
+    "wind": 33
    }
   }
  }
