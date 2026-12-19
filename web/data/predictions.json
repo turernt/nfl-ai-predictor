@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:50:24+00:00",
+  "generated_at": "2026-12-19T01:17:26+00:00",
   "season": 2026,
   "week": 15,
   "week_label": "Semaine 15",
@@ -11534,25 +11534,25 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 5.6,
-            "away": 1.04,
-            "margin": 14.0,
+            "home": 5.4,
+            "away": 1.05,
+            "margin": 13.8,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 6.25,
-            "away": 1.05,
-            "margin": 11.2,
+            "home": 5.75,
+            "away": 1.07,
+            "margin": 10.8,
             "fr": true
           },
           {
             "key": "sport888",
             "title": "888sport",
-            "home": 6.5,
-            "away": 1.11,
-            "margin": 5.5,
+            "home": 5.5,
+            "away": 1.14,
+            "margin": 5.9,
             "fr": false
           },
           {
@@ -11582,9 +11582,9 @@
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 6.75,
-            "away": 1.11,
-            "margin": 4.9,
+            "home": 6.25,
+            "away": 1.12,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -11599,8 +11599,8 @@
             "key": "betfair_ex_eu",
             "title": "Betfair",
             "home": 6.4,
-            "away": 1.17,
-            "margin": 1.1,
+            "away": 1.18,
+            "margin": 0.4,
             "fr": false
           },
           {
@@ -11614,33 +11614,33 @@
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 5.5,
-            "away": 1.17,
-            "margin": 3.7,
+            "home": 5.1,
+            "away": 1.18,
+            "margin": 4.4,
             "fr": false
           },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 6.2,
-            "away": 1.11,
-            "margin": 6.2,
+            "home": 5.8,
+            "away": 1.12,
+            "margin": 6.5,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 5.9,
-            "away": 1.15,
-            "margin": 3.9,
+            "home": 6.1,
+            "away": 1.14,
+            "margin": 4.1,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 5.73,
-            "away": 1.15,
-            "margin": 4.4,
+            "home": 6.12,
+            "away": 1.14,
+            "margin": 4.1,
             "fr": false
           },
           {
@@ -11654,25 +11654,25 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 6.7,
-            "away": 1.12,
-            "margin": 4.2,
+            "home": 6.4,
+            "away": 1.13,
+            "margin": 4.1,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 5.75,
+            "home": 5.9,
             "away": 1.15,
-            "margin": 4.3,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 6.75,
-            "away": 1.11,
-            "margin": 4.9,
+            "home": 6.25,
+            "away": 1.12,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -11686,25 +11686,25 @@
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 6.75,
-            "away": 1.11,
-            "margin": 4.9,
+            "home": 6.25,
+            "away": 1.12,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 6.6,
-            "away": 1.17,
-            "margin": 0.6,
+            "home": 6.4,
+            "away": 1.18,
+            "margin": 0.4,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 6.07,
-            "away": 1.13,
-            "margin": 5.0,
+            "home": 5.59,
+            "away": 1.14,
+            "margin": 5.6,
             "fr": false
           },
           {
@@ -11718,51 +11718,51 @@
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 5.55,
-            "away": 1.17,
-            "margin": 3.5,
+            "home": 5.21,
+            "away": 1.18,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "tipico_de",
             "title": "Tipico",
-            "home": 6.8,
-            "away": 1.09,
-            "margin": 6.4,
+            "home": 6.0,
+            "away": 1.12,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 6.75,
-            "away": 1.11,
-            "margin": 4.9,
+            "home": 6.25,
+            "away": 1.12,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 6.75,
-            "away": 1.11,
-            "margin": 4.9,
+            "home": 6.25,
+            "away": 1.12,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "home": 6.5,
-            "away": 1.11,
-            "margin": 5.5,
+            "home": 5.5,
+            "away": 1.14,
+            "margin": 5.9,
             "fr": false
           }
         ],
         "best_fr": {
           "home": {
-            "price": 6.25,
+            "price": 5.75,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 1.05,
+            "price": 1.07,
             "book": "PMU (FR)"
           }
         },
@@ -12680,7 +12680,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 2,
-        "wind_kmh": 8,
+        "wind_kmh": 12,
         "precip_prob": 0,
         "windy": false
       },
@@ -12850,6 +12850,12 @@
           "prob_home": 14.9,
           "spread": 11.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 14.9,
+          "spread": 11.5,
+          "books": 28
         }
       ]
     },
@@ -12884,12 +12890,12 @@
         "off_rank": 10,
         "def_rank": 9
       },
-      "prob_home_win": 59.7,
-      "prob_away_win": 40.3,
-      "predicted_spread": -3.0,
+      "prob_home_win": 62.4,
+      "prob_away_win": 37.6,
+      "predicted_spread": -3.5,
       "model_spread": -1.9,
       "model_prob_home": 56.7,
-      "vegas_spread": -3.0,
+      "vegas_spread": -3.5,
       "vegas_total": 56.5,
       "odds": {
         "n_books": 28,
@@ -12897,247 +12903,247 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.48,
-            "away": 2.12,
-            "margin": 14.7,
+            "home": 1.43,
+            "away": 2.25,
+            "margin": 14.4,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.55,
-            "away": 2.15,
-            "margin": 11.0,
+            "home": 1.5,
+            "away": 2.25,
+            "margin": 11.1,
             "fr": true
           },
           {
             "key": "sport888",
             "title": "888sport",
-            "home": 1.61,
-            "away": 2.3,
-            "margin": 5.6,
+            "home": 1.53,
+            "away": 2.5,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.56,
+            "away": 2.55,
+            "margin": 3.3,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.61,
-            "away": 2.38,
-            "margin": 4.1,
+            "home": 1.54,
+            "away": 2.5,
+            "margin": 4.9,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.56,
+            "away": 2.57,
+            "margin": 3.0,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.64,
-            "away": 2.28,
-            "margin": 4.8,
+            "home": 1.57,
+            "away": 2.4,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.61,
-            "away": 2.42,
-            "margin": 3.4,
+            "home": 1.56,
+            "away": 2.55,
+            "margin": 3.3,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.66,
-            "away": 2.48,
-            "margin": 0.6,
+            "home": 1.6,
+            "away": 2.62,
+            "margin": 0.7,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.6,
-            "away": 2.33,
+            "home": 1.53,
+            "away": 2.5,
             "margin": 5.4,
             "fr": false
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 1.6,
-            "away": 2.43,
-            "margin": 3.7,
+            "home": 1.56,
+            "away": 2.55,
+            "margin": 3.3,
             "fr": false
           },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.61,
-            "away": 2.28,
-            "margin": 6.0,
+            "home": 1.56,
+            "away": 2.38,
+            "margin": 6.1,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.61,
-            "away": 2.4,
-            "margin": 3.8,
+            "home": 1.55,
+            "away": 2.53,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.62,
-            "away": 2.35,
-            "margin": 4.3,
+            "home": 1.56,
+            "away": 2.5,
+            "margin": 4.1,
             "fr": false
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.65,
-            "away": 2.35,
-            "margin": 3.2,
+            "home": 1.56,
+            "away": 2.6,
+            "margin": 2.6,
             "fr": false
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.65,
-            "away": 2.3,
-            "margin": 4.1,
+            "home": 1.57,
+            "away": 2.46,
+            "margin": 4.3,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.62,
-            "away": 2.35,
-            "margin": 4.3,
+            "home": 1.54,
+            "away": 2.55,
+            "margin": 4.2,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.64,
-            "away": 2.3,
-            "margin": 4.5,
+            "home": 1.57,
+            "away": 2.4,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.56,
+            "away": 2.57,
+            "margin": 3.0,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
             "home": 1.57,
-            "away": 2.38,
-            "margin": 5.7,
+            "away": 2.39,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.66,
-            "away": 2.48,
-            "margin": 0.6,
+            "home": 1.6,
+            "away": 2.62,
+            "margin": 0.7,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.62,
-            "away": 2.31,
-            "margin": 5.0,
+            "home": 1.55,
+            "away": 2.46,
+            "margin": 5.2,
             "fr": false
           },
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.6,
-            "away": 2.33,
+            "home": 1.53,
+            "away": 2.5,
             "margin": 5.4,
             "fr": false
           },
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.61,
-            "away": 2.44,
-            "margin": 3.1,
+            "home": 1.56,
+            "away": 2.56,
+            "margin": 3.2,
             "fr": false
           },
           {
             "key": "tipico_de",
             "title": "Tipico",
-            "home": 1.6,
-            "away": 2.3,
-            "margin": 6.0,
+            "home": 1.52,
+            "away": 2.5,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.64,
-            "away": 2.38,
-            "margin": 3.0,
+            "home": 1.57,
+            "away": 2.5,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.64,
-            "away": 2.38,
-            "margin": 3.0,
+            "home": 1.57,
+            "away": 2.5,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "home": 1.62,
-            "away": 2.3,
-            "margin": 5.2,
+            "home": 1.53,
+            "away": 2.5,
+            "margin": 5.4,
             "fr": false
           }
         ],
         "best_fr": {
           "home": {
-            "price": 1.55,
+            "price": 1.5,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.15,
+            "price": 2.25,
             "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.68,
-        "fair_away": 2.48
+        "fair_home": 1.6,
+        "fair_away": 2.66
       },
       "projected_score": {
         "home": 30,
-        "away": 27
+        "away": 26
       },
-      "confidence_score": "Faible",
-      "tier": "Serré",
+      "confidence_score": "Modérée",
+      "tier": "Probable",
       "prob_source": "moyenne de 28 bookmakers",
       "factors": {
         "elo": 2.2,
@@ -13162,7 +13168,7 @@
           "team": "BUF",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
-          "prob": 58.6,
+          "prob": 59.1,
           "season_tds": 14,
           "status": null,
           "games": 13,
@@ -13229,7 +13235,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-          "prob": 46.2,
+          "prob": 45.7,
           "season_tds": 12,
           "status": null,
           "games": 12,
@@ -13296,7 +13302,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdrq7yje01g4fvsikoga",
-          "prob": 43.9,
+          "prob": 43.4,
           "season_tds": 6,
           "status": null,
           "games": 8,
@@ -13363,7 +13369,7 @@
           "team": "BUF",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
-          "prob": 41.9,
+          "prob": 42.0,
           "season_tds": 12,
           "status": null,
           "games": 13,
@@ -13430,7 +13436,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqxetflykjn9clz04k68",
-          "prob": 40.8,
+          "prob": 40.5,
           "season_tds": 5,
           "status": null,
           "games": 13,
@@ -13497,7 +13503,7 @@
           "team": "BUF",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tmiale9dvql5ol2xmhf1",
-          "prob": 37.2,
+          "prob": 37.5,
           "season_tds": 5,
           "status": null,
           "games": 11,
@@ -13564,7 +13570,7 @@
           "team": "BUF",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ituuwxmqtheiha2kkrvt",
-          "prob": 34.2,
+          "prob": 34.5,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -13631,7 +13637,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
-          "prob": 30.1,
+          "prob": 29.8,
           "season_tds": 5,
           "status": null,
           "games": 13,
@@ -13698,7 +13704,7 @@
           "team": "BUF",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cmrfup2mfx13pjb0qznw",
-          "prob": 23.0,
+          "prob": 23.3,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -13765,7 +13771,7 @@
           "team": "BUF",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/garesglkqop2fvgc5bgh",
-          "prob": 22.8,
+          "prob": 23.0,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -13832,7 +13838,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/trqs4qje1ctnwxs9shwd",
-          "prob": 20.3,
+          "prob": 20.0,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -13899,7 +13905,7 @@
           "team": "CHI",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h4qs11kutwiw7whekmyt",
-          "prob": 12.5,
+          "prob": 12.4,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -13961,7 +13967,7 @@
           "scored_last": 0
         }
       ],
-      "commentary": "Avantage Bills (60 %), à domicile.",
+      "commentary": "Avantage Bills (62 %), à domicile.",
       "injuries": {
         "home": [
           {
@@ -14024,9 +14030,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": -2,
-        "wind_kmh": 14,
-        "precip_prob": 6,
+        "temp_c": -3,
+        "wind_kmh": 12,
+        "precip_prob": 13,
         "windy": false
       },
       "round": null,
@@ -14187,6 +14193,12 @@
           "prob_home": 59.7,
           "spread": -3.0,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 62.4,
+          "spread": -3.5,
+          "books": 28
         }
       ]
     },
@@ -14221,8 +14233,8 @@
         "off_rank": 9,
         "def_rank": 23
       },
-      "prob_home_win": 36.6,
-      "prob_away_win": 63.4,
+      "prob_home_win": 36.7,
+      "prob_away_win": 63.3,
       "predicted_spread": 3.5,
       "model_spread": 0.5,
       "model_prob_home": 48.1,
@@ -14234,17 +14246,17 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 2.35,
+            "home": 2.32,
             "away": 1.4,
-            "margin": 14.0,
+            "margin": 14.5,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 2.43,
-            "away": 1.43,
-            "margin": 11.1,
+            "home": 2.48,
+            "away": 1.41,
+            "margin": 11.2,
             "fr": true
           },
           {
@@ -14259,32 +14271,32 @@
             "key": "betanysports",
             "title": "BetAnything",
             "home": 2.65,
-            "away": 1.51,
-            "margin": 4.0,
+            "away": 1.53,
+            "margin": 3.1,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 2.6,
+            "home": 2.55,
             "away": 1.53,
-            "margin": 3.8,
+            "margin": 4.6,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 2.63,
-            "away": 1.53,
-            "margin": 3.4,
+            "home": 2.61,
+            "away": 1.54,
+            "margin": 3.2,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 2.55,
+            "home": 2.6,
             "away": 1.5,
-            "margin": 5.9,
+            "margin": 5.1,
             "fr": false
           },
           {
@@ -14322,9 +14334,9 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 2.55,
-            "away": 1.51,
-            "margin": 5.4,
+            "home": 2.5,
+            "away": 1.52,
+            "margin": 5.8,
             "fr": false
           },
           {
@@ -14338,9 +14350,9 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 2.58,
+            "home": 2.59,
             "away": 1.53,
-            "margin": 4.1,
+            "margin": 4.0,
             "fr": false
           },
           {
@@ -14354,9 +14366,9 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 2.46,
-            "away": 1.57,
-            "margin": 4.3,
+            "home": 2.5,
+            "away": 1.56,
+            "margin": 4.1,
             "fr": false
           },
           {
@@ -14370,25 +14382,25 @@
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 2.55,
+            "home": 2.6,
             "away": 1.5,
-            "margin": 5.9,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 2.63,
-            "away": 1.53,
-            "margin": 3.4,
+            "home": 2.61,
+            "away": 1.54,
+            "margin": 3.2,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
             "home": 2.6,
-            "away": 1.55,
-            "margin": 3.0,
+            "away": 1.5,
+            "margin": 5.1,
             "fr": false
           },
           {
@@ -14402,9 +14414,9 @@
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 2.58,
-            "away": 1.51,
-            "margin": 5.0,
+            "home": 2.53,
+            "away": 1.53,
+            "margin": 4.9,
             "fr": false
           },
           {
@@ -14434,17 +14446,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 2.55,
+            "home": 2.6,
             "away": 1.5,
-            "margin": 5.9,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 2.55,
+            "home": 2.6,
             "away": 1.5,
-            "margin": 5.9,
+            "margin": 5.1,
             "fr": false
           },
           {
@@ -14458,15 +14470,15 @@
         ],
         "best_fr": {
           "home": {
-            "price": 2.43,
+            "price": 2.48,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 1.43,
+            "price": 1.41,
             "book": "PMU (FR)"
           }
         },
-        "fair_home": 2.73,
+        "fair_home": 2.72,
         "fair_away": 1.58
       },
       "projected_score": {
@@ -15450,6 +15462,12 @@
           "prob_home": 36.6,
           "spread": 3.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 36.7,
+          "spread": 3.5,
+          "books": 28
         }
       ]
     },
@@ -15484,8 +15502,8 @@
         "off_rank": 32,
         "def_rank": 27
       },
-      "prob_home_win": 88.1,
-      "prob_away_win": 11.9,
+      "prob_home_win": 88.3,
+      "prob_away_win": 11.7,
       "predicted_spread": -13.5,
       "model_spread": -9.8,
       "model_prob_home": 80.4,
@@ -15498,16 +15516,16 @@
             "key": "netbet_fr",
             "title": "NetBet",
             "home": 1.01,
-            "away": 6.4,
-            "margin": 14.6,
+            "away": 6.75,
+            "margin": 13.8,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
             "home": 1.06,
-            "away": 5.8,
-            "margin": 11.6,
+            "away": 6.1,
+            "margin": 10.7,
             "fr": true
           },
           {
@@ -15522,15 +15540,15 @@
             "key": "betanysports",
             "title": "BetAnything",
             "home": 1.11,
-            "away": 7.25,
-            "margin": 3.9,
+            "away": 7.35,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.11,
-            "away": 7.5,
+            "home": 1.1,
+            "away": 8.0,
             "margin": 3.4,
             "fr": false
           },
@@ -15538,32 +15556,32 @@
             "key": "betonlineag",
             "title": "BetOnline.ag",
             "home": 1.11,
-            "away": 7.13,
-            "margin": 4.1,
+            "away": 7.29,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.12,
-            "away": 6.25,
-            "margin": 5.3,
+            "home": 1.11,
+            "away": 6.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.11,
-            "away": 7.3,
-            "margin": 3.8,
+            "home": 1.08,
+            "away": 8.5,
+            "margin": 4.4,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.12,
-            "away": 8.8,
-            "margin": 0.6,
+            "home": 1.11,
+            "away": 9.0,
+            "margin": 1.2,
             "fr": false
           },
           {
@@ -15585,88 +15603,88 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.09,
-            "away": 7.0,
-            "margin": 6.0,
+            "home": 1.08,
+            "away": 7.6,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.11,
-            "away": 7.2,
-            "margin": 4.0,
+            "home": 1.1,
+            "away": 7.5,
+            "margin": 4.2,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
             "home": 1.11,
-            "away": 6.96,
-            "margin": 4.5,
+            "away": 7.0,
+            "margin": 4.4,
             "fr": false
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.11,
-            "away": 7.25,
-            "margin": 3.9,
+            "home": 1.1,
+            "away": 7.5,
+            "margin": 4.2,
             "fr": false
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.09,
-            "away": 8.3,
-            "margin": 3.8,
+            "home": 1.08,
+            "away": 8.5,
+            "margin": 4.4,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.12,
-            "away": 7.15,
-            "margin": 3.3,
+            "home": 1.11,
+            "away": 7.35,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.12,
-            "away": 6.25,
-            "margin": 5.3,
+            "home": 1.11,
+            "away": 6.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
             "home": 1.11,
-            "away": 7.13,
-            "margin": 4.1,
+            "away": 7.29,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.09,
-            "away": 7.1,
-            "margin": 5.8,
+            "home": 1.11,
+            "away": 6.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.12,
-            "away": 8.8,
-            "margin": 0.6,
+            "home": 1.11,
+            "away": 9.0,
+            "margin": 1.2,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.09,
-            "away": 7.4,
+            "home": 1.08,
+            "away": 7.9,
             "margin": 5.3,
             "fr": false
           },
@@ -15682,8 +15700,8 @@
             "key": "pinnacle",
             "title": "Pinnacle",
             "home": 1.11,
-            "away": 7.21,
-            "margin": 4.0,
+            "away": 7.29,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -15697,17 +15715,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.12,
-            "away": 6.25,
-            "margin": 5.3,
+            "home": 1.11,
+            "away": 6.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.12,
-            "away": 6.25,
-            "margin": 5.3,
+            "home": 1.11,
+            "away": 6.5,
+            "margin": 5.5,
             "fr": false
           },
           {
@@ -15725,12 +15743,12 @@
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 6.4,
+            "price": 6.75,
             "book": "NetBet"
           }
         },
-        "fair_home": 1.14,
-        "fair_away": 8.4
+        "fair_home": 1.13,
+        "fair_away": 8.55
       },
       "projected_score": {
         "home": 28,
@@ -16570,8 +16588,8 @@
         "roof": "open",
         "temp_c": 4,
         "wind_kmh": 19,
-        "precip_prob": 14,
-        "windy": false
+        "precip_prob": 12,
+        "windy": true
       },
       "round": null,
       "lineup": {
@@ -16696,7 +16714,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": false,
+        "windy": true,
         "dome": false
       },
       "line_history": [
@@ -16721,6 +16739,12 @@
         {
           "date": "2026-12-18",
           "prob_home": 88.1,
+          "spread": -13.5,
+          "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 88.3,
           "spread": -13.5,
           "books": 28
         }
@@ -16757,12 +16781,12 @@
         "off_rank": 11,
         "def_rank": 1
       },
-      "prob_home_win": 61.0,
-      "prob_away_win": 39.0,
-      "predicted_spread": -3.0,
+      "prob_home_win": 64.8,
+      "prob_away_win": 35.2,
+      "predicted_spread": -3.5,
       "model_spread": 2.0,
       "model_prob_home": 43.3,
-      "vegas_spread": -3.0,
+      "vegas_spread": -3.5,
       "vegas_total": 40.5,
       "odds": {
         "n_books": 28,
@@ -16770,244 +16794,244 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.47,
-            "away": 2.17,
-            "margin": 14.1,
+            "home": 1.37,
+            "away": 2.42,
+            "margin": 14.3,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.54,
-            "away": 2.16,
+            "home": 1.41,
+            "away": 2.48,
             "margin": 11.2,
             "fr": true
           },
           {
             "key": "sport888",
             "title": "888sport",
-            "home": 1.57,
-            "away": 2.38,
-            "margin": 5.7,
+            "home": 1.44,
+            "away": 2.75,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 1.59,
-            "away": 2.5,
-            "margin": 2.9,
+            "home": 1.5,
+            "away": 2.7,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.57,
-            "away": 2.45,
-            "margin": 4.5,
+            "home": 1.48,
+            "away": 2.7,
+            "margin": 4.6,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.5,
+            "away": 2.74,
+            "margin": 3.2,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.63,
-            "away": 2.28,
-            "margin": 5.2,
+            "home": 1.49,
+            "away": 2.63,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.59,
-            "away": 2.46,
-            "margin": 3.5,
+            "home": 1.51,
+            "away": 2.67,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.62,
-            "away": 2.56,
-            "margin": 0.8,
+            "home": 1.54,
+            "away": 2.78,
+            "margin": 0.9,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.55,
-            "away": 2.45,
-            "margin": 5.3,
+            "home": 1.46,
+            "away": 2.71,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 1.56,
-            "away": 2.53,
-            "margin": 3.6,
+            "home": 1.5,
+            "away": 2.7,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.57,
-            "away": 2.37,
-            "margin": 5.9,
+            "home": 1.48,
+            "away": 2.6,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.57,
-            "away": 2.48,
-            "margin": 4.0,
+            "home": 1.48,
+            "away": 2.75,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.58,
-            "away": 2.44,
-            "margin": 4.3,
+            "home": 1.49,
+            "away": 2.71,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.5,
+            "away": 2.7,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.6,
-            "away": 2.4,
-            "margin": 4.2,
+            "home": 1.5,
+            "away": 2.68,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.59,
-            "away": 2.45,
+            "home": 1.5,
+            "away": 2.7,
             "margin": 3.7,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.63,
-            "away": 2.28,
-            "margin": 5.2,
+            "home": 1.49,
+            "away": 2.63,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.61,
-            "away": 2.45,
-            "margin": 2.9,
+            "home": 1.5,
+            "away": 2.74,
+            "margin": 3.2,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.57,
-            "away": 2.53,
-            "margin": 3.2,
+            "home": 1.49,
+            "away": 2.63,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.62,
-            "away": 2.56,
-            "margin": 0.8,
+            "home": 1.54,
+            "away": 2.8,
+            "margin": 0.6,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.61,
-            "away": 2.34,
-            "margin": 4.8,
+            "home": 1.48,
+            "away": 2.67,
+            "margin": 5.0,
             "fr": false
           },
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.55,
-            "away": 2.45,
-            "margin": 5.3,
+            "home": 1.46,
+            "away": 2.71,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.57,
-            "away": 2.53,
-            "margin": 3.2,
+            "home": 1.51,
+            "away": 2.7,
+            "margin": 3.3,
             "fr": false
           },
           {
             "key": "tipico_de",
             "title": "Tipico",
-            "home": 1.57,
-            "away": 2.35,
-            "margin": 6.2,
+            "home": 1.47,
+            "away": 2.6,
+            "margin": 6.5,
             "fr": false
           },
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.63,
-            "away": 2.28,
-            "margin": 5.2,
+            "home": 1.49,
+            "away": 2.63,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.63,
-            "away": 2.28,
-            "margin": 5.2,
+            "home": 1.49,
+            "away": 2.63,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "home": 1.57,
-            "away": 2.38,
-            "margin": 5.7,
+            "home": 1.44,
+            "away": 2.75,
+            "margin": 5.8,
             "fr": false
           }
         ],
         "best_fr": {
           "home": {
-            "price": 1.54,
+            "price": 1.41,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.17,
-            "book": "NetBet"
+            "price": 2.48,
+            "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.64,
-        "fair_away": 2.56
+        "fair_home": 1.54,
+        "fair_away": 2.84
       },
       "projected_score": {
         "home": 22,
-        "away": 19
+        "away": 18
       },
       "confidence_score": "Modérée",
       "tier": "Probable",
@@ -17030,79 +17054,12 @@
       },
       "scorers": [
         {
-          "player_id": "00-0036554",
-          "name": "Nico Collins",
-          "team": "HOU",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
-          "prob": 31.7,
-          "season_tds": 6,
-          "status": null,
-          "games": 11,
-          "snap": 86,
-          "xtd": 0.32,
-          "depth": "WR1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "CLE",
-              "car": 0,
-              "tgt": 16,
-              "rec": 9,
-              "yds": 94,
-              "td": 1,
-              "snap": 85
-            },
-            {
-              "week": 11,
-              "opp": "IND",
-              "car": 0,
-              "tgt": 5,
-              "rec": 3,
-              "yds": 58,
-              "td": 1,
-              "snap": 89
-            },
-            {
-              "week": 12,
-              "opp": "BAL",
-              "car": 0,
-              "tgt": 8,
-              "rec": 6,
-              "yds": 102,
-              "td": 0,
-              "snap": 91
-            },
-            {
-              "week": 13,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 7,
-              "rec": 3,
-              "yds": 15,
-              "td": 0,
-              "snap": 83
-            },
-            {
-              "week": 14,
-              "opp": "WAS",
-              "car": 0,
-              "tgt": 9,
-              "rec": 7,
-              "yds": 83,
-              "td": 0,
-              "snap": 90
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0040583",
           "name": "Woody Marks",
           "team": "HOU",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",
-          "prob": 31.7,
+          "prob": 32.2,
           "season_tds": 2,
           "status": null,
           "games": 12,
@@ -17164,12 +17121,79 @@
           "scored_last": 0
         },
         {
+          "player_id": "00-0036554",
+          "name": "Nico Collins",
+          "team": "HOU",
+          "position": "WR",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
+          "prob": 32.1,
+          "season_tds": 6,
+          "status": null,
+          "games": 11,
+          "snap": 86,
+          "xtd": 0.32,
+          "depth": "WR1",
+          "form": [
+            {
+              "week": 10,
+              "opp": "CLE",
+              "car": 0,
+              "tgt": 16,
+              "rec": 9,
+              "yds": 94,
+              "td": 1,
+              "snap": 85
+            },
+            {
+              "week": 11,
+              "opp": "IND",
+              "car": 0,
+              "tgt": 5,
+              "rec": 3,
+              "yds": 58,
+              "td": 1,
+              "snap": 89
+            },
+            {
+              "week": 12,
+              "opp": "BAL",
+              "car": 0,
+              "tgt": 8,
+              "rec": 6,
+              "yds": 102,
+              "td": 0,
+              "snap": 91
+            },
+            {
+              "week": 13,
+              "opp": "PIT",
+              "car": 0,
+              "tgt": 7,
+              "rec": 3,
+              "yds": 15,
+              "td": 0,
+              "snap": 83
+            },
+            {
+              "week": 14,
+              "opp": "WAS",
+              "car": 0,
+              "tgt": 9,
+              "rec": 7,
+              "yds": 83,
+              "td": 0,
+              "snap": 90
+            }
+          ],
+          "scored_last": 2
+        },
+        {
           "player_id": "00-0040719",
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
-          "prob": 31.6,
+          "prob": 31.0,
           "season_tds": 9,
           "status": null,
           "games": 11,
@@ -17236,7 +17260,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
-          "prob": 26.4,
+          "prob": 26.7,
           "season_tds": 4,
           "status": null,
           "games": 13,
@@ -17303,7 +17327,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zrs4ij8mvw7wr1uujwew",
-          "prob": 26.2,
+          "prob": 25.8,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -17370,7 +17394,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
-          "prob": 23.6,
+          "prob": 23.2,
           "season_tds": 6,
           "status": null,
           "games": 10,
@@ -17437,7 +17461,7 @@
           "team": "JAX",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pknd5uajvpvfd8c744im",
-          "prob": 22.4,
+          "prob": 21.9,
           "season_tds": 7,
           "status": null,
           "games": 12,
@@ -17504,7 +17528,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-          "prob": 19.6,
+          "prob": 19.9,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -17571,7 +17595,7 @@
           "team": "HOU",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
-          "prob": 18.2,
+          "prob": 18.4,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -17638,7 +17662,7 @@
           "team": "JAX",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwb3wyhoqqq52mfiyxxc",
-          "prob": 15.8,
+          "prob": 15.6,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -17705,7 +17729,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "prob": 15.0,
+          "prob": 15.2,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -17772,7 +17796,7 @@
           "team": "JAX",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k9uzdernqkx7oquy7dkg",
-          "prob": 14.9,
+          "prob": 14.7,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -17834,16 +17858,16 @@
           "scored_last": 2
         }
       ],
-      "commentary": "Avantage Texans (61 %), à domicile. Notre modèle maison voit plutôt l’autre équipe gagner : signal de prudence.",
+      "commentary": "Avantage Texans (65 %), à domicile. Notre modèle maison voit plutôt l’autre équipe gagner : signal de prudence.",
       "injuries": {
         "home": [],
         "away": []
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 15,
-        "wind_kmh": 14,
-        "precip_prob": 35,
+        "temp_c": 16,
+        "wind_kmh": 13,
+        "precip_prob": 30,
         "windy": false
       },
       "round": null,
@@ -17996,6 +18020,12 @@
           "prob_home": 61.0,
           "spread": -3.0,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 64.8,
+          "spread": -3.5,
+          "books": 28
         }
       ]
     },
@@ -18030,8 +18060,8 @@
         "off_rank": 23,
         "def_rank": 6
       },
-      "prob_home_win": 59.6,
-      "prob_away_win": 40.4,
+      "prob_home_win": 60.0,
+      "prob_away_win": 40.0,
       "predicted_spread": -3.0,
       "model_spread": -0.0,
       "model_prob_home": 50.2,
@@ -18052,8 +18082,8 @@
             "key": "pmu_fr",
             "title": "PMU (FR)",
             "home": 1.5,
-            "away": 2.23,
-            "margin": 11.5,
+            "away": 2.25,
+            "margin": 11.1,
             "fr": true
           },
           {
@@ -18075,41 +18105,41 @@
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.65,
-            "away": 2.3,
-            "margin": 4.1,
+            "home": 1.62,
+            "away": 2.35,
+            "margin": 4.3,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.63,
-            "away": 2.38,
-            "margin": 3.4,
+            "home": 1.61,
+            "away": 2.44,
+            "margin": 3.1,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.6,
-            "away": 2.35,
-            "margin": 5.1,
+            "home": 1.57,
+            "away": 2.38,
+            "margin": 5.7,
             "fr": false
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.62,
-            "away": 2.38,
-            "margin": 3.7,
+            "home": 1.61,
+            "away": 2.42,
+            "margin": 3.4,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
             "home": 1.67,
-            "away": 2.44,
-            "margin": 0.9,
+            "away": 2.46,
+            "margin": 0.5,
             "fr": false
           },
           {
@@ -18132,16 +18162,16 @@
             "key": "codere_it",
             "title": "Codere (IT)",
             "home": 1.61,
-            "away": 2.27,
-            "margin": 6.2,
+            "away": 2.29,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.65,
-            "away": 2.3,
-            "margin": 4.1,
+            "home": 1.63,
+            "away": 2.35,
+            "margin": 3.9,
             "fr": false
           },
           {
@@ -18155,9 +18185,9 @@
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.65,
-            "away": 2.35,
-            "margin": 3.2,
+            "home": 1.62,
+            "away": 2.4,
+            "margin": 3.4,
             "fr": false
           },
           {
@@ -18171,33 +18201,33 @@
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.62,
-            "away": 2.35,
-            "margin": 4.3,
+            "home": 1.61,
+            "away": 2.4,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.6,
-            "away": 2.35,
-            "margin": 5.1,
+            "home": 1.57,
+            "away": 2.38,
+            "margin": 5.7,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.63,
-            "away": 2.38,
-            "margin": 3.4,
+            "home": 1.61,
+            "away": 2.44,
+            "margin": 3.1,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.62,
-            "away": 2.43,
-            "margin": 2.9,
+            "home": 1.58,
+            "away": 2.38,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -18235,17 +18265,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.6,
-            "away": 2.35,
-            "margin": 5.1,
+            "home": 1.57,
+            "away": 2.38,
+            "margin": 5.7,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.6,
-            "away": 2.35,
-            "margin": 5.1,
+            "home": 1.57,
+            "away": 2.38,
+            "margin": 5.7,
             "fr": false
           },
           {
@@ -18263,19 +18293,19 @@
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.23,
+            "price": 2.25,
             "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.68,
-        "fair_away": 2.48
+        "fair_home": 1.67,
+        "fair_away": 2.5
       },
       "projected_score": {
         "home": 22,
         "away": 19
       },
       "confidence_score": "Faible",
-      "tier": "Serré",
+      "tier": "Probable",
       "prob_source": "moyenne de 27 bookmakers",
       "factors": {
         "elo": 0.5,
@@ -19107,7 +19137,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 6,
-        "wind_kmh": 18,
+        "wind_kmh": 13,
         "precip_prob": 0,
         "windy": false
       },
@@ -19261,6 +19291,12 @@
           "prob_home": 59.6,
           "spread": -3.0,
           "books": 27
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 60.0,
+          "spread": -3.0,
+          "books": 27
         }
       ]
     },
@@ -19295,8 +19331,8 @@
         "off_rank": 19,
         "def_rank": 20
       },
-      "prob_home_win": 56.6,
-      "prob_away_win": 43.4,
+      "prob_home_win": 56.9,
+      "prob_away_win": 43.1,
       "predicted_spread": -2.5,
       "model_spread": -3.9,
       "model_prob_home": 63.4,
@@ -19316,9 +19352,9 @@
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.61,
-            "away": 2.04,
-            "margin": 11.1,
+            "home": 1.55,
+            "away": 2.15,
+            "margin": 11.0,
             "fr": true
           },
           {
@@ -19356,9 +19392,9 @@
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.71,
-            "away": 2.15,
-            "margin": 5.0,
+            "home": 1.64,
+            "away": 2.28,
+            "margin": 4.8,
             "fr": false
           },
           {
@@ -19372,9 +19408,9 @@
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.74,
-            "away": 2.32,
-            "margin": 0.6,
+            "home": 1.72,
+            "away": 2.36,
+            "margin": 0.5,
             "fr": false
           },
           {
@@ -19388,9 +19424,9 @@
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 1.7,
-            "away": 2.22,
-            "margin": 3.9,
+            "home": 1.69,
+            "away": 2.25,
+            "margin": 3.6,
             "fr": false
           },
           {
@@ -19428,9 +19464,9 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.66,
-            "away": 2.28,
-            "margin": 4.1,
+            "home": 1.68,
+            "away": 2.26,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -19444,9 +19480,9 @@
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.71,
-            "away": 2.15,
-            "margin": 5.0,
+            "home": 1.64,
+            "away": 2.28,
+            "margin": 4.8,
             "fr": false
           },
           {
@@ -19460,17 +19496,17 @@
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.71,
-            "away": 2.24,
-            "margin": 3.1,
+            "home": 1.64,
+            "away": 2.28,
+            "margin": 4.8,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.74,
-            "away": 2.32,
-            "margin": 0.6,
+            "home": 1.72,
+            "away": 2.36,
+            "margin": 0.5,
             "fr": false
           },
           {
@@ -19492,8 +19528,8 @@
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.71,
-            "away": 2.24,
+            "home": 1.7,
+            "away": 2.26,
             "margin": 3.1,
             "fr": false
           },
@@ -19508,17 +19544,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.71,
-            "away": 2.15,
-            "margin": 5.0,
+            "home": 1.64,
+            "away": 2.28,
+            "margin": 4.8,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.71,
-            "away": 2.15,
-            "margin": 5.0,
+            "home": 1.64,
+            "away": 2.28,
+            "margin": 4.8,
             "fr": false
           },
           {
@@ -19532,16 +19568,16 @@
         ],
         "best_fr": {
           "home": {
-            "price": 1.61,
+            "price": 1.55,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.04,
+            "price": 2.15,
             "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.77,
-        "fair_away": 2.3
+        "fair_home": 1.76,
+        "fair_away": 2.32
       },
       "projected_score": {
         "home": 21,
@@ -20380,7 +20416,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 6,
-        "wind_kmh": 16,
+        "wind_kmh": 18,
         "precip_prob": 0,
         "windy": false
       },
@@ -20534,6 +20570,12 @@
           "prob_home": 56.6,
           "spread": -2.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 56.9,
+          "spread": -2.5,
+          "books": 28
         }
       ]
     },
@@ -20568,8 +20610,8 @@
         "off_rank": 25,
         "def_rank": 21
       },
-      "prob_home_win": 73.2,
-      "prob_away_win": 26.8,
+      "prob_home_win": 73.1,
+      "prob_away_win": 26.9,
       "predicted_spread": -6.5,
       "model_spread": -5.6,
       "model_prob_home": 68.7,
@@ -20581,17 +20623,17 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.21,
-            "away": 3.15,
-            "margin": 14.4,
+            "home": 1.22,
+            "away": 3.1,
+            "margin": 14.2,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.25,
-            "away": 3.25,
-            "margin": 10.8,
+            "home": 1.24,
+            "away": 3.3,
+            "margin": 10.9,
             "fr": true
           },
           {
@@ -20605,49 +20647,49 @@
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 1.34,
-            "away": 3.35,
-            "margin": 4.5,
+            "home": 1.33,
+            "away": 3.4,
+            "margin": 4.6,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
+            "home": 1.34,
+            "away": 3.4,
+            "margin": 4.0,
+            "fr": false
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "home": 1.33,
+            "away": 3.45,
+            "margin": 4.2,
+            "fr": false
+          },
+          {
+            "key": "betrivers",
+            "title": "BetRivers",
+            "home": 1.3,
+            "away": 3.5,
+            "margin": 5.5,
+            "fr": false
+          },
+          {
+            "key": "betus",
+            "title": "BetUS",
             "home": 1.33,
             "away": 3.5,
             "margin": 3.8,
             "fr": false
           },
           {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "home": 1.34,
-            "away": 3.41,
-            "margin": 4.0,
-            "fr": false
-          },
-          {
-            "key": "betrivers",
-            "title": "BetRivers",
-            "home": 1.32,
-            "away": 3.4,
-            "margin": 5.2,
-            "fr": false
-          },
-          {
-            "key": "betus",
-            "title": "BetUS",
-            "home": 1.34,
-            "away": 3.45,
-            "margin": 3.6,
-            "fr": false
-          },
-          {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.38,
-            "away": 3.5,
-            "margin": 1.0,
+            "home": 1.37,
+            "away": 3.6,
+            "margin": 0.8,
             "fr": false
           },
           {
@@ -20669,9 +20711,9 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.32,
-            "away": 3.3,
-            "margin": 6.1,
+            "home": 1.33,
+            "away": 3.25,
+            "margin": 6.0,
             "fr": false
           },
           {
@@ -20685,9 +20727,9 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.31,
-            "away": 3.64,
-            "margin": 3.8,
+            "home": 1.33,
+            "away": 3.45,
+            "margin": 4.2,
             "fr": false
           },
           {
@@ -20701,48 +20743,48 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
+            "home": 1.34,
+            "away": 3.4,
+            "margin": 4.0,
+            "fr": false
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
             "home": 1.33,
             "away": 3.45,
             "margin": 4.2,
             "fr": false
           },
           {
-            "key": "gtbets",
-            "title": "GTbets",
-            "home": 1.32,
-            "away": 3.5,
-            "margin": 4.3,
-            "fr": false
-          },
-          {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.32,
-            "away": 3.4,
-            "margin": 5.2,
+            "home": 1.3,
+            "away": 3.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.34,
-            "away": 3.41,
-            "margin": 4.0,
+            "home": 1.33,
+            "away": 3.45,
+            "margin": 4.2,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.33,
+            "home": 1.3,
             "away": 3.5,
-            "margin": 3.8,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.29,
-            "away": 3.56,
+            "home": 1.3,
+            "away": 3.49,
             "margin": 5.6,
             "fr": false
           },
@@ -20757,9 +20799,9 @@
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.33,
+            "home": 1.34,
             "away": 3.5,
-            "margin": 3.8,
+            "margin": 3.2,
             "fr": false
           },
           {
@@ -20773,17 +20815,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.32,
-            "away": 3.4,
-            "margin": 5.2,
+            "home": 1.3,
+            "away": 3.5,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.32,
-            "away": 3.4,
-            "margin": 5.2,
+            "home": 1.3,
+            "away": 3.5,
+            "margin": 5.5,
             "fr": false
           },
           {
@@ -20797,16 +20839,16 @@
         ],
         "best_fr": {
           "home": {
-            "price": 1.25,
+            "price": 1.24,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 3.25,
+            "price": 3.3,
             "book": "PMU (FR)"
           }
         },
         "fair_home": 1.37,
-        "fair_away": 3.73
+        "fair_away": 3.72
       },
       "projected_score": {
         "home": 24,
@@ -21644,8 +21686,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 18,
-        "wind_kmh": 9,
+        "temp_c": 17,
+        "wind_kmh": 10,
         "precip_prob": 0,
         "windy": false
       },
@@ -21799,6 +21841,12 @@
           "prob_home": 73.2,
           "spread": -6.5,
           "books": 27
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 73.1,
+          "spread": -6.5,
+          "books": 27
         }
       ]
     },
@@ -21841,22 +21889,22 @@
       "vegas_spread": 1.5,
       "vegas_total": 48.5,
       "odds": {
-        "n_books": 26,
+        "n_books": 27,
         "books": [
           {
             "key": "netbet_fr",
             "title": "NetBet",
             "home": 1.83,
-            "away": 1.68,
-            "margin": 14.2,
+            "away": 1.67,
+            "margin": 14.5,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.87,
-            "away": 1.73,
-            "margin": 11.3,
+            "home": 1.91,
+            "away": 1.7,
+            "margin": 11.2,
             "fr": true
           },
           {
@@ -21879,40 +21927,40 @@
             "key": "betmgm",
             "title": "BetMGM",
             "home": 2.0,
-            "away": 1.83,
+            "away": 1.85,
+            "margin": 4.1,
+            "fr": false
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "home": 1.99,
+            "away": 1.84,
             "margin": 4.6,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 1.97,
-            "away": 1.83,
-            "margin": 5.4,
-            "fr": false
-          },
-          {
-            "key": "betus",
-            "title": "BetUS",
-            "home": 2.05,
+            "home": 2.02,
             "away": 1.8,
-            "margin": 4.3,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 2.06,
+            "home": 2.08,
             "away": 1.91,
-            "margin": 0.9,
+            "margin": 0.4,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.98,
-            "away": 1.82,
-            "margin": 5.5,
+            "home": 1.96,
+            "away": 1.84,
+            "margin": 5.4,
             "fr": false
           },
           {
@@ -21926,25 +21974,25 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.96,
-            "away": 1.82,
+            "home": 1.97,
+            "away": 1.81,
             "margin": 6.0,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 2.0,
-            "away": 1.85,
-            "margin": 4.1,
+            "home": 1.99,
+            "away": 1.86,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.99,
+            "home": 1.98,
             "away": 1.86,
-            "margin": 4.0,
+            "margin": 4.3,
             "fr": false
           },
           {
@@ -21958,9 +22006,9 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 2.0,
-            "away": 1.85,
-            "margin": 4.1,
+            "home": 1.98,
+            "away": 1.86,
+            "margin": 4.3,
             "fr": false
           },
           {
@@ -21974,41 +22022,49 @@
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.97,
-            "away": 1.83,
-            "margin": 5.4,
+            "home": 2.02,
+            "away": 1.8,
+            "margin": 5.1,
+            "fr": false
+          },
+          {
+            "key": "lowvig",
+            "title": "LowVig.ag",
+            "home": 1.99,
+            "away": 1.84,
+            "margin": 4.6,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 2.03,
-            "away": 1.86,
-            "margin": 3.0,
+            "home": 2.02,
+            "away": 1.8,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 2.06,
+            "home": 2.08,
             "away": 1.91,
-            "margin": 0.9,
+            "margin": 0.4,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.98,
+            "home": 1.99,
             "away": 1.83,
-            "margin": 5.1,
+            "margin": 4.9,
             "fr": false
           },
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.98,
-            "away": 1.82,
-            "margin": 5.5,
+            "home": 1.96,
+            "away": 1.84,
+            "margin": 5.4,
             "fr": false
           },
           {
@@ -22022,25 +22078,25 @@
           {
             "key": "tipico_de",
             "title": "Tipico",
-            "home": 1.97,
-            "away": 1.8,
-            "margin": 6.3,
+            "home": 2.0,
+            "away": 1.77,
+            "margin": 6.5,
             "fr": false
           },
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.97,
-            "away": 1.83,
-            "margin": 5.4,
+            "home": 2.02,
+            "away": 1.8,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.97,
-            "away": 1.83,
-            "margin": 5.4,
+            "home": 2.02,
+            "away": 1.8,
+            "margin": 5.1,
             "fr": false
           },
           {
@@ -22054,11 +22110,11 @@
         ],
         "best_fr": {
           "home": {
-            "price": 1.87,
+            "price": 1.91,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 1.73,
+            "price": 1.7,
             "book": "PMU (FR)"
           }
         },
@@ -22071,7 +22127,7 @@
       },
       "confidence_score": "Faible",
       "tier": "Serré",
-      "prob_source": "moyenne de 26 bookmakers",
+      "prob_source": "moyenne de 27 bookmakers",
       "factors": {
         "elo": -2.3,
         "epa": -2.2,
@@ -22891,8 +22947,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 11,
-        "wind_kmh": 14,
+        "temp_c": 12,
+        "wind_kmh": 15,
         "precip_prob": 0,
         "windy": false
       },
@@ -23046,6 +23102,12 @@
           "prob_home": 47.8,
           "spread": 1.5,
           "books": 26
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 47.8,
+          "spread": 1.5,
+          "books": 27
         }
       ]
     },
@@ -23101,17 +23163,17 @@
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.3,
-            "away": 2.88,
-            "margin": 11.6,
+            "home": 1.32,
+            "away": 2.85,
+            "margin": 10.8,
             "fr": true
           },
           {
             "key": "sport888",
             "title": "888sport",
-            "home": 1.4,
-            "away": 2.9,
-            "margin": 5.9,
+            "home": 1.36,
+            "away": 3.1,
+            "margin": 5.8,
             "fr": false
           },
           {
@@ -23133,25 +23195,25 @@
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.38,
-            "away": 3.15,
-            "margin": 4.2,
+            "home": 1.39,
+            "away": 3.12,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
             "home": 1.38,
-            "away": 3.05,
-            "margin": 5.3,
+            "away": 3.0,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.38,
-            "away": 3.18,
-            "margin": 3.9,
+            "home": 1.39,
+            "away": 3.15,
+            "margin": 3.7,
             "fr": false
           },
           {
@@ -23181,16 +23243,16 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.4,
-            "away": 2.9,
-            "margin": 5.9,
+            "home": 1.39,
+            "away": 2.95,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.4,
-            "away": 3.05,
+            "home": 1.38,
+            "away": 3.15,
             "margin": 4.2,
             "fr": false
           },
@@ -23222,32 +23284,32 @@
             "key": "gtbets",
             "title": "GTbets",
             "home": 1.38,
-            "away": 3.15,
-            "margin": 4.2,
+            "away": 3.1,
+            "margin": 4.7,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
             "home": 1.38,
-            "away": 3.05,
-            "margin": 5.3,
+            "away": 3.0,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.38,
-            "away": 3.15,
-            "margin": 4.2,
+            "home": 1.39,
+            "away": 3.12,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.39,
-            "away": 3.18,
-            "margin": 3.4,
+            "home": 1.38,
+            "away": 3.05,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -23262,8 +23324,8 @@
             "key": "mybookieag",
             "title": "MyBookie.ag",
             "home": 1.37,
-            "away": 3.09,
-            "margin": 5.4,
+            "away": 3.1,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -23294,34 +23356,34 @@
             "key": "unibet_nl",
             "title": "Unibet (NL)",
             "home": 1.38,
-            "away": 3.05,
-            "margin": 5.3,
+            "away": 3.0,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
             "home": 1.38,
-            "away": 3.05,
-            "margin": 5.3,
+            "away": 3.0,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "home": 1.4,
-            "away": 2.9,
-            "margin": 5.9,
+            "home": 1.36,
+            "away": 3.1,
+            "margin": 5.8,
             "fr": false
           }
         ],
         "best_fr": {
           "home": {
-            "price": 1.3,
+            "price": 1.32,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.88,
+            "price": 2.85,
             "book": "PMU (FR)"
           }
         },
@@ -24164,8 +24226,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 15,
+        "temp_c": 8,
+        "wind_kmh": 13,
         "precip_prob": 0,
         "windy": false
       },
@@ -24319,6 +24381,12 @@
           "prob_home": 69.8,
           "spread": -5.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 69.8,
+          "spread": -5.5,
+          "books": 28
         }
       ]
     },
@@ -24390,9 +24458,9 @@
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 3.0,
-            "away": 1.42,
-            "margin": 3.8,
+            "home": 3.05,
+            "away": 1.41,
+            "margin": 3.7,
             "fr": false
           },
           {
@@ -24431,8 +24499,8 @@
             "key": "betfair_ex_eu",
             "title": "Betfair",
             "home": 3.1,
-            "away": 1.46,
-            "margin": 0.8,
+            "away": 1.45,
+            "margin": 1.2,
             "fr": false
           },
           {
@@ -24470,9 +24538,9 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 2.96,
+            "home": 2.99,
             "away": 1.42,
-            "margin": 4.2,
+            "margin": 3.9,
             "fr": false
           },
           {
@@ -24486,8 +24554,8 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 3.15,
-            "away": 1.38,
+            "home": 3.05,
+            "away": 1.4,
             "margin": 4.2,
             "fr": false
           },
@@ -24518,25 +24586,25 @@
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 3.0,
-            "away": 1.43,
-            "margin": 3.3,
+            "home": 3.05,
+            "away": 1.38,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
             "home": 3.1,
-            "away": 1.46,
-            "margin": 0.8,
+            "away": 1.45,
+            "margin": 1.2,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 2.92,
+            "home": 2.95,
             "away": 1.41,
-            "margin": 5.2,
+            "margin": 4.8,
             "fr": false
           },
           {
@@ -25428,7 +25496,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 22,
-        "wind_kmh": 8,
+        "wind_kmh": 7,
         "precip_prob": 0,
         "windy": false
       },
@@ -25582,6 +25650,12 @@
           "prob_home": 31.5,
           "spread": 5.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 31.5,
+          "spread": 5.5,
+          "books": 28
         }
       ]
     },
@@ -25616,8 +25690,8 @@
         "off_rank": 4,
         "def_rank": 31
       },
-      "prob_home_win": 64.1,
-      "prob_away_win": 35.9,
+      "prob_home_win": 64.9,
+      "prob_away_win": 35.1,
       "predicted_spread": -3.5,
       "model_spread": -5.4,
       "model_prob_home": 68.0,
@@ -25629,80 +25703,80 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.39,
-            "away": 2.35,
-            "margin": 14.5,
+            "home": 1.36,
+            "away": 2.45,
+            "margin": 14.3,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 1.41,
-            "away": 2.48,
-            "margin": 11.2,
+            "home": 1.38,
+            "away": 2.6,
+            "margin": 10.9,
             "fr": true
           },
           {
             "key": "sport888",
             "title": "888sport",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
+            "home": 1.44,
+            "away": 2.75,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 1.56,
-            "away": 2.55,
-            "margin": 3.3,
-            "fr": false
-          },
-          {
-            "key": "betmgm",
-            "title": "BetMGM",
-            "home": 1.53,
-            "away": 2.55,
-            "margin": 4.6,
-            "fr": false
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "home": 1.54,
-            "away": 2.61,
-            "margin": 3.2,
-            "fr": false
-          },
-          {
-            "key": "betrivers",
-            "title": "BetRivers",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
-            "fr": false
-          },
-          {
-            "key": "betus",
-            "title": "BetUS",
             "home": 1.5,
             "away": 2.7,
             "margin": 3.7,
             "fr": false
           },
           {
+            "key": "betmgm",
+            "title": "BetMGM",
+            "home": 1.5,
+            "away": 2.65,
+            "margin": 4.4,
+            "fr": false
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "home": 1.51,
+            "away": 2.72,
+            "margin": 3.0,
+            "fr": false
+          },
+          {
+            "key": "betrivers",
+            "title": "BetRivers",
+            "home": 1.45,
+            "away": 2.7,
+            "margin": 6.0,
+            "fr": false
+          },
+          {
+            "key": "betus",
+            "title": "BetUS",
+            "home": 1.51,
+            "away": 2.67,
+            "margin": 3.7,
+            "fr": false
+          },
+          {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.55,
-            "away": 2.78,
-            "margin": 0.5,
+            "home": 1.53,
+            "away": 2.84,
+            "margin": 0.6,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.51,
-            "away": 2.56,
+            "home": 1.48,
+            "away": 2.65,
             "margin": 5.3,
             "fr": false
           },
@@ -25717,41 +25791,41 @@
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.51,
-            "away": 2.5,
-            "margin": 6.2,
+            "home": 1.47,
+            "away": 2.65,
+            "margin": 5.8,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.53,
-            "away": 2.58,
-            "margin": 4.1,
+            "home": 1.5,
+            "away": 2.7,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.49,
-            "away": 2.72,
-            "margin": 3.9,
+            "home": 1.47,
+            "away": 2.76,
+            "margin": 4.3,
             "fr": false
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.56,
-            "away": 2.6,
-            "margin": 2.6,
+            "home": 1.5,
+            "away": 2.7,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.53,
-            "away": 2.6,
-            "margin": 3.8,
+            "home": 1.5,
+            "away": 2.68,
+            "margin": 4.0,
             "fr": false
           },
           {
@@ -25765,33 +25839,33 @@
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
+            "home": 1.45,
+            "away": 2.7,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.54,
-            "away": 2.61,
-            "margin": 3.2,
+            "home": 1.51,
+            "away": 2.72,
+            "margin": 3.0,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.5,
-            "away": 2.72,
-            "margin": 3.4,
+            "home": 1.46,
+            "away": 2.7,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.55,
-            "away": 2.78,
-            "margin": 0.5,
+            "home": 1.53,
+            "away": 2.84,
+            "margin": 0.6,
             "fr": false
           },
           {
@@ -25805,8 +25879,8 @@
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.51,
-            "away": 2.56,
+            "home": 1.48,
+            "away": 2.65,
             "margin": 5.3,
             "fr": false
           },
@@ -25821,48 +25895,48 @@
           {
             "key": "tipico_de",
             "title": "Tipico",
-            "home": 1.5,
-            "away": 2.55,
-            "margin": 5.9,
+            "home": 1.45,
+            "away": 2.7,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
+            "home": 1.45,
+            "away": 2.7,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
+            "home": 1.45,
+            "away": 2.7,
+            "margin": 6.0,
             "fr": false
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "home": 1.5,
-            "away": 2.6,
-            "margin": 5.1,
+            "home": 1.44,
+            "away": 2.75,
+            "margin": 5.8,
             "fr": false
           }
         ],
         "best_fr": {
           "home": {
-            "price": 1.41,
+            "price": 1.38,
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.48,
+            "price": 2.6,
             "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.56,
-        "fair_away": 2.79
+        "fair_home": 1.54,
+        "fair_away": 2.85
       },
       "projected_score": {
         "home": 28,
@@ -26673,7 +26747,7 @@
           "scored_last": 0
         }
       ],
-      "commentary": "Avantage Rams (64 %), à domicile.",
+      "commentary": "Avantage Rams (65 %), à domicile.",
       "injuries": {
         "home": [],
         "away": []
@@ -26823,6 +26897,12 @@
           "prob_home": 64.1,
           "spread": -3.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 64.9,
+          "spread": -3.5,
+          "books": 28
         }
       ]
     },
@@ -26870,17 +26950,17 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 3.2,
+            "home": 3.15,
             "away": 1.21,
-            "margin": 13.9,
+            "margin": 14.4,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
-            "home": 3.15,
-            "away": 1.26,
-            "margin": 11.1,
+            "home": 3.05,
+            "away": 1.28,
+            "margin": 10.9,
             "fr": true
           },
           {
@@ -26918,9 +26998,9 @@
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "home": 3.3,
-            "away": 1.34,
-            "margin": 4.9,
+            "home": 3.2,
+            "away": 1.35,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -26934,9 +27014,9 @@
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 3.7,
+            "home": 3.8,
             "away": 1.35,
-            "margin": 1.1,
+            "margin": 0.4,
             "fr": false
           },
           {
@@ -26950,9 +27030,9 @@
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 3.55,
-            "away": 1.32,
-            "margin": 3.9,
+            "home": 3.5,
+            "away": 1.33,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -26974,9 +27054,9 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 3.46,
+            "home": 3.49,
             "away": 1.33,
-            "margin": 4.1,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -26998,17 +27078,17 @@
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 3.55,
+            "home": 3.5,
             "away": 1.32,
-            "margin": 3.9,
+            "margin": 4.3,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
-            "home": 3.3,
-            "away": 1.34,
-            "margin": 4.9,
+            "home": 3.2,
+            "away": 1.35,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -27022,25 +27102,25 @@
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 3.55,
-            "away": 1.33,
-            "margin": 3.4,
+            "home": 3.2,
+            "away": 1.35,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 3.7,
+            "home": 3.8,
             "away": 1.35,
-            "margin": 1.1,
+            "margin": 0.4,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 3.59,
-            "away": 1.3,
-            "margin": 4.8,
+            "home": 3.64,
+            "away": 1.29,
+            "margin": 5.0,
             "fr": false
           },
           {
@@ -27054,9 +27134,9 @@
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 3.55,
+            "home": 3.52,
             "away": 1.33,
-            "margin": 3.4,
+            "margin": 3.6,
             "fr": false
           },
           {
@@ -27070,17 +27150,17 @@
           {
             "key": "unibet_nl",
             "title": "Unibet (NL)",
-            "home": 3.3,
-            "away": 1.34,
-            "margin": 4.9,
+            "home": 3.2,
+            "away": 1.35,
+            "margin": 5.3,
             "fr": false
           },
           {
             "key": "unibet_se",
             "title": "Unibet (SE)",
-            "home": 3.3,
-            "away": 1.34,
-            "margin": 4.9,
+            "home": 3.2,
+            "away": 1.35,
+            "margin": 5.3,
             "fr": false
           },
           {
@@ -27094,11 +27174,11 @@
         ],
         "best_fr": {
           "home": {
-            "price": 3.2,
+            "price": 3.15,
             "book": "NetBet"
           },
           "away": {
-            "price": 1.26,
+            "price": 1.28,
             "book": "PMU (FR)"
           }
         },
@@ -28092,6 +28172,12 @@
           "prob_home": 26.3,
           "spread": 6.75,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 26.3,
+          "spread": 6.75,
+          "books": 28
         }
       ]
     },
@@ -28126,8 +28212,8 @@
         "off_rank": 2,
         "def_rank": 17
       },
-      "prob_home_win": 66.5,
-      "prob_away_win": 33.5,
+      "prob_home_win": 65.8,
+      "prob_away_win": 34.2,
       "predicted_spread": -4.5,
       "model_spread": -1.7,
       "model_prob_home": 55.8,
@@ -28139,9 +28225,9 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.34,
-            "away": 2.52,
-            "margin": 14.3,
+            "home": 1.35,
+            "away": 2.47,
+            "margin": 14.6,
             "fr": true
           },
           {
@@ -28163,25 +28249,25 @@
           {
             "key": "betanysports",
             "title": "BetAnything",
-            "home": 1.44,
-            "away": 2.85,
-            "margin": 4.5,
+            "home": 1.47,
+            "away": 2.75,
+            "margin": 4.4,
             "fr": false
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.45,
-            "away": 2.8,
-            "margin": 4.7,
+            "home": 1.48,
+            "away": 2.75,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.44,
-            "away": 2.89,
-            "margin": 4.0,
+            "home": 1.46,
+            "away": 2.85,
+            "margin": 3.6,
             "fr": false
           },
           {
@@ -28195,81 +28281,81 @@
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.44,
-            "away": 2.9,
-            "margin": 3.9,
+            "home": 1.48,
+            "away": 2.8,
+            "margin": 3.3,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
-            "home": 1.51,
+            "home": 1.52,
             "away": 2.88,
-            "margin": 0.9,
+            "margin": 0.5,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.45,
-            "away": 2.75,
-            "margin": 5.3,
+            "home": 1.46,
+            "away": 2.71,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 1.44,
-            "away": 2.85,
-            "margin": 4.5,
+            "home": 1.45,
+            "away": 2.8,
+            "margin": 4.7,
             "fr": false
           },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.44,
-            "away": 2.75,
-            "margin": 5.8,
+            "home": 1.46,
+            "away": 2.7,
+            "margin": 5.5,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.46,
-            "away": 2.82,
+            "home": 1.47,
+            "away": 2.78,
             "margin": 4.0,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.47,
-            "away": 2.79,
+            "home": 1.49,
+            "away": 2.72,
             "margin": 3.9,
             "fr": false
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "home": 1.44,
-            "away": 2.85,
-            "margin": 4.5,
+            "home": 1.45,
+            "away": 2.8,
+            "margin": 4.7,
             "fr": false
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.48,
-            "away": 2.76,
-            "margin": 3.8,
+            "home": 1.5,
+            "away": 2.68,
+            "margin": 4.0,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.44,
-            "away": 2.85,
-            "margin": 4.5,
+            "home": 1.45,
+            "away": 2.8,
+            "margin": 4.7,
             "fr": false
           },
           {
@@ -28283,49 +28369,49 @@
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.44,
-            "away": 2.89,
-            "margin": 4.0,
+            "home": 1.46,
+            "away": 2.85,
+            "margin": 3.6,
             "fr": false
           },
           {
             "key": "marathonbet",
             "title": "Marathon Bet",
-            "home": 1.45,
-            "away": 2.91,
-            "margin": 3.3,
+            "home": 1.52,
+            "away": 2.6,
+            "margin": 4.3,
             "fr": false
           },
           {
             "key": "matchbook",
             "title": "Matchbook",
-            "home": 1.51,
-            "away": 2.9,
-            "margin": 0.7,
+            "home": 1.52,
+            "away": 2.88,
+            "margin": 0.5,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.45,
-            "away": 2.78,
+            "home": 1.48,
+            "away": 2.68,
             "margin": 4.9,
             "fr": false
           },
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.45,
-            "away": 2.75,
-            "margin": 5.3,
+            "home": 1.46,
+            "away": 2.71,
+            "margin": 5.4,
             "fr": false
           },
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.45,
-            "away": 2.91,
-            "margin": 3.3,
+            "home": 1.47,
+            "away": 2.85,
+            "margin": 3.1,
             "fr": false
           },
           {
@@ -28367,12 +28453,12 @@
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 2.52,
+            "price": 2.47,
             "book": "NetBet"
           }
         },
-        "fair_home": 1.5,
-        "fair_away": 2.99
+        "fair_home": 1.52,
+        "fair_away": 2.92
       },
       "projected_score": {
         "home": 24,
@@ -29203,7 +29289,7 @@
           "scored_last": 1
         }
       ],
-      "commentary": "Avantage Vikings (67 %), à domicile.",
+      "commentary": "Avantage Vikings (66 %), à domicile.",
       "injuries": {
         "home": [],
         "away": []
@@ -29361,6 +29447,12 @@
           "prob_home": 66.5,
           "spread": -4.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 65.8,
+          "spread": -4.5,
+          "books": 28
         }
       ]
     },
@@ -29395,8 +29487,8 @@
         "off_rank": 13,
         "def_rank": 11
       },
-      "prob_home_win": 84.3,
-      "prob_away_win": 15.7,
+      "prob_home_win": 84.4,
+      "prob_away_win": 15.6,
       "predicted_spread": -10.5,
       "model_spread": -5.7,
       "model_prob_home": 68.9,
@@ -29408,17 +29500,17 @@
           {
             "key": "netbet_fr",
             "title": "NetBet",
-            "home": 1.06,
-            "away": 5.1,
-            "margin": 13.9,
+            "home": 1.05,
+            "away": 5.2,
+            "margin": 14.5,
             "fr": true
           },
           {
             "key": "pmu_fr",
             "title": "PMU (FR)",
             "home": 1.14,
-            "away": 4.3,
-            "margin": 11.0,
+            "away": 4.25,
+            "margin": 11.2,
             "fr": true
           },
           {
@@ -29449,8 +29541,8 @@
             "key": "betonlineag",
             "title": "BetOnline.ag",
             "home": 1.16,
-            "away": 5.61,
-            "margin": 4.0,
+            "away": 5.69,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -29465,8 +29557,8 @@
             "key": "betus",
             "title": "BetUS",
             "home": 1.16,
-            "away": 5.65,
-            "margin": 3.9,
+            "away": 5.7,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -29504,17 +29596,17 @@
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.16,
-            "away": 5.6,
-            "margin": 4.1,
+            "home": 1.15,
+            "away": 5.9,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
             "home": 1.17,
-            "away": 5.44,
-            "margin": 3.9,
+            "away": 5.47,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -29529,32 +29621,32 @@
             "key": "fanduel",
             "title": "FanDuel",
             "home": 1.14,
-            "away": 6.0,
-            "margin": 4.4,
+            "away": 6.2,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
             "home": 1.16,
-            "away": 5.6,
-            "margin": 4.1,
+            "away": 5.7,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "leovegas_se",
             "title": "LeoVegas (SE)",
             "home": 1.2,
-            "away": 4.7,
-            "margin": 4.6,
+            "away": 4.6,
+            "margin": 5.1,
             "fr": false
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
             "home": 1.16,
-            "away": 5.61,
-            "margin": 4.0,
+            "away": 5.69,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -29636,12 +29728,12 @@
             "book": "PMU (FR)"
           },
           "away": {
-            "price": 5.1,
+            "price": 5.2,
             "book": "NetBet"
           }
         },
-        "fair_home": 1.19,
-        "fair_away": 6.37
+        "fair_home": 1.18,
+        "fair_away": 6.41
       },
       "projected_score": {
         "home": 24,
@@ -30479,8 +30571,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 13,
-        "wind_kmh": 33,
+        "temp_c": 14,
+        "wind_kmh": 38,
         "precip_prob": 0,
         "windy": true
       },
@@ -30634,6 +30726,12 @@
           "prob_home": 84.3,
           "spread": -10.5,
           "books": 28
+        },
+        {
+          "date": "2026-12-19",
+          "prob_home": 84.4,
+          "spread": -10.5,
+          "books": 28
         }
       ]
     }
@@ -30646,7 +30744,7 @@
           "price": 1.06,
           "book": "PMU (FR)"
         },
-        "ev": -6.6,
+        "ev": -6.4,
         "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_MIA_GB",
         "gameday": "2026-12-20",
@@ -30676,9 +30774,9 @@
           "def_rank": 27
         },
         "home": true,
-        "prob": 88.1,
+        "prob": 88.3,
         "tier": "Très sûr",
-        "fair_odds": 1.14,
+        "fair_odds": 1.13,
         "hist": {
           "tier": "Très sûr",
           "min": 0.8,
@@ -30691,10 +30789,10 @@
       },
       {
         "best_fr": {
-          "price": 1.05,
+          "price": 1.07,
           "book": "PMU (FR)"
         },
-        "ev": -10.6,
+        "ev": -8.9,
         "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_SEA_PHI",
         "gameday": "2026-12-19",
@@ -30742,7 +30840,7 @@
           "price": 1.14,
           "book": "PMU (FR)"
         },
-        "ev": -3.9,
+        "ev": -3.8,
         "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_NE_KC",
         "gameday": "2026-12-21",
@@ -30772,9 +30870,9 @@
           "def_rank": 11
         },
         "home": true,
-        "prob": 84.3,
+        "prob": 84.4,
         "tier": "Très sûr",
-        "fair_odds": 1.19,
+        "fair_odds": 1.18,
         "hist": {
           "tier": "Très sûr",
           "min": 0.8,
@@ -30787,10 +30885,10 @@
       },
       {
         "best_fr": {
-          "price": 1.26,
+          "price": 1.28,
           "book": "PMU (FR)"
         },
-        "ev": -7.1,
+        "ev": -5.7,
         "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_DEN_LV",
         "gameday": "2026-12-20",
@@ -30835,10 +30933,10 @@
       },
       {
         "best_fr": {
-          "price": 1.25,
+          "price": 1.24,
           "book": "PMU (FR)"
         },
-        "ev": -8.5,
+        "ev": -9.4,
         "source": "moyenne de 27 bookmakers",
         "game_id": "2026_15_NO_TB",
         "gameday": "2026-12-20",
@@ -30868,7 +30966,7 @@
           "def_rank": 21
         },
         "home": true,
-        "prob": 73.2,
+        "prob": 73.1,
         "tier": "Sûr",
         "fair_odds": 1.37,
         "hist": {
@@ -30885,10 +30983,10 @@
     "coin_flips": [
       {
         "best_fr": {
-          "price": 1.61,
+          "price": 1.55,
           "book": "PMU (FR)"
         },
-        "ev": -8.9,
+        "ev": -11.8,
         "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_BAL_PIT",
         "gameday": "2026-12-20",
@@ -30918,9 +31016,9 @@
           "def_rank": 20
         },
         "home": true,
-        "prob": 56.6,
+        "prob": 56.9,
         "tier": "Serré",
-        "fair_odds": 1.77,
+        "fair_odds": 1.76,
         "hist": {
           "tier": "Serré",
           "min": 0.5,
@@ -30933,11 +31031,11 @@
       },
       {
         "best_fr": {
-          "price": 1.73,
+          "price": 1.7,
           "book": "PMU (FR)"
         },
-        "ev": -9.7,
-        "source": "moyenne de 26 bookmakers",
+        "ev": -11.3,
+        "source": "moyenne de 27 bookmakers",
         "game_id": "2026_15_IND_TEN",
         "gameday": "2026-12-20",
         "gametime": "13:00",
@@ -31136,6 +31234,83 @@
         }
       },
       {
+        "player_id": "00-0037248",
+        "name": "James Cook",
+        "team": "BUF",
+        "position": "RB",
+        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
+        "prob": 59.1,
+        "season_tds": 14,
+        "status": null,
+        "games": 13,
+        "snap": 61,
+        "xtd": 0.82,
+        "depth": "RB1",
+        "form": [
+          {
+            "week": 10,
+            "opp": "NYJ",
+            "car": 18,
+            "tgt": 1,
+            "rec": 0,
+            "yds": 157,
+            "td": 1,
+            "snap": 61
+          },
+          {
+            "week": 11,
+            "opp": "MIA",
+            "car": 22,
+            "tgt": 2,
+            "rec": 2,
+            "yds": 92,
+            "td": 1,
+            "snap": 53
+          },
+          {
+            "week": 12,
+            "opp": "KC",
+            "car": 32,
+            "tgt": 1,
+            "rec": 1,
+            "yds": 125,
+            "td": 1,
+            "snap": 62
+          },
+          {
+            "week": 13,
+            "opp": "NE",
+            "car": 15,
+            "tgt": 2,
+            "rec": 2,
+            "yds": 63,
+            "td": 1,
+            "snap": 66
+          },
+          {
+            "week": 14,
+            "opp": "GB",
+            "car": 14,
+            "tgt": 3,
+            "rec": 3,
+            "yds": 117,
+            "td": 2,
+            "snap": 60
+          }
+        ],
+        "scored_last": 5,
+        "game_id": "2026_15_CHI_BUF",
+        "opponent": "CHI",
+        "fair_odds": 1.69,
+        "hist": {
+          "label": "50 % et plus",
+          "min": 50,
+          "n": 122,
+          "predicted": 58.3,
+          "actual": 61.5
+        }
+      },
+      {
         "player_id": "00-0039361",
         "name": "Bucky Irving",
         "team": "TB",
@@ -31204,83 +31379,6 @@
         "game_id": "2026_15_NO_TB",
         "opponent": "NO",
         "fair_odds": 1.69,
-        "hist": {
-          "label": "50 % et plus",
-          "min": 50,
-          "n": 122,
-          "predicted": 58.3,
-          "actual": 61.5
-        }
-      },
-      {
-        "player_id": "00-0037248",
-        "name": "James Cook",
-        "team": "BUF",
-        "position": "RB",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
-        "prob": 58.6,
-        "season_tds": 14,
-        "status": null,
-        "games": 13,
-        "snap": 61,
-        "xtd": 0.82,
-        "depth": "RB1",
-        "form": [
-          {
-            "week": 10,
-            "opp": "NYJ",
-            "car": 18,
-            "tgt": 1,
-            "rec": 0,
-            "yds": 157,
-            "td": 1,
-            "snap": 61
-          },
-          {
-            "week": 11,
-            "opp": "MIA",
-            "car": 22,
-            "tgt": 2,
-            "rec": 2,
-            "yds": 92,
-            "td": 1,
-            "snap": 53
-          },
-          {
-            "week": 12,
-            "opp": "KC",
-            "car": 32,
-            "tgt": 1,
-            "rec": 1,
-            "yds": 125,
-            "td": 1,
-            "snap": 62
-          },
-          {
-            "week": 13,
-            "opp": "NE",
-            "car": 15,
-            "tgt": 2,
-            "rec": 2,
-            "yds": 63,
-            "td": 1,
-            "snap": 66
-          },
-          {
-            "week": 14,
-            "opp": "GB",
-            "car": 14,
-            "tgt": 3,
-            "rec": 3,
-            "yds": 117,
-            "td": 2,
-            "snap": 60
-          }
-        ],
-        "scored_last": 5,
-        "game_id": "2026_15_CHI_BUF",
-        "opponent": "CHI",
-        "fair_odds": 1.71,
         "hist": {
           "label": "50 % et plus",
           "min": 50,
@@ -31945,9 +32043,9 @@
     "type": "consensus",
     "games": 15,
     "books": 28,
-    "status": "cache",
-    "fetched_at": "2026-12-18T00:00:17+00:00",
-    "credits": "404"
+    "status": "live",
+    "fetched_at": "2026-12-19T01:17:20+00:00",
+    "credits": "398"
   },
   "sources": {
     "injuries": 31,
@@ -32184,6 +32282,75 @@
       "opponent": "TEN"
     },
     {
+      "player_id": "00-0037248",
+      "name": "James Cook",
+      "team": "BUF",
+      "position": "RB",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
+      "prob": 59.1,
+      "season_tds": 14,
+      "status": null,
+      "games": 13,
+      "snap": 61,
+      "xtd": 0.82,
+      "depth": "RB1",
+      "form": [
+        {
+          "week": 10,
+          "opp": "NYJ",
+          "car": 18,
+          "tgt": 1,
+          "rec": 0,
+          "yds": 157,
+          "td": 1,
+          "snap": 61
+        },
+        {
+          "week": 11,
+          "opp": "MIA",
+          "car": 22,
+          "tgt": 2,
+          "rec": 2,
+          "yds": 92,
+          "td": 1,
+          "snap": 53
+        },
+        {
+          "week": 12,
+          "opp": "KC",
+          "car": 32,
+          "tgt": 1,
+          "rec": 1,
+          "yds": 125,
+          "td": 1,
+          "snap": 62
+        },
+        {
+          "week": 13,
+          "opp": "NE",
+          "car": 15,
+          "tgt": 2,
+          "rec": 2,
+          "yds": 63,
+          "td": 1,
+          "snap": 66
+        },
+        {
+          "week": 14,
+          "opp": "GB",
+          "car": 14,
+          "tgt": 3,
+          "rec": 3,
+          "yds": 117,
+          "td": 2,
+          "snap": 60
+        }
+      ],
+      "scored_last": 5,
+      "game_id": "2026_15_CHI_BUF",
+      "opponent": "CHI"
+    },
+    {
       "player_id": "00-0039361",
       "name": "Bucky Irving",
       "team": "TB",
@@ -32251,75 +32418,6 @@
       "scored_last": 4,
       "game_id": "2026_15_NO_TB",
       "opponent": "NO"
-    },
-    {
-      "player_id": "00-0037248",
-      "name": "James Cook",
-      "team": "BUF",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
-      "prob": 58.6,
-      "season_tds": 14,
-      "status": null,
-      "games": 13,
-      "snap": 61,
-      "xtd": 0.82,
-      "depth": "RB1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "NYJ",
-          "car": 18,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 157,
-          "td": 1,
-          "snap": 61
-        },
-        {
-          "week": 11,
-          "opp": "MIA",
-          "car": 22,
-          "tgt": 2,
-          "rec": 2,
-          "yds": 92,
-          "td": 1,
-          "snap": 53
-        },
-        {
-          "week": 12,
-          "opp": "KC",
-          "car": 32,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 125,
-          "td": 1,
-          "snap": 62
-        },
-        {
-          "week": 13,
-          "opp": "NE",
-          "car": 15,
-          "tgt": 2,
-          "rec": 2,
-          "yds": 63,
-          "td": 1,
-          "snap": 66
-        },
-        {
-          "week": 14,
-          "opp": "GB",
-          "car": 14,
-          "tgt": 3,
-          "rec": 3,
-          "yds": 117,
-          "td": 2,
-          "snap": 60
-        }
-      ],
-      "scored_last": 5,
-      "game_id": "2026_15_CHI_BUF",
-      "opponent": "CHI"
     },
     {
       "player_id": "00-0035261",
@@ -32929,16 +33027,16 @@
       "conf": "AFC",
       "division": "AFC East",
       "sim": {
-        "proj_wins": 13.8,
+        "proj_wins": 13.9,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 68.7,
-        "conf": 36.9,
-        "sb": 19.8,
+        "seed1": 69.5,
+        "conf": 37.4,
+        "sb": 20.1,
         "if_win": 100.0,
         "if_lose": 100.0
       },
-      "power": 6.2,
+      "power": 6.3,
       "schedule": [
         {
           "week": 1,
@@ -33091,7 +33189,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 59.7
+          "prob": 62.4
         },
         {
           "week": 16,
@@ -33101,7 +33199,7 @@
           "opp": "DEN",
           "opp_nick": "Broncos",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-          "prob": 53.6
+          "prob": 53.7
         },
         {
           "week": 17,
@@ -33111,7 +33209,7 @@
           "opp": "MIA",
           "opp_nick": "Dolphins",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "prob": 87.0
+          "prob": 87.1
         },
         {
           "week": 18,
@@ -33121,7 +33219,7 @@
           "opp": "NYJ",
           "opp_nick": "Jets",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "prob": 81.8
+          "prob": 82.0
         }
       ],
       "sim_history": [
@@ -33222,8 +33320,8 @@
         "proj_wins": 15.2,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 95.5,
-        "conf": 38.0,
+        "seed1": 95.6,
+        "conf": 38.1,
         "sb": 20.9
       },
       "power": 6.1,
@@ -33390,7 +33488,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 48.7
+          "prob": 48.6
         },
         {
           "week": 17,
@@ -33400,7 +33498,7 @@
           "opp": "PHI",
           "opp_nick": "Eagles",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "prob": 84.9
+          "prob": 85.0
         },
         {
           "week": 18,
@@ -33509,12 +33607,12 @@
       "division": "NFC West",
       "sim": {
         "proj_wins": 10.7,
-        "playoff": 73.1,
+        "playoff": 73.0,
         "division": 0.0,
         "seed1": 0.0,
-        "conf": 11.7,
-        "sb": 6.6,
-        "if_win": 76.6,
+        "conf": 11.6,
+        "sb": 6.5,
+        "if_win": 76.5,
         "if_lose": 53.8
       },
       "power": 5.9,
@@ -33690,7 +33788,7 @@
           "opp": "CAR",
           "opp_nick": "Panthers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "prob": 67.4
+          "prob": 67.3
         },
         {
           "week": 18,
@@ -33700,7 +33798,7 @@
           "opp": "LA",
           "opp_nick": "Rams",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "prob": 53.8
+          "prob": 53.7
         }
       ],
       "sim_history": [
@@ -33762,7 +33860,7 @@
         ],
         [
           15,
-          73.1
+          73.0
         ]
       ]
     },
@@ -33800,14 +33898,14 @@
       "sim": {
         "proj_wins": 13.2,
         "playoff": 99.6,
-        "division": 47.3,
-        "seed1": 3.9,
-        "conf": 19.0,
+        "division": 46.5,
+        "seed1": 3.7,
+        "conf": 18.8,
         "sb": 9.4,
         "if_win": 100.0,
-        "if_lose": 99.4
+        "if_lose": 99.3
       },
-      "power": 5.2,
+      "power": 5.1,
       "schedule": [
         {
           "week": 1,
@@ -33960,7 +34058,7 @@
           "opp": "BUF",
           "opp_nick": "Bills",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "prob": 40.3
+          "prob": 37.6
         },
         {
           "week": 16,
@@ -33970,7 +34068,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 65.4
+          "prob": 65.2
         },
         {
           "week": 17,
@@ -33980,7 +34078,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 63.2
+          "prob": 63.1
         },
         {
           "week": 18,
@@ -33990,7 +34088,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 51.8
+          "prob": 51.5
         }
       ],
       "sim_history": [
@@ -34090,7 +34188,7 @@
       "sim": {
         "proj_wins": 11.9,
         "playoff": 99.4,
-        "division": 37.9,
+        "division": 38.1,
         "seed1": 1.1,
         "conf": 15.3,
         "sb": 7.9,
@@ -34250,7 +34348,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 84.3
+          "prob": 84.4
         },
         {
           "week": 16,
@@ -34260,7 +34358,7 @@
           "opp": "SF",
           "opp_nick": "49ers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "prob": 51.3
+          "prob": 51.4
         },
         {
           "week": 17,
@@ -34280,7 +34378,7 @@
           "opp": "LV",
           "opp_nick": "Raiders",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-          "prob": 82.9
+          "prob": 83.0
         }
       ],
       "sim_history": [
@@ -34380,14 +34478,14 @@
       "sim": {
         "proj_wins": 11.4,
         "playoff": 99.5,
-        "division": 99.4,
-        "seed1": 3.2,
-        "conf": 14.5,
-        "sb": 7.1,
+        "division": 99.3,
+        "seed1": 2.7,
+        "conf": 14.0,
+        "sb": 6.8,
         "if_win": 100.0,
         "if_lose": 99.2
       },
-      "power": 4.3,
+      "power": 4.2,
       "schedule": [
         {
           "week": 1,
@@ -34540,7 +34638,7 @@
           "opp": "HOU",
           "opp_nick": "Texans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "prob": 39.0
+          "prob": 35.2
         },
         {
           "week": 16,
@@ -34550,7 +34648,7 @@
           "opp": "DAL",
           "opp_nick": "Cowboys",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "prob": 59.4
+          "prob": 59.1
         },
         {
           "week": 17,
@@ -34560,7 +34658,7 @@
           "opp": "WAS",
           "opp_nick": "Commanders",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-          "prob": 72.2
+          "prob": 72.0
         },
         {
           "week": 18,
@@ -34570,7 +34668,7 @@
           "opp": "IND",
           "opp_nick": "Colts",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-          "prob": 71.3
+          "prob": 71.0
         }
       ],
       "sim_history": [
@@ -34670,10 +34768,10 @@
       "sim": {
         "proj_wins": 12.6,
         "playoff": 99.8,
-        "division": 62.1,
-        "seed1": 24.9,
-        "conf": 16.6,
-        "sb": 8.1,
+        "division": 61.9,
+        "seed1": 24.6,
+        "conf": 16.5,
+        "sb": 8.0,
         "if_win": 100.0,
         "if_lose": 99.1
       },
@@ -34840,7 +34938,7 @@
           "opp": "BUF",
           "opp_nick": "Bills",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "prob": 46.4
+          "prob": 46.3
         },
         {
           "week": 17,
@@ -34850,7 +34948,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 58.2
+          "prob": 58.1
         },
         {
           "week": 18,
@@ -34959,13 +35057,13 @@
       "division": "NFC West",
       "sim": {
         "proj_wins": 9.1,
-        "playoff": 19.8,
+        "playoff": 19.9,
         "division": 0.0,
         "seed1": 0.0,
         "conf": 1.9,
         "sb": 1.0,
         "if_win": 24.1,
-        "if_lose": 12.1
+        "if_lose": 12.0
       },
       "power": 3.3,
       "schedule": [
@@ -35120,7 +35218,7 @@
           "opp": "DAL",
           "opp_nick": "Cowboys",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "prob": 64.1
+          "prob": 64.9
         },
         {
           "week": 16,
@@ -35140,7 +35238,7 @@
           "opp": "TB",
           "opp_nick": "Buccaneers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "prob": 58.1
+          "prob": 58.0
         },
         {
           "week": 18,
@@ -35150,7 +35248,7 @@
           "opp": "SEA",
           "opp_nick": "Seahawks",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "prob": 46.2
+          "prob": 46.3
         }
       ],
       "sim_history": [
@@ -35212,7 +35310,7 @@
         ],
         [
           15,
-          19.8
+          19.9
         ]
       ]
     },
@@ -35250,9 +35348,9 @@
       "sim": {
         "proj_wins": 12.5,
         "playoff": 99.5,
-        "division": 38.1,
-        "seed1": 0.1,
-        "conf": 11.5,
+        "division": 38.5,
+        "seed1": 0.2,
+        "conf": 11.4,
         "sb": 5.2,
         "if_win": 100.0,
         "if_lose": 98.6
@@ -35410,7 +35508,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 66.5
+          "prob": 65.8
         },
         {
           "week": 16,
@@ -35440,7 +35538,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 48.2
+          "prob": 48.5
         }
       ],
       "sim_history": [
@@ -35542,10 +35640,10 @@
         "playoff": 98.4,
         "division": 73.4,
         "seed1": 2.1,
-        "conf": 10.5,
-        "sb": 4.7,
+        "conf": 10.6,
+        "sb": 4.8,
         "if_win": 99.5,
-        "if_lose": 96.7
+        "if_lose": 96.6
       },
       "power": 3.0,
       "schedule": [
@@ -35700,7 +35798,7 @@
           "opp": "CAR",
           "opp_nick": "Panthers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "prob": 63.4
+          "prob": 63.3
         },
         {
           "week": 16,
@@ -35710,7 +35808,7 @@
           "opp": "IND",
           "opp_nick": "Colts",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-          "prob": 67.4
+          "prob": 67.3
         },
         {
           "week": 17,
@@ -35720,7 +35818,7 @@
           "opp": "BAL",
           "opp_nick": "Ravens",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-          "prob": 69.4
+          "prob": 69.5
         },
         {
           "week": 18,
@@ -35829,12 +35927,12 @@
       "division": "AFC South",
       "sim": {
         "proj_wins": 7.6,
-        "playoff": 2.6,
-        "division": 0.6,
+        "playoff": 2.9,
+        "division": 0.7,
         "seed1": 0.0,
         "conf": 0.2,
         "sb": 0.1,
-        "if_win": 4.2,
+        "if_win": 4.3,
         "if_lose": 0.1
       },
       "power": 3.0,
@@ -35990,7 +36088,7 @@
           "opp": "JAX",
           "opp_nick": "Jaguars",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "prob": 61.0
+          "prob": 64.8
         },
         {
           "week": 16,
@@ -36000,7 +36098,7 @@
           "opp": "PHI",
           "opp_nick": "Eagles",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "prob": 69.5
+          "prob": 69.6
         },
         {
           "week": 17,
@@ -36010,7 +36108,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 48.0
+          "prob": 48.2
         },
         {
           "week": 18,
@@ -36020,7 +36118,7 @@
           "opp": "TEN",
           "opp_nick": "Titans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "prob": 82.4
+          "prob": 82.6
         }
       ],
       "sim_history": [
@@ -36082,7 +36180,7 @@
         ],
         [
           15,
-          2.6
+          2.9
         ]
       ]
     },
@@ -36120,12 +36218,12 @@
       "sim": {
         "proj_wins": 11.9,
         "playoff": 94.7,
-        "division": 14.6,
+        "division": 15.0,
         "seed1": 0.5,
-        "conf": 8.8,
+        "conf": 8.9,
         "sb": 3.8,
         "if_win": 99.4,
-        "if_lose": 92.3
+        "if_lose": 92.2
       },
       "power": 2.8,
       "schedule": [
@@ -36280,7 +36378,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 33.5
+          "prob": 34.2
         },
         {
           "week": 16,
@@ -36290,7 +36388,7 @@
           "opp": "NYG",
           "opp_nick": "Giants",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "prob": 68.6
+          "prob": 68.7
         },
         {
           "week": 17,
@@ -36300,7 +36398,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 36.8
+          "prob": 36.9
         },
         {
           "week": 18,
@@ -36310,7 +36408,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 47.3
+          "prob": 47.2
         }
       ],
       "sim_history": [
@@ -36413,7 +36511,7 @@
         "division": 0.0,
         "seed1": 0.0,
         "conf": 0.9,
-        "sb": 0.5,
+        "sb": 0.4,
         "if_win": 13.6,
         "if_lose": 2.8
       },
@@ -36570,7 +36668,7 @@
           "opp": "MIA",
           "opp_nick": "Dolphins",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "prob": 88.1
+          "prob": 88.3
         },
         {
           "week": 16,
@@ -36580,7 +36678,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 34.6
+          "prob": 34.8
         },
         {
           "week": 17,
@@ -36590,7 +36688,7 @@
           "opp": "HOU",
           "opp_nick": "Texans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "prob": 52.0
+          "prob": 51.8
         },
         {
           "week": 18,
@@ -36600,7 +36698,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 52.7
+          "prob": 52.8
         }
       ],
       "sim_history": [
@@ -36700,12 +36798,12 @@
       "sim": {
         "proj_wins": 10.3,
         "playoff": 83.3,
-        "division": 13.1,
+        "division": 13.2,
         "seed1": 0.0,
         "conf": 2.8,
         "sb": 1.0,
         "if_win": 93.1,
-        "if_lose": 70.3
+        "if_lose": 70.1
       },
       "power": 0.2,
       "schedule": [
@@ -36860,7 +36958,7 @@
           "opp": "BAL",
           "opp_nick": "Ravens",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-          "prob": 56.6
+          "prob": 56.9
         },
         {
           "week": 16,
@@ -36890,7 +36988,7 @@
           "opp": "BAL",
           "opp_nick": "Ravens",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-          "prob": 50.6
+          "prob": 50.5
         }
       ],
       "sim_history": [
@@ -36989,12 +37087,12 @@
       "division": "NFC East",
       "sim": {
         "proj_wins": 6.8,
-        "playoff": 3.0,
-        "division": 3.0,
+        "playoff": 2.9,
+        "division": 2.9,
         "seed1": 0.0,
-        "conf": 0.1,
+        "conf": 0.2,
         "sb": 0.1,
-        "if_win": 6.5,
+        "if_win": 6.6,
         "if_lose": 1.0
       },
       "power": 0.1,
@@ -37150,7 +37248,7 @@
           "opp": "LA",
           "opp_nick": "Rams",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "prob": 35.9
+          "prob": 35.1
         },
         {
           "week": 16,
@@ -37160,7 +37258,7 @@
           "opp": "JAX",
           "opp_nick": "Jaguars",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "prob": 40.6
+          "prob": 40.9
         },
         {
           "week": 17,
@@ -37170,7 +37268,7 @@
           "opp": "NYG",
           "opp_nick": "Giants",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "prob": 59.8
+          "prob": 59.9
         },
         {
           "week": 18,
@@ -37180,7 +37278,7 @@
           "opp": "WAS",
           "opp_nick": "Commanders",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-          "prob": 48.9
+          "prob": 48.8
         }
       ],
       "sim_history": [
@@ -37242,7 +37340,7 @@
         ],
         [
           15,
-          3.0
+          2.9
         ]
       ]
     },
@@ -37282,10 +37380,10 @@
         "playoff": 48.5,
         "division": 0.0,
         "seed1": 0.0,
-        "conf": 1.7,
+        "conf": 1.6,
         "sb": 0.7,
-        "if_win": 77.9,
-        "if_lose": 43.4
+        "if_win": 78.1,
+        "if_lose": 43.3
       },
       "power": -0.1,
       "schedule": [
@@ -37440,7 +37538,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 15.7
+          "prob": 15.6
         },
         {
           "week": 16,
@@ -37460,7 +37558,7 @@
           "opp": "DEN",
           "opp_nick": "Broncos",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-          "prob": 41.8
+          "prob": 41.9
         },
         {
           "week": 18,
@@ -37470,7 +37568,7 @@
           "opp": "MIA",
           "opp_nick": "Dolphins",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "prob": 79.6
+          "prob": 79.7
         }
       ],
       "sim_history": [
@@ -37572,7 +37670,7 @@
         "playoff": 12.4,
         "division": 12.3,
         "seed1": 0.0,
-        "conf": 0.5,
+        "conf": 0.4,
         "sb": 0.2,
         "if_win": 16.1,
         "if_lose": 2.2
@@ -37730,7 +37828,7 @@
           "opp": "NO",
           "opp_nick": "Saints",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "prob": 73.2
+          "prob": 73.1
         },
         {
           "week": 16,
@@ -37740,7 +37838,7 @@
           "opp": "ATL",
           "opp_nick": "Falcons",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-          "prob": 55.7
+          "prob": 55.6
         },
         {
           "week": 17,
@@ -37750,7 +37848,7 @@
           "opp": "LA",
           "opp_nick": "Rams",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "prob": 41.9
+          "prob": 42.0
         },
         {
           "week": 18,
@@ -37760,7 +37858,7 @@
           "opp": "NO",
           "opp_nick": "Saints",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "prob": 58.4
+          "prob": 58.3
         }
       ],
       "sim_history": [
@@ -38020,7 +38118,7 @@
           "opp": "CIN",
           "opp_nick": "Bengals",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "prob": 36.6
+          "prob": 36.7
         },
         {
           "week": 16,
@@ -38040,7 +38138,7 @@
           "opp": "SEA",
           "opp_nick": "Seahawks",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "prob": 32.6
+          "prob": 32.7
         },
         {
           "week": 18,
@@ -38050,7 +38148,7 @@
           "opp": "ATL",
           "opp_nick": "Falcons",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-          "prob": 64.4
+          "prob": 64.5
         }
       ],
       "sim_history": [
@@ -38150,10 +38248,10 @@
       "sim": {
         "proj_wins": 8.3,
         "playoff": 29.2,
-        "division": 29.1,
+        "division": 29.0,
         "seed1": 0.0,
-        "conf": 1.3,
-        "sb": 0.4,
+        "conf": 1.4,
+        "sb": 0.5,
         "if_win": 36.4,
         "if_lose": 13.0
       },
@@ -38330,7 +38428,7 @@
           "opp": "JAX",
           "opp_nick": "Jaguars",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "prob": 27.8
+          "prob": 28.0
         },
         {
           "week": 18,
@@ -38340,7 +38438,7 @@
           "opp": "DAL",
           "opp_nick": "Cowboys",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "prob": 51.1
+          "prob": 51.2
         }
       ],
       "sim_history": [
@@ -38403,296 +38501,6 @@
         [
           15,
           29.2
-        ]
-      ]
-    },
-    {
-      "abbr": "NYG",
-      "name": "New York Giants",
-      "nick": "Giants",
-      "color": "#0B2265",
-      "color_dark": "#A71930",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "elo": 1482.2,
-      "record": "7-5-1",
-      "off_rank": 18,
-      "def_rank": 26,
-      "history": [
-        1438.7,
-        1460.0,
-        1441.6,
-        1452.3,
-        1472.7,
-        1472.3,
-        1444.3,
-        1472.4,
-        1472.4,
-        1492.8,
-        1474.3,
-        1500.8,
-        1512.7,
-        1498.6,
-        1482.2,
-        1482.2
-      ],
-      "conf": "NFC",
-      "division": "NFC East",
-      "sim": {
-        "proj_wins": 9.5,
-        "playoff": 68.5,
-        "division": 68.0,
-        "seed1": 0.0,
-        "conf": 2.5,
-        "sb": 0.8,
-        "if_win": 80.3,
-        "if_lose": 50.9
-      },
-      "power": -1.3,
-      "schedule": [
-        {
-          "week": 1,
-          "game_id": "2026_01_DAL_NYG",
-          "gameday": "2026-09-13",
-          "home": true,
-          "opp": "DAL",
-          "opp_nick": "Cowboys",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "score": "28-20",
-          "result": "V"
-        },
-        {
-          "week": 2,
-          "game_id": "2026_02_NYG_LA",
-          "gameday": "2026-09-21",
-          "home": false,
-          "opp": "LA",
-          "opp_nick": "Rams",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-          "score": "6-28",
-          "result": "D"
-        },
-        {
-          "week": 3,
-          "game_id": "2026_03_TEN_NYG",
-          "gameday": "2026-09-27",
-          "home": true,
-          "opp": "TEN",
-          "opp_nick": "Titans",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "score": "12-7",
-          "result": "V"
-        },
-        {
-          "week": 4,
-          "game_id": "2026_04_ARI_NYG",
-          "gameday": "2026-10-04",
-          "home": true,
-          "opp": "ARI",
-          "opp_nick": "Cardinals",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-          "score": "36-24",
-          "result": "V"
-        },
-        {
-          "week": 5,
-          "game_id": "2026_05_NYG_WAS",
-          "gameday": "2026-10-11",
-          "home": false,
-          "opp": "WAS",
-          "opp_nick": "Commanders",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-          "score": "27-27",
-          "result": "N"
-        },
-        {
-          "week": 6,
-          "game_id": "2026_06_NO_NYG",
-          "gameday": "2026-10-18",
-          "home": true,
-          "opp": "NO",
-          "opp_nick": "Saints",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "score": "27-34",
-          "result": "D"
-        },
-        {
-          "week": 7,
-          "game_id": "2026_07_NYG_HOU",
-          "gameday": "2026-10-25",
-          "home": false,
-          "opp": "HOU",
-          "opp_nick": "Texans",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "score": "27-21",
-          "result": "V"
-        },
-        {
-          "week": 9,
-          "game_id": "2026_09_NYG_PHI",
-          "gameday": "2026-11-08",
-          "home": false,
-          "opp": "PHI",
-          "opp_nick": "Eagles",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "score": "19-11",
-          "result": "V"
-        },
-        {
-          "week": 10,
-          "game_id": "2026_10_WAS_NYG",
-          "gameday": "2026-11-12",
-          "home": true,
-          "opp": "WAS",
-          "opp_nick": "Commanders",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-          "score": "21-24",
-          "result": "D"
-        },
-        {
-          "week": 11,
-          "game_id": "2026_11_JAX_NYG",
-          "gameday": "2026-11-22",
-          "home": true,
-          "opp": "JAX",
-          "opp_nick": "Jaguars",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "score": "23-18",
-          "result": "V"
-        },
-        {
-          "week": 12,
-          "game_id": "2026_12_NYG_IND",
-          "gameday": "2026-11-29",
-          "home": false,
-          "opp": "IND",
-          "opp_nick": "Colts",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-          "score": "34-30",
-          "result": "V"
-        },
-        {
-          "week": 13,
-          "game_id": "2026_13_SF_NYG",
-          "gameday": "2026-12-06",
-          "home": true,
-          "opp": "SF",
-          "opp_nick": "49ers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "score": "23-33",
-          "result": "D"
-        },
-        {
-          "week": 14,
-          "game_id": "2026_14_NYG_SEA",
-          "gameday": "2026-12-13",
-          "home": false,
-          "opp": "SEA",
-          "opp_nick": "Seahawks",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-          "score": "10-38",
-          "result": "D"
-        },
-        {
-          "week": 15,
-          "game_id": "2026_15_CLE_NYG",
-          "gameday": "2026-12-20",
-          "home": true,
-          "opp": "CLE",
-          "opp_nick": "Browns",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-          "prob": 59.6
-        },
-        {
-          "week": 16,
-          "game_id": "2026_16_NYG_DET",
-          "gameday": "2026-12-28",
-          "home": false,
-          "opp": "DET",
-          "opp_nick": "Lions",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 31.4
-        },
-        {
-          "week": 17,
-          "game_id": "2026_17_NYG_DAL",
-          "gameday": "2027-01-03",
-          "home": false,
-          "opp": "DAL",
-          "opp_nick": "Cowboys",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-          "prob": 40.2
-        },
-        {
-          "week": 18,
-          "game_id": "2026_18_PHI_NYG",
-          "gameday": "2027-01-10",
-          "home": true,
-          "opp": "PHI",
-          "opp_nick": "Eagles",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "prob": 65.0
-        }
-      ],
-      "sim_history": [
-        [
-          1,
-          27.0
-        ],
-        [
-          2,
-          32.6
-        ],
-        [
-          3,
-          26.1
-        ],
-        [
-          4,
-          27.0
-        ],
-        [
-          5,
-          31.2
-        ],
-        [
-          6,
-          36.0
-        ],
-        [
-          7,
-          27.7
-        ],
-        [
-          8,
-          40.2
-        ],
-        [
-          9,
-          55.0
-        ],
-        [
-          10,
-          58.1
-        ],
-        [
-          11,
-          74.7
-        ],
-        [
-          12,
-          78.5
-        ],
-        [
-          13,
-          81.7
-        ],
-        [
-          14,
-          67.1
-        ],
-        [
-          15,
-          68.5
         ]
       ]
     },
@@ -38890,7 +38698,7 @@
           "opp": "PIT",
           "opp_nick": "Steelers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 43.4
+          "prob": 43.1
         },
         {
           "week": 16,
@@ -38900,7 +38708,7 @@
           "opp": "CLE",
           "opp_nick": "Browns",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-          "prob": 55.5
+          "prob": 55.6
         },
         {
           "week": 17,
@@ -38910,7 +38718,7 @@
           "opp": "CIN",
           "opp_nick": "Bengals",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "prob": 30.6
+          "prob": 30.5
         },
         {
           "week": 18,
@@ -38920,7 +38728,7 @@
           "opp": "PIT",
           "opp_nick": "Steelers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-          "prob": 49.4
+          "prob": 49.5
         }
       ],
       "sim_history": [
@@ -38987,6 +38795,296 @@
       ]
     },
     {
+      "abbr": "NYG",
+      "name": "New York Giants",
+      "nick": "Giants",
+      "color": "#0B2265",
+      "color_dark": "#A71930",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "elo": 1482.2,
+      "record": "7-5-1",
+      "off_rank": 18,
+      "def_rank": 26,
+      "history": [
+        1438.7,
+        1460.0,
+        1441.6,
+        1452.3,
+        1472.7,
+        1472.3,
+        1444.3,
+        1472.4,
+        1472.4,
+        1492.8,
+        1474.3,
+        1500.8,
+        1512.7,
+        1498.6,
+        1482.2,
+        1482.2
+      ],
+      "conf": "NFC",
+      "division": "NFC East",
+      "sim": {
+        "proj_wins": 9.5,
+        "playoff": 68.6,
+        "division": 68.0,
+        "seed1": 0.0,
+        "conf": 2.5,
+        "sb": 0.8,
+        "if_win": 80.2,
+        "if_lose": 50.8
+      },
+      "power": -1.4,
+      "schedule": [
+        {
+          "week": 1,
+          "game_id": "2026_01_DAL_NYG",
+          "gameday": "2026-09-13",
+          "home": true,
+          "opp": "DAL",
+          "opp_nick": "Cowboys",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+          "score": "28-20",
+          "result": "V"
+        },
+        {
+          "week": 2,
+          "game_id": "2026_02_NYG_LA",
+          "gameday": "2026-09-21",
+          "home": false,
+          "opp": "LA",
+          "opp_nick": "Rams",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+          "score": "6-28",
+          "result": "D"
+        },
+        {
+          "week": 3,
+          "game_id": "2026_03_TEN_NYG",
+          "gameday": "2026-09-27",
+          "home": true,
+          "opp": "TEN",
+          "opp_nick": "Titans",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+          "score": "12-7",
+          "result": "V"
+        },
+        {
+          "week": 4,
+          "game_id": "2026_04_ARI_NYG",
+          "gameday": "2026-10-04",
+          "home": true,
+          "opp": "ARI",
+          "opp_nick": "Cardinals",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+          "score": "36-24",
+          "result": "V"
+        },
+        {
+          "week": 5,
+          "game_id": "2026_05_NYG_WAS",
+          "gameday": "2026-10-11",
+          "home": false,
+          "opp": "WAS",
+          "opp_nick": "Commanders",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+          "score": "27-27",
+          "result": "N"
+        },
+        {
+          "week": 6,
+          "game_id": "2026_06_NO_NYG",
+          "gameday": "2026-10-18",
+          "home": true,
+          "opp": "NO",
+          "opp_nick": "Saints",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+          "score": "27-34",
+          "result": "D"
+        },
+        {
+          "week": 7,
+          "game_id": "2026_07_NYG_HOU",
+          "gameday": "2026-10-25",
+          "home": false,
+          "opp": "HOU",
+          "opp_nick": "Texans",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+          "score": "27-21",
+          "result": "V"
+        },
+        {
+          "week": 9,
+          "game_id": "2026_09_NYG_PHI",
+          "gameday": "2026-11-08",
+          "home": false,
+          "opp": "PHI",
+          "opp_nick": "Eagles",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+          "score": "19-11",
+          "result": "V"
+        },
+        {
+          "week": 10,
+          "game_id": "2026_10_WAS_NYG",
+          "gameday": "2026-11-12",
+          "home": true,
+          "opp": "WAS",
+          "opp_nick": "Commanders",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+          "score": "21-24",
+          "result": "D"
+        },
+        {
+          "week": 11,
+          "game_id": "2026_11_JAX_NYG",
+          "gameday": "2026-11-22",
+          "home": true,
+          "opp": "JAX",
+          "opp_nick": "Jaguars",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+          "score": "23-18",
+          "result": "V"
+        },
+        {
+          "week": 12,
+          "game_id": "2026_12_NYG_IND",
+          "gameday": "2026-11-29",
+          "home": false,
+          "opp": "IND",
+          "opp_nick": "Colts",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+          "score": "34-30",
+          "result": "V"
+        },
+        {
+          "week": 13,
+          "game_id": "2026_13_SF_NYG",
+          "gameday": "2026-12-06",
+          "home": true,
+          "opp": "SF",
+          "opp_nick": "49ers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+          "score": "23-33",
+          "result": "D"
+        },
+        {
+          "week": 14,
+          "game_id": "2026_14_NYG_SEA",
+          "gameday": "2026-12-13",
+          "home": false,
+          "opp": "SEA",
+          "opp_nick": "Seahawks",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+          "score": "10-38",
+          "result": "D"
+        },
+        {
+          "week": 15,
+          "game_id": "2026_15_CLE_NYG",
+          "gameday": "2026-12-20",
+          "home": true,
+          "opp": "CLE",
+          "opp_nick": "Browns",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+          "prob": 60.0
+        },
+        {
+          "week": 16,
+          "game_id": "2026_16_NYG_DET",
+          "gameday": "2026-12-28",
+          "home": false,
+          "opp": "DET",
+          "opp_nick": "Lions",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+          "prob": 31.3
+        },
+        {
+          "week": 17,
+          "game_id": "2026_17_NYG_DAL",
+          "gameday": "2027-01-03",
+          "home": false,
+          "opp": "DAL",
+          "opp_nick": "Cowboys",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+          "prob": 40.1
+        },
+        {
+          "week": 18,
+          "game_id": "2026_18_PHI_NYG",
+          "gameday": "2027-01-10",
+          "home": true,
+          "opp": "PHI",
+          "opp_nick": "Eagles",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+          "prob": 65.0
+        }
+      ],
+      "sim_history": [
+        [
+          1,
+          27.0
+        ],
+        [
+          2,
+          32.6
+        ],
+        [
+          3,
+          26.1
+        ],
+        [
+          4,
+          27.0
+        ],
+        [
+          5,
+          31.2
+        ],
+        [
+          6,
+          36.0
+        ],
+        [
+          7,
+          27.7
+        ],
+        [
+          8,
+          40.2
+        ],
+        [
+          9,
+          55.0
+        ],
+        [
+          10,
+          58.1
+        ],
+        [
+          11,
+          74.7
+        ],
+        [
+          12,
+          78.5
+        ],
+        [
+          13,
+          81.7
+        ],
+        [
+          14,
+          67.1
+        ],
+        [
+          15,
+          68.6
+        ]
+      ]
+    },
+    {
       "abbr": "CLE",
       "name": "Cleveland Browns",
       "nick": "Browns",
@@ -39019,12 +39117,12 @@
       "division": "AFC North",
       "sim": {
         "proj_wins": 9.8,
-        "playoff": 68.0,
-        "division": 13.5,
+        "playoff": 67.8,
+        "division": 13.4,
         "seed1": 0.0,
         "conf": 1.5,
         "sb": 0.6,
-        "if_win": 84.2,
+        "if_win": 84.3,
         "if_lose": 57.1
       },
       "power": -1.6,
@@ -39180,7 +39278,7 @@
           "opp": "NYG",
           "opp_nick": "Giants",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "prob": 40.4
+          "prob": 40.0
         },
         {
           "week": 16,
@@ -39190,7 +39288,7 @@
           "opp": "BAL",
           "opp_nick": "Ravens",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-          "prob": 44.5
+          "prob": 44.4
         },
         {
           "week": 17,
@@ -39272,7 +39370,7 @@
         ],
         [
           15,
-          68.0
+          67.8
         ]
       ]
     },
@@ -39500,7 +39598,7 @@
           "opp": "BUF",
           "opp_nick": "Bills",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "prob": 18.2
+          "prob": 18.0
         }
       ],
       "sim_history": [
@@ -39770,7 +39868,7 @@
           "opp": "TB",
           "opp_nick": "Buccaneers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "prob": 44.3
+          "prob": 44.4
         },
         {
           "week": 17,
@@ -39780,7 +39878,7 @@
           "opp": "NO",
           "opp_nick": "Saints",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "prob": 57.7
+          "prob": 57.8
         },
         {
           "week": 18,
@@ -39790,7 +39888,7 @@
           "opp": "CAR",
           "opp_nick": "Panthers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "prob": 35.6
+          "prob": 35.5
         }
       ],
       "sim_history": [
@@ -39897,7 +39995,7 @@
         "if_win": 0.0,
         "if_lose": 0.0
       },
-      "power": -3.7,
+      "power": -3.6,
       "schedule": [
         {
           "week": 1,
@@ -40060,7 +40158,7 @@
           "opp": "CIN",
           "opp_nick": "Bengals",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-          "prob": 32.6
+          "prob": 32.7
         },
         {
           "week": 17,
@@ -40080,7 +40178,7 @@
           "opp": "JAX",
           "opp_nick": "Jaguars",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "prob": 28.7
+          "prob": 29.0
         }
       ],
       "sim_history": [
@@ -40639,7 +40737,7 @@
           "opp": "HOU",
           "opp_nick": "Texans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "prob": 30.5
+          "prob": 30.4
         },
         {
           "week": 17,
@@ -40649,7 +40747,7 @@
           "opp": "SF",
           "opp_nick": "49ers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "prob": 15.1
+          "prob": 15.0
         },
         {
           "week": 18,
@@ -40919,7 +41017,7 @@
           "opp": "TB",
           "opp_nick": "Buccaneers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "prob": 26.8
+          "prob": 26.9
         },
         {
           "week": 16,
@@ -40939,7 +41037,7 @@
           "opp": "ATL",
           "opp_nick": "Falcons",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-          "prob": 42.3
+          "prob": 42.2
         },
         {
           "week": 18,
@@ -40949,7 +41047,7 @@
           "opp": "TB",
           "opp_nick": "Buccaneers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "prob": 41.6
+          "prob": 41.7
         }
       ],
       "sim_history": [
@@ -41219,7 +41317,7 @@
           "opp": "TEN",
           "opp_nick": "Titans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "prob": 61.1
+          "prob": 61.2
         },
         {
           "week": 17,
@@ -41239,7 +41337,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 17.1
+          "prob": 17.0
         }
       ],
       "sim_history": [
@@ -41509,7 +41607,7 @@
           "opp": "LV",
           "opp_nick": "Raiders",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-          "prob": 38.9
+          "prob": 38.8
         },
         {
           "week": 17,
@@ -41529,7 +41627,7 @@
           "opp": "HOU",
           "opp_nick": "Texans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "prob": 17.6
+          "prob": 17.4
         }
       ],
       "sim_history": [
@@ -42079,7 +42177,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 11.9
+          "prob": 11.7
         },
         {
           "week": 16,
@@ -42099,7 +42197,7 @@
           "opp": "BUF",
           "opp_nick": "Bills",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "prob": 13.0
+          "prob": 12.9
         },
         {
           "week": 18,
@@ -42109,7 +42207,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 20.4
+          "prob": 20.3
         }
       ],
       "sim_history": [
@@ -42177,7 +42275,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-18T16:50:24+00:00",
+    "generated_at": "2026-12-19T01:17:26+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2959
