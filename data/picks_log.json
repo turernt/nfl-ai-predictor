@@ -8933,80 +8933,80 @@
     "price": 1.5,
     "book": "Betclic (FR)"
    },
-   "close_prob": 66.9,
-   "closed_at": "2026-12-20T16:48+00:00",
+   "close_prob": 66.5,
+   "closed_at": "2026-12-20T20:04+00:00",
    "scorers": [
     {
      "id": "00-0037263",
      "name": "Tyler Allgeier",
      "team": "ARI",
-     "prob": 35.9
+     "prob": 36.9
     },
     {
      "id": "00-0039794",
      "name": "Braelon Allen",
      "team": "NYJ",
-     "prob": 34.2
+     "prob": 35.0
     },
     {
      "id": "00-0038120",
      "name": "Breece Hall",
      "team": "NYJ",
-     "prob": 33.4
+     "prob": 34.1
     },
     {
      "id": "00-0037744",
      "name": "Trey McBride",
      "team": "ARI",
-     "prob": 33.0
+     "prob": 34.0
     },
     {
      "id": "00-0039890",
      "name": "Adonai Mitchell",
      "team": "NYJ",
-     "prob": 31.9
+     "prob": 32.6
     },
     {
      "id": "00-0037740",
      "name": "Garrett Wilson",
      "team": "NYJ",
-     "prob": 31.0
+     "prob": 31.7
     },
     {
      "id": "00-0041511",
      "name": "Omar Cooper Jr.",
      "team": "NYJ",
-     "prob": 21.6
+     "prob": 22.1
     },
     {
      "id": "00-0040736",
      "name": "Mason Taylor",
      "team": "NYJ",
-     "prob": 17.6
+     "prob": 18.1
     },
     {
      "id": "00-0041070",
      "name": "Reggie Virgil",
      "team": "ARI",
-     "prob": 16.5
+     "prob": 17.0
     },
     {
      "id": "00-0036646",
      "name": "Simi Fehoko",
      "team": "ARI",
-     "prob": 14.6
+     "prob": 15.1
     },
     {
      "id": "00-0037157",
      "name": "Bam Knight",
      "team": "ARI",
-     "prob": 12.7
+     "prob": 13.2
     },
     {
      "id": "00-0039041",
      "name": "Elijah Higgins",
      "team": "ARI",
-     "prob": 9.7
+     "prob": 10.1
     }
    ]
   },
@@ -9024,7 +9024,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.8,
-   "closed_at": "2026-12-20T16:48+00:00",
+   "closed_at": "2026-12-20T20:04+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -9113,14 +9113,14 @@
     "price": 1.32,
     "book": "Betclic (FR)"
    },
-   "close_prob": 73.1,
-   "closed_at": "2026-12-20T16:48+00:00",
+   "close_prob": 72.9,
+   "closed_at": "2026-12-20T20:04+00:00",
    "scorers": [
     {
      "id": "00-0041496",
      "name": "Jonah Coleman",
      "team": "DEN",
-     "prob": 49.8
+     "prob": 49.7
     },
     {
      "id": "00-0040134",
@@ -9203,8 +9203,8 @@
     "price": 1.48,
     "book": "Betclic (FR)"
    },
-   "close_prob": 64.1,
-   "closed_at": "2026-12-20T16:48+00:00",
+   "close_prob": 63.7,
+   "closed_at": "2026-12-20T20:04+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -9293,8 +9293,8 @@
     "price": 1.15,
     "book": "Betclic (FR)"
    },
-   "close_prob": 84.3,
-   "closed_at": "2026-12-20T16:48+00:00",
+   "close_prob": 84.2,
+   "closed_at": "2026-12-20T20:04+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -9371,7 +9371,7 @@
    ],
    "wind_total": {
     "line": 36.5,
-    "wind": 34
+    "wind": 32
    }
   }
  }
