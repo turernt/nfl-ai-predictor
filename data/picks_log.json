@@ -9375,75 +9375,90 @@
      "id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "prob": 51.6
+     "prob": 51.6,
+     "scored": true
     },
     {
      "id": "00-0036322",
      "name": "Justin Jefferson",
      "team": "MIN",
-     "prob": 41.0
+     "prob": 41.0,
+     "scored": true
     },
     {
      "id": "00-0033293",
      "name": "Aaron Jones",
      "team": "MIN",
-     "prob": 39.7
+     "prob": 39.7,
+     "scored": false
     },
     {
      "id": "00-0037525",
      "name": "Jordan Mason",
      "team": "MIN",
-     "prob": 37.3
+     "prob": 37.3,
+     "scored": false
     },
     {
      "id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "prob": 35.0
+     "prob": 35.0,
+     "scored": false
     },
     {
      "id": "00-0037240",
      "name": "Jameson Williams",
      "team": "DET",
-     "prob": 33.9
+     "prob": 33.9,
+     "scored": false
     },
     {
      "id": "00-0039065",
      "name": "Sam LaPorta",
      "team": "DET",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": false
     },
     {
      "id": "00-0035229",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "prob": 20.5
+     "prob": 20.5,
+     "scored": true
     },
     {
      "id": "00-0029604",
      "name": "Kirk Cousins",
      "team": "MIN",
-     "prob": 17.9
+     "prob": 17.9,
+     "scored": false
     },
     {
      "id": "00-0040669",
      "name": "Isaac TeSlaa",
      "team": "DET",
-     "prob": 17.5
+     "prob": 17.5,
+     "scored": false
     },
     {
      "id": "00-0033106",
      "name": "Jared Goff",
      "team": "DET",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": false
     },
     {
      "id": "00-0038994",
      "name": "Jordan Addison",
      "team": "MIN",
-     "prob": 16.0
+     "prob": 16.0,
+     "scored": true
     }
-   ]
+   ],
+   "result": "D",
+   "score": "27-24",
+   "close_mkt": 64.0
   },
   "2026_15_NE_KC": {
    "season": 2026,
@@ -9459,7 +9474,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 84.2,
-   "closed_at": "2026-12-21T01:16+00:00",
+   "closed_at": "2026-12-21T12:58+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -9536,7 +9551,7 @@
    ],
    "wind_total": {
     "line": 37.5,
-    "wind": 32
+    "wind": 34
    }
   }
  }

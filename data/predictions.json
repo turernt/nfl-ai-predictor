@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-21T01:16:30+00:00",
+  "generated_at": "2026-12-21T12:58:18+00:00",
   "season": 2026,
   "week": 15,
   "week_label": "Semaine 15",
   "tracking": {
     "since": "2026-11-01",
     "published": 108,
-    "settled": 105,
+    "settled": 106,
     "correct": 76,
-    "brier": 0.186,
+    "brier": 0.188,
     "safe": {
       "n": 49,
       "correct": 41
     },
     "scorers": {
-      "n": 1032,
-      "hits": 282,
-      "expected": 260.7,
-      "top_n": 86,
-      "top_hits": 43,
+      "n": 1044,
+      "hits": 286,
+      "expected": 264.2,
+      "top_n": 87,
+      "top_hits": 44,
       "tiers": [
         {
           "label": "50 % et plus",
-          "n": 56,
-          "predicted": 57.1,
-          "actual": 57.1
+          "n": 57,
+          "predicted": 57.0,
+          "actual": 57.9
         },
         {
           "label": "40 à 50 %",
-          "n": 78,
+          "n": 79,
           "predicted": 43.6,
-          "actual": 50.0
+          "actual": 50.6
         },
         {
           "label": "30 à 40 %",
-          "n": 164,
-          "predicted": 34.4,
-          "actual": 34.1
+          "n": 168,
+          "predicted": 34.5,
+          "actual": 33.3
         },
         {
           "label": "moins de 30 %",
-          "n": 734,
+          "n": 740,
           "predicted": 18.8,
-          "actual": 21.1
+          "actual": 21.2
         }
       ]
     },
@@ -61,6 +61,111 @@
       "under": 8
     },
     "recent": [
+      {
+        "season": 2026,
+        "week": 15,
+        "home": "MIN",
+        "away": "DET",
+        "published_at": "2026-12-15T12:12+00:00",
+        "pick": "MIN",
+        "pick_home": true,
+        "open_prob": 63.7,
+        "open_fr": {
+          "price": 1.48,
+          "book": "Betclic (FR)"
+        },
+        "close_prob": 64.1,
+        "closed_at": "2026-12-21T01:16+00:00",
+        "scorers": [
+          {
+            "id": "00-0039139",
+            "name": "Jahmyr Gibbs",
+            "team": "DET",
+            "prob": 51.6,
+            "scored": true
+          },
+          {
+            "id": "00-0036322",
+            "name": "Justin Jefferson",
+            "team": "MIN",
+            "prob": 41.0,
+            "scored": true
+          },
+          {
+            "id": "00-0033293",
+            "name": "Aaron Jones",
+            "team": "MIN",
+            "prob": 39.7,
+            "scored": false
+          },
+          {
+            "id": "00-0037525",
+            "name": "Jordan Mason",
+            "team": "MIN",
+            "prob": 37.3,
+            "scored": false
+          },
+          {
+            "id": "00-0036963",
+            "name": "Amon-Ra St. Brown",
+            "team": "DET",
+            "prob": 35.0,
+            "scored": false
+          },
+          {
+            "id": "00-0037240",
+            "name": "Jameson Williams",
+            "team": "DET",
+            "prob": 33.9,
+            "scored": false
+          },
+          {
+            "id": "00-0039065",
+            "name": "Sam LaPorta",
+            "team": "DET",
+            "prob": 24.5,
+            "scored": false
+          },
+          {
+            "id": "00-0035229",
+            "name": "T.J. Hockenson",
+            "team": "MIN",
+            "prob": 20.5,
+            "scored": true
+          },
+          {
+            "id": "00-0029604",
+            "name": "Kirk Cousins",
+            "team": "MIN",
+            "prob": 17.9,
+            "scored": false
+          },
+          {
+            "id": "00-0040669",
+            "name": "Isaac TeSlaa",
+            "team": "DET",
+            "prob": 17.5,
+            "scored": false
+          },
+          {
+            "id": "00-0033106",
+            "name": "Jared Goff",
+            "team": "DET",
+            "prob": 16.2,
+            "scored": false
+          },
+          {
+            "id": "00-0038994",
+            "name": "Jordan Addison",
+            "team": "MIN",
+            "prob": 16.0,
+            "scored": true
+          }
+        ],
+        "result": "D",
+        "score": "27-24",
+        "close_mkt": 64.0
+      },
       {
         "season": 2026,
         "week": 15,
@@ -1635,111 +1740,6 @@
         "result": "V",
         "score": "40-37",
         "close_mkt": 58.1
-      },
-      {
-        "season": 2026,
-        "week": 14,
-        "home": "BAL",
-        "away": "TB",
-        "published_at": "2026-12-08T04:37+00:00",
-        "pick": "BAL",
-        "pick_home": true,
-        "open_prob": 55.1,
-        "open_fr": {
-          "price": 1.65,
-          "book": "NetBet"
-        },
-        "close_prob": 55.8,
-        "closed_at": "2026-12-13T06:25+00:00",
-        "scorers": [
-          {
-            "id": "00-0039361",
-            "name": "Bucky Irving",
-            "team": "TB",
-            "prob": 51.9,
-            "scored": false
-          },
-          {
-            "id": "00-0032764",
-            "name": "Derrick Henry",
-            "team": "BAL",
-            "prob": 48.2,
-            "scored": true
-          },
-          {
-            "id": "00-0039064",
-            "name": "Zay Flowers",
-            "team": "BAL",
-            "prob": 31.6,
-            "scored": true
-          },
-          {
-            "id": "00-0034975",
-            "name": "Justice Hill",
-            "team": "BAL",
-            "prob": 28.8,
-            "scored": false
-          },
-          {
-            "id": "00-0040129",
-            "name": "Emeka Egbuka",
-            "team": "TB",
-            "prob": 26.9,
-            "scored": false
-          },
-          {
-            "id": "00-0038129",
-            "name": "Cade Otton",
-            "team": "TB",
-            "prob": 17.4,
-            "scored": true
-          },
-          {
-            "id": "00-0034753",
-            "name": "Mark Andrews",
-            "team": "BAL",
-            "prob": 17.1,
-            "scored": false
-          },
-          {
-            "id": "00-0041048",
-            "name": "Ted Hurst III",
-            "team": "TB",
-            "prob": 17.0,
-            "scored": true
-          },
-          {
-            "id": "00-0034855",
-            "name": "Baker Mayfield",
-            "team": "TB",
-            "prob": 16.7,
-            "scored": false
-          },
-          {
-            "id": "00-0040870",
-            "name": "Ja'Kobi Lane",
-            "team": "BAL",
-            "prob": 13.6,
-            "scored": false
-          },
-          {
-            "id": "00-0033119",
-            "name": "Jacoby Brissett",
-            "team": "BAL",
-            "prob": 13.5,
-            "scored": false
-          },
-          {
-            "id": "00-0033921",
-            "name": "Chris Godwin Jr.",
-            "team": "TB",
-            "prob": 11.5,
-            "scored": false
-          }
-        ],
-        "result": "D",
-        "score": "33-32",
-        "close_mkt": 55.4
       }
     ]
   },
@@ -1750,9 +1750,9 @@
     "hfa_elo": 35.0
   },
   "season_record": {
-    "games": 220,
+    "games": 221,
     "correct": 148,
-    "accuracy": 67.3
+    "accuracy": 67.0
   },
   "bilan": {
     "summary": {
@@ -1761,29 +1761,29 @@
         "correct": 63
       },
       "units_all": {
-        "bets": 220,
-        "units": -6.9,
-        "roi": -3.1
+        "bets": 221,
+        "units": -7.9,
+        "roi": -3.6
       },
       "units_safe": {
         "bets": 82,
         "units": -3.6,
         "roi": -4.4
       },
-      "games": 220,
+      "games": 221,
       "correct": 148,
-      "brier": 0.209,
+      "brier": 0.21,
       "model_correct": 140,
       "model_brier": 0.215,
-      "market_games": 220,
+      "market_games": 221,
       "market_correct": 149,
-      "scorer_picks": 618,
-      "scorer_hits": 250,
-      "scorer_expected": 256.4,
-      "scorer_all_n": 2472,
-      "scorer_all_hits": 643,
-      "scorer_all_expected": 637.6,
-      "scorer_brier": 0.1776,
+      "scorer_picks": 621,
+      "scorer_hits": 252,
+      "scorer_expected": 257.7,
+      "scorer_all_n": 2484,
+      "scorer_all_hits": 647,
+      "scorer_all_expected": 641.2,
+      "scorer_brier": 0.1778,
       "weeks": [
         {
           "week": 1,
@@ -1857,7 +1857,7 @@
         },
         {
           "week": 15,
-          "games": 13,
+          "games": 14,
           "correct": 9
         }
       ],
@@ -1867,28 +1867,28 @@
         {
           "label": "50 % et plus",
           "min": 50,
-          "n": 131,
-          "predicted": 58.1,
-          "actual": 60.3
+          "n": 132,
+          "predicted": 58.0,
+          "actual": 60.6
         },
         {
           "label": "40 à 50 %",
           "min": 40,
-          "n": 191,
+          "n": 192,
           "predicted": 44.4,
-          "actual": 46.1
+          "actual": 46.4
         },
         {
           "label": "30 à 40 %",
           "min": 30,
-          "n": 408,
-          "predicted": 34.2,
-          "actual": 30.9
+          "n": 412,
+          "predicted": 34.3,
+          "actual": 30.6
         },
         {
           "label": "moins de 30 %",
           "min": 0,
-          "n": 1742,
+          "n": 1748,
           "predicted": 19.3,
           "actual": 20.1
         }
@@ -11356,6 +11356,50 @@
             "team": "LV",
             "prob": 32.6,
             "scored": true
+          }
+        ]
+      },
+      {
+        "game_id": "2026_15_DET_MIN",
+        "week": 15,
+        "home": "MIN",
+        "away": "DET",
+        "home_nick": "Vikings",
+        "away_nick": "Lions",
+        "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+        "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+        "score": {
+          "home": 24,
+          "away": 27
+        },
+        "pick": "MIN",
+        "pick_prob": 64.0,
+        "pick_odds": 1.513,
+        "correct": false,
+        "model_correct": false,
+        "market_correct": false,
+        "brier": 0.4096,
+        "ats_edge": 1.8,
+        "ats_cover": false,
+        "model_brier": 0.3114,
+        "scorers": [
+          {
+            "name": "Jahmyr Gibbs",
+            "team": "DET",
+            "prob": 52.6,
+            "scored": true
+          },
+          {
+            "name": "Justin Jefferson",
+            "team": "MIN",
+            "prob": 41.2,
+            "scored": true
+          },
+          {
+            "name": "Aaron Jones",
+            "team": "MIN",
+            "prob": 39.9,
+            "scored": false
           }
         ]
       }
@@ -21560,59 +21604,8 @@
           "snap": 69,
           "xtd": 1.17,
           "depth": "RB1",
-          "form": [
-            {
-              "week": 9,
-              "opp": "MIA",
-              "car": 20,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 74,
-              "td": 1,
-              "snap": 68
-            },
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 22,
-              "tgt": 8,
-              "rec": 7,
-              "yds": 252,
-              "td": 2,
-              "snap": 69
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 23,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 118,
-              "td": 2,
-              "snap": 74
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 21,
-              "tgt": 5,
-              "rec": 5,
-              "yds": 252,
-              "td": 3,
-              "snap": 75
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 17,
-              "tgt": 5,
-              "rec": 5,
-              "yds": 125,
-              "td": 1,
-              "snap": 59
-            }
-          ],
-          "scored_last": 5
+          "scored_last": 5,
+          "scored": true
         },
         {
           "player_id": "00-0036322",
@@ -21627,59 +21620,8 @@
           "snap": 89,
           "xtd": 0.51,
           "depth": "WR1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "GB",
-              "car": 0,
-              "tgt": 13,
-              "rec": 9,
-              "yds": 74,
-              "td": 0,
-              "snap": 91
-            },
-            {
-              "week": 11,
-              "opp": "SF",
-              "car": 1,
-              "tgt": 9,
-              "rec": 7,
-              "yds": 87,
-              "td": 0,
-              "snap": 81
-            },
-            {
-              "week": 12,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 13,
-              "rec": 8,
-              "yds": 74,
-              "td": 0,
-              "snap": 89
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 19,
-              "rec": 13,
-              "yds": 219,
-              "td": 1,
-              "snap": 91
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 14,
-              "rec": 7,
-              "yds": 83,
-              "td": 0,
-              "snap": 90
-            }
-          ],
-          "scored_last": 1
+          "scored_last": 1,
+          "scored": true
         },
         {
           "player_id": "00-0033293",
@@ -21694,59 +21636,8 @@
           "snap": 45,
           "xtd": 0.55,
           "depth": "RB2",
-          "form": [
-            {
-              "week": 10,
-              "opp": "GB",
-              "car": 11,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 55,
-              "td": 1,
-              "snap": 43
-            },
-            {
-              "week": 11,
-              "opp": "SF",
-              "car": 8,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 43,
-              "td": 1,
-              "snap": 39
-            },
-            {
-              "week": 12,
-              "opp": "ATL",
-              "car": 9,
-              "tgt": 3,
-              "rec": 3,
-              "yds": 50,
-              "td": 1,
-              "snap": 41
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 11,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 88,
-              "td": 1,
-              "snap": 42
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 10,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 67,
-              "td": 0,
-              "snap": 51
-            }
-          ],
-          "scored_last": 4
+          "scored_last": 4,
+          "scored": false
         },
         {
           "player_id": "00-0037525",
@@ -21761,59 +21652,8 @@
           "snap": 44,
           "xtd": 0.48,
           "depth": "RB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "GB",
-              "car": 16,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 59,
-              "td": 0,
-              "snap": 54
-            },
-            {
-              "week": 11,
-              "opp": "SF",
-              "car": 11,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 37,
-              "td": 0,
-              "snap": 42
-            },
-            {
-              "week": 12,
-              "opp": "ATL",
-              "car": 12,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 65,
-              "td": 1,
-              "snap": 52
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 14,
-              "tgt": 2,
-              "rec": 0,
-              "yds": 55,
-              "td": 1,
-              "snap": 46
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 12,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 40,
-              "td": 1,
-              "snap": 38
-            }
-          ],
-          "scored_last": 3
+          "scored_last": 3,
+          "scored": false
         },
         {
           "player_id": "00-0036963",
@@ -21828,59 +21668,8 @@
           "snap": 83,
           "xtd": 0.59,
           "depth": "WR1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 98,
-              "td": 2,
-              "snap": 66
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 6,
-              "rec": 5,
-              "yds": 37,
-              "td": 1,
-              "snap": 79
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 0,
-              "tgt": 10,
-              "rec": 7,
-              "yds": 146,
-              "td": 0,
-              "snap": 86
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 9,
-              "rec": 6,
-              "yds": 61,
-              "td": 0,
-              "snap": 86
-            },
-            {
-              "week": 14,
-              "opp": "TEN",
-              "car": 0,
-              "tgt": 13,
-              "rec": 10,
-              "yds": 92,
-              "td": 1,
-              "snap": 86
-            }
-          ],
-          "scored_last": 3
+          "scored_last": 3,
+          "scored": false
         },
         {
           "player_id": "00-0037240",
@@ -21895,59 +21684,8 @@
           "snap": 83,
           "xtd": 0.42,
           "depth": "WR2",
-          "form": [
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 7,
-              "rec": 4,
-              "yds": 50,
-              "td": 0,
-              "snap": 79
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 4,
-              "rec": 4,
-              "yds": 93,
-              "td": 1,
-              "snap": 78
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 1,
-              "tgt": 9,
-              "rec": 6,
-              "yds": 80,
-              "td": 0,
-              "snap": 93
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 1,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 24,
-              "td": 0,
-              "snap": 72
-            },
-            {
-              "week": 14,
-              "opp": "TEN",
-              "car": 1,
-              "tgt": 10,
-              "rec": 6,
-              "yds": 135,
-              "td": 2,
-              "snap": 89
-            }
-          ],
-          "scored_last": 2
+          "scored_last": 2,
+          "scored": false
         },
         {
           "player_id": "00-0039065",
@@ -21962,59 +21700,8 @@
           "snap": 88,
           "xtd": 0.3,
           "depth": "TE1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 4,
-              "rec": 1,
-              "yds": 16,
-              "td": 0,
-              "snap": 79
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 6,
-              "rec": 3,
-              "yds": 62,
-              "td": 0,
-              "snap": 91
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 44,
-              "td": 1,
-              "snap": 94
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 7,
-              "rec": 3,
-              "yds": 23,
-              "td": 0,
-              "snap": 92
-            },
-            {
-              "week": 14,
-              "opp": "TEN",
-              "car": 0,
-              "tgt": 4,
-              "rec": 3,
-              "yds": 28,
-              "td": 0,
-              "snap": 82
-            }
-          ],
-          "scored_last": 1
+          "scored_last": 1,
+          "scored": false
         },
         {
           "player_id": "00-0035229",
@@ -22029,59 +21716,8 @@
           "snap": 72,
           "xtd": 0.35,
           "depth": "TE1",
-          "form": [
-            {
-              "week": 9,
-              "opp": "BUF",
-              "car": 0,
-              "tgt": 7,
-              "rec": 4,
-              "yds": 33,
-              "td": 0,
-              "snap": 81
-            },
-            {
-              "week": 11,
-              "opp": "SF",
-              "car": 0,
-              "tgt": 7,
-              "rec": 6,
-              "yds": 55,
-              "td": 0,
-              "snap": 51
-            },
-            {
-              "week": 12,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 6,
-              "rec": 5,
-              "yds": 73,
-              "td": 1,
-              "snap": 64
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 4,
-              "rec": 4,
-              "yds": 68,
-              "td": 0,
-              "snap": 72
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 8,
-              "rec": 5,
-              "yds": 48,
-              "td": 0,
-              "snap": 81
-            }
-          ],
-          "scored_last": 1
+          "scored_last": 1,
+          "scored": true
         },
         {
           "player_id": "00-0029604",
@@ -22096,59 +21732,8 @@
           "snap": 99,
           "xtd": 0.12,
           "depth": "QB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "GB",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 11,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 11,
-              "opp": "SF",
-              "car": 1,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 90
-            },
-            {
-              "week": 12,
-              "opp": "ATL",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": -2,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 6,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 4,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 2,
-              "tgt": 0,
-              "rec": 0,
-              "yds": -1,
-              "td": 0,
-              "snap": 100
-            }
-          ],
-          "scored_last": 0
+          "scored_last": 0,
+          "scored": false
         },
         {
           "player_id": "00-0040669",
@@ -22163,59 +21748,8 @@
           "snap": 58,
           "xtd": 0.23,
           "depth": "WR3",
-          "form": [
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 0,
-              "tgt": 5,
-              "rec": 2,
-              "yds": 19,
-              "td": 1,
-              "snap": 65
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 0,
-              "tgt": 3,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 40
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 0,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 59
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 0,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 38,
-              "td": 1,
-              "snap": 70
-            },
-            {
-              "week": 14,
-              "opp": "TEN",
-              "car": 0,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 2,
-              "td": 0,
-              "snap": 56
-            }
-          ],
-          "scored_last": 2
+          "scored_last": 2,
+          "scored": false
         },
         {
           "player_id": "00-0033106",
@@ -22230,59 +21764,8 @@
           "snap": 99,
           "xtd": 0.14,
           "depth": "QB1",
-          "form": [
-            {
-              "week": 10,
-              "opp": "NE",
-              "car": 1,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 3,
-              "td": 0,
-              "snap": 86
-            },
-            {
-              "week": 11,
-              "opp": "TB",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 12,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 12,
-              "opp": "CHI",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 13,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 13,
-              "opp": "ATL",
-              "car": 6,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 10,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 14,
-              "opp": "TEN",
-              "car": 6,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 4,
-              "td": 1,
-              "snap": 100
-            }
-          ],
-          "scored_last": 1
+          "scored_last": 1,
+          "scored": false
         },
         {
           "player_id": "00-0038994",
@@ -22297,59 +21780,8 @@
           "snap": 66,
           "xtd": 0.14,
           "depth": "WR2",
-          "form": [
-            {
-              "week": 7,
-              "opp": "IND",
-              "car": 1,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 23,
-              "td": 0,
-              "snap": 83
-            },
-            {
-              "week": 8,
-              "opp": "DET",
-              "car": 0,
-              "tgt": 8,
-              "rec": 3,
-              "yds": 66,
-              "td": 0,
-              "snap": 98
-            },
-            {
-              "week": 9,
-              "opp": "BUF",
-              "car": 0,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 28,
-              "td": 0,
-              "snap": 96
-            },
-            {
-              "week": 13,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 21,
-              "td": 0,
-              "snap": 41
-            },
-            {
-              "week": 14,
-              "opp": "NE",
-              "car": 1,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 60,
-              "td": 0,
-              "snap": 71
-            }
-          ],
-          "scored_last": 0
+          "scored_last": 0,
+          "scored": true
         }
       ],
       "commentary": "Avantage Vikings (64 %), à domicile. Notre modèle maison voit plutôt l’autre équipe gagner : signal de prudence. QB annoncé chez les Vikings (Carson Wentz) : −2,6 pt par rapport à leur niveau habituel.",
@@ -22557,57 +21989,18 @@
           }
         ]
       },
-      "status": "upcoming",
+      "status": "final",
       "flags": {
         "value": false,
         "key_out": 2,
         "windy": false,
         "dome": true
       },
-      "line_history": [
-        {
-          "date": "2026-12-15",
-          "prob_home": 63.7,
-          "spread": -3.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-16",
-          "prob_home": 66.6,
-          "spread": -4.5,
-          "books": 29
-        },
-        {
-          "date": "2026-12-17",
-          "prob_home": 66.5,
-          "spread": -4.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-18",
-          "prob_home": 66.5,
-          "spread": -4.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-19",
-          "prob_home": 65.8,
-          "spread": -4.5,
-          "books": 28
-        },
-        {
-          "date": "2026-12-20",
-          "prob_home": 63.7,
-          "spread": -3.5,
-          "books": 29
-        },
-        {
-          "date": "2026-12-21",
-          "prob_home": 64.1,
-          "spread": -3.5,
-          "books": 29
-        }
-      ]
+      "score": {
+        "home": 24,
+        "away": 27
+      },
+      "pick_correct": false
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -23795,7 +23188,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 13,
-        "wind_kmh": 32,
+        "wind_kmh": 34,
         "precip_prob": 0,
         "windy": true
       },
@@ -24097,163 +23490,9 @@
         "hist": {
           "label": "50 % et plus",
           "min": 50,
-          "n": 131,
-          "predicted": 58.1,
-          "actual": 60.3
-        }
-      },
-      {
-        "player_id": "00-0039139",
-        "name": "Jahmyr Gibbs",
-        "team": "DET",
-        "position": "RB",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
-        "prob": 51.6,
-        "season_tds": 19,
-        "status": null,
-        "games": 12,
-        "snap": 69,
-        "xtd": 1.17,
-        "depth": "RB1",
-        "form": [
-          {
-            "week": 9,
-            "opp": "MIA",
-            "car": 20,
-            "tgt": 1,
-            "rec": 0,
-            "yds": 74,
-            "td": 1,
-            "snap": 68
-          },
-          {
-            "week": 10,
-            "opp": "NE",
-            "car": 22,
-            "tgt": 8,
-            "rec": 7,
-            "yds": 252,
-            "td": 2,
-            "snap": 69
-          },
-          {
-            "week": 11,
-            "opp": "TB",
-            "car": 23,
-            "tgt": 5,
-            "rec": 4,
-            "yds": 118,
-            "td": 2,
-            "snap": 74
-          },
-          {
-            "week": 12,
-            "opp": "CHI",
-            "car": 21,
-            "tgt": 5,
-            "rec": 5,
-            "yds": 252,
-            "td": 3,
-            "snap": 75
-          },
-          {
-            "week": 13,
-            "opp": "ATL",
-            "car": 17,
-            "tgt": 5,
-            "rec": 5,
-            "yds": 125,
-            "td": 1,
-            "snap": 59
-          }
-        ],
-        "scored_last": 5,
-        "game_id": "2026_15_DET_MIN",
-        "opponent": "MIN",
-        "fair_odds": 1.94,
-        "hist": {
-          "label": "50 % et plus",
-          "min": 50,
-          "n": 131,
-          "predicted": 58.1,
-          "actual": 60.3
-        }
-      },
-      {
-        "player_id": "00-0036322",
-        "name": "Justin Jefferson",
-        "team": "MIN",
-        "position": "WR",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tzx1iqbxxa1807m6olwj",
-        "prob": 41.0,
-        "season_tds": 5,
-        "status": null,
-        "games": 12,
-        "snap": 89,
-        "xtd": 0.51,
-        "depth": "WR1",
-        "form": [
-          {
-            "week": 10,
-            "opp": "GB",
-            "car": 0,
-            "tgt": 13,
-            "rec": 9,
-            "yds": 74,
-            "td": 0,
-            "snap": 91
-          },
-          {
-            "week": 11,
-            "opp": "SF",
-            "car": 1,
-            "tgt": 9,
-            "rec": 7,
-            "yds": 87,
-            "td": 0,
-            "snap": 81
-          },
-          {
-            "week": 12,
-            "opp": "ATL",
-            "car": 0,
-            "tgt": 13,
-            "rec": 8,
-            "yds": 74,
-            "td": 0,
-            "snap": 89
-          },
-          {
-            "week": 13,
-            "opp": "CAR",
-            "car": 0,
-            "tgt": 19,
-            "rec": 13,
-            "yds": 219,
-            "td": 1,
-            "snap": 91
-          },
-          {
-            "week": 14,
-            "opp": "NE",
-            "car": 0,
-            "tgt": 14,
-            "rec": 7,
-            "yds": 83,
-            "td": 0,
-            "snap": 90
-          }
-        ],
-        "scored_last": 1,
-        "game_id": "2026_15_DET_MIN",
-        "opponent": "DET",
-        "fair_odds": 2.44,
-        "hist": {
-          "label": "40 à 50 %",
-          "min": 40,
-          "n": 191,
-          "predicted": 44.4,
-          "actual": 46.1
+          "n": 132,
+          "predicted": 58.0,
+          "actual": 60.6
         }
       }
     ],
@@ -24275,7 +23514,7 @@
       {
         "tier": "Probable",
         "min": 0.6,
-        "games": 1316,
+        "games": 1317,
         "predicted": 64.8,
         "actual": 62.9
       },
@@ -24288,13 +23527,13 @@
       }
     ],
     "market_roi": {
-      "bets": 4035,
-      "roi": -2.9
+      "bets": 4036,
+      "roi": -3.0
     }
   },
   "odds_source": {
     "type": "consensus",
-    "games": 2,
+    "games": 1,
     "books": 29,
     "status": "cache",
     "fetched_at": "2026-12-21T00:05:23+00:00",
@@ -24466,351 +23705,6 @@
       "opponent": "NE"
     },
     {
-      "player_id": "00-0039139",
-      "name": "Jahmyr Gibbs",
-      "team": "DET",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
-      "prob": 51.6,
-      "season_tds": 19,
-      "status": null,
-      "games": 12,
-      "snap": 69,
-      "xtd": 1.17,
-      "depth": "RB1",
-      "form": [
-        {
-          "week": 9,
-          "opp": "MIA",
-          "car": 20,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 74,
-          "td": 1,
-          "snap": 68
-        },
-        {
-          "week": 10,
-          "opp": "NE",
-          "car": 22,
-          "tgt": 8,
-          "rec": 7,
-          "yds": 252,
-          "td": 2,
-          "snap": 69
-        },
-        {
-          "week": 11,
-          "opp": "TB",
-          "car": 23,
-          "tgt": 5,
-          "rec": 4,
-          "yds": 118,
-          "td": 2,
-          "snap": 74
-        },
-        {
-          "week": 12,
-          "opp": "CHI",
-          "car": 21,
-          "tgt": 5,
-          "rec": 5,
-          "yds": 252,
-          "td": 3,
-          "snap": 75
-        },
-        {
-          "week": 13,
-          "opp": "ATL",
-          "car": 17,
-          "tgt": 5,
-          "rec": 5,
-          "yds": 125,
-          "td": 1,
-          "snap": 59
-        }
-      ],
-      "scored_last": 5,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "MIN"
-    },
-    {
-      "player_id": "00-0036322",
-      "name": "Justin Jefferson",
-      "team": "MIN",
-      "position": "WR",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tzx1iqbxxa1807m6olwj",
-      "prob": 41.0,
-      "season_tds": 5,
-      "status": null,
-      "games": 12,
-      "snap": 89,
-      "xtd": 0.51,
-      "depth": "WR1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "GB",
-          "car": 0,
-          "tgt": 13,
-          "rec": 9,
-          "yds": 74,
-          "td": 0,
-          "snap": 91
-        },
-        {
-          "week": 11,
-          "opp": "SF",
-          "car": 1,
-          "tgt": 9,
-          "rec": 7,
-          "yds": 87,
-          "td": 0,
-          "snap": 81
-        },
-        {
-          "week": 12,
-          "opp": "ATL",
-          "car": 0,
-          "tgt": 13,
-          "rec": 8,
-          "yds": 74,
-          "td": 0,
-          "snap": 89
-        },
-        {
-          "week": 13,
-          "opp": "CAR",
-          "car": 0,
-          "tgt": 19,
-          "rec": 13,
-          "yds": 219,
-          "td": 1,
-          "snap": 91
-        },
-        {
-          "week": 14,
-          "opp": "NE",
-          "car": 0,
-          "tgt": 14,
-          "rec": 7,
-          "yds": 83,
-          "td": 0,
-          "snap": 90
-        }
-      ],
-      "scored_last": 1,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "DET"
-    },
-    {
-      "player_id": "00-0033293",
-      "name": "Aaron Jones",
-      "team": "MIN",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bktkfvgfwujkdbzkcfim",
-      "prob": 39.7,
-      "season_tds": 6,
-      "status": null,
-      "games": 13,
-      "snap": 45,
-      "xtd": 0.55,
-      "depth": "RB2",
-      "form": [
-        {
-          "week": 10,
-          "opp": "GB",
-          "car": 11,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 55,
-          "td": 1,
-          "snap": 43
-        },
-        {
-          "week": 11,
-          "opp": "SF",
-          "car": 8,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 43,
-          "td": 1,
-          "snap": 39
-        },
-        {
-          "week": 12,
-          "opp": "ATL",
-          "car": 9,
-          "tgt": 3,
-          "rec": 3,
-          "yds": 50,
-          "td": 1,
-          "snap": 41
-        },
-        {
-          "week": 13,
-          "opp": "CAR",
-          "car": 11,
-          "tgt": 3,
-          "rec": 2,
-          "yds": 88,
-          "td": 1,
-          "snap": 42
-        },
-        {
-          "week": 14,
-          "opp": "NE",
-          "car": 10,
-          "tgt": 4,
-          "rec": 3,
-          "yds": 67,
-          "td": 0,
-          "snap": 51
-        }
-      ],
-      "scored_last": 4,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "DET"
-    },
-    {
-      "player_id": "00-0037525",
-      "name": "Jordan Mason",
-      "team": "MIN",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xe3i1lsb3rsioqy61krt",
-      "prob": 37.3,
-      "season_tds": 4,
-      "status": null,
-      "games": 9,
-      "snap": 44,
-      "xtd": 0.48,
-      "depth": "RB1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "GB",
-          "car": 16,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 59,
-          "td": 0,
-          "snap": 54
-        },
-        {
-          "week": 11,
-          "opp": "SF",
-          "car": 11,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 37,
-          "td": 0,
-          "snap": 42
-        },
-        {
-          "week": 12,
-          "opp": "ATL",
-          "car": 12,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 65,
-          "td": 1,
-          "snap": 52
-        },
-        {
-          "week": 13,
-          "opp": "CAR",
-          "car": 14,
-          "tgt": 2,
-          "rec": 0,
-          "yds": 55,
-          "td": 1,
-          "snap": 46
-        },
-        {
-          "week": 14,
-          "opp": "NE",
-          "car": 12,
-          "tgt": 1,
-          "rec": 1,
-          "yds": 40,
-          "td": 1,
-          "snap": 38
-        }
-      ],
-      "scored_last": 3,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "DET"
-    },
-    {
-      "player_id": "00-0036963",
-      "name": "Amon-Ra St. Brown",
-      "team": "DET",
-      "position": "WR",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
-      "prob": 35.0,
-      "season_tds": 9,
-      "status": null,
-      "games": 13,
-      "snap": 83,
-      "xtd": 0.59,
-      "depth": "WR1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "NE",
-          "car": 0,
-          "tgt": 5,
-          "rec": 4,
-          "yds": 98,
-          "td": 2,
-          "snap": 66
-        },
-        {
-          "week": 11,
-          "opp": "TB",
-          "car": 0,
-          "tgt": 6,
-          "rec": 5,
-          "yds": 37,
-          "td": 1,
-          "snap": 79
-        },
-        {
-          "week": 12,
-          "opp": "CHI",
-          "car": 0,
-          "tgt": 10,
-          "rec": 7,
-          "yds": 146,
-          "td": 0,
-          "snap": 86
-        },
-        {
-          "week": 13,
-          "opp": "ATL",
-          "car": 0,
-          "tgt": 9,
-          "rec": 6,
-          "yds": 61,
-          "td": 0,
-          "snap": 86
-        },
-        {
-          "week": 14,
-          "opp": "TEN",
-          "car": 0,
-          "tgt": 13,
-          "rec": 10,
-          "yds": 92,
-          "td": 1,
-          "snap": 86
-        }
-      ],
-      "scored_last": 3,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "MIN"
-    },
-    {
       "player_id": "00-0041013",
       "name": "Emmett Johnson",
       "team": "KC",
@@ -24878,75 +23772,6 @@
       "scored_last": 3,
       "game_id": "2026_15_NE_KC",
       "opponent": "NE"
-    },
-    {
-      "player_id": "00-0037240",
-      "name": "Jameson Williams",
-      "team": "DET",
-      "position": "WR",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
-      "prob": 33.9,
-      "season_tds": 8,
-      "status": null,
-      "games": 13,
-      "snap": 83,
-      "xtd": 0.42,
-      "depth": "WR2",
-      "form": [
-        {
-          "week": 10,
-          "opp": "NE",
-          "car": 0,
-          "tgt": 7,
-          "rec": 4,
-          "yds": 50,
-          "td": 0,
-          "snap": 79
-        },
-        {
-          "week": 11,
-          "opp": "TB",
-          "car": 0,
-          "tgt": 4,
-          "rec": 4,
-          "yds": 93,
-          "td": 1,
-          "snap": 78
-        },
-        {
-          "week": 12,
-          "opp": "CHI",
-          "car": 1,
-          "tgt": 9,
-          "rec": 6,
-          "yds": 80,
-          "td": 0,
-          "snap": 93
-        },
-        {
-          "week": 13,
-          "opp": "ATL",
-          "car": 1,
-          "tgt": 2,
-          "rec": 1,
-          "yds": 24,
-          "td": 0,
-          "snap": 72
-        },
-        {
-          "week": 14,
-          "opp": "TEN",
-          "car": 1,
-          "tgt": 10,
-          "rec": 6,
-          "yds": 135,
-          "td": 2,
-          "snap": 89
-        }
-      ],
-      "scored_last": 2,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "MIN"
     },
     {
       "player_id": "00-0030506",
@@ -25087,75 +23912,6 @@
       "opponent": "KC"
     },
     {
-      "player_id": "00-0039065",
-      "name": "Sam LaPorta",
-      "team": "DET",
-      "position": "TE",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
-      "prob": 24.5,
-      "season_tds": 4,
-      "status": null,
-      "games": 13,
-      "snap": 88,
-      "xtd": 0.3,
-      "depth": "TE1",
-      "form": [
-        {
-          "week": 10,
-          "opp": "NE",
-          "car": 0,
-          "tgt": 4,
-          "rec": 1,
-          "yds": 16,
-          "td": 0,
-          "snap": 79
-        },
-        {
-          "week": 11,
-          "opp": "TB",
-          "car": 0,
-          "tgt": 6,
-          "rec": 3,
-          "yds": 62,
-          "td": 0,
-          "snap": 91
-        },
-        {
-          "week": 12,
-          "opp": "CHI",
-          "car": 0,
-          "tgt": 5,
-          "rec": 4,
-          "yds": 44,
-          "td": 1,
-          "snap": 94
-        },
-        {
-          "week": 13,
-          "opp": "ATL",
-          "car": 0,
-          "tgt": 7,
-          "rec": 3,
-          "yds": 23,
-          "td": 0,
-          "snap": 92
-        },
-        {
-          "week": 14,
-          "opp": "TEN",
-          "car": 0,
-          "tgt": 4,
-          "rec": 3,
-          "yds": 28,
-          "td": 0,
-          "snap": 82
-        }
-      ],
-      "scored_last": 1,
-      "game_id": "2026_15_DET_MIN",
-      "opponent": "MIN"
-    },
-    {
       "player_id": "00-0039067",
       "name": "Rashee Rice",
       "team": "KC",
@@ -25223,6 +23979,489 @@
       "scored_last": 0,
       "game_id": "2026_15_NE_KC",
       "opponent": "NE"
+    },
+    {
+      "player_id": "00-0039894",
+      "name": "Xavier Worthy",
+      "team": "KC",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u6fmnffwteccoxn3uguq",
+      "prob": 19.3,
+      "season_tds": 2,
+      "status": null,
+      "games": 13,
+      "snap": 67,
+      "xtd": 0.17,
+      "depth": "WR3",
+      "form": [
+        {
+          "week": 10,
+          "opp": "ATL",
+          "car": 0,
+          "tgt": 3,
+          "rec": 0,
+          "yds": 0,
+          "td": 0,
+          "snap": 88
+        },
+        {
+          "week": 11,
+          "opp": "ARI",
+          "car": 0,
+          "tgt": 4,
+          "rec": 2,
+          "yds": 38,
+          "td": 1,
+          "snap": 65
+        },
+        {
+          "week": 12,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 3,
+          "rec": 0,
+          "yds": 0,
+          "td": 0,
+          "snap": 79
+        },
+        {
+          "week": 13,
+          "opp": "LA",
+          "car": 0,
+          "tgt": 4,
+          "rec": 3,
+          "yds": 55,
+          "td": 0,
+          "snap": 63
+        },
+        {
+          "week": 14,
+          "opp": "CIN",
+          "car": 0,
+          "tgt": 2,
+          "rec": 0,
+          "yds": 0,
+          "td": 0,
+          "snap": 52
+        }
+      ],
+      "scored_last": 1,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "NE"
+    },
+    {
+      "player_id": "00-0038997",
+      "name": "Josh Downs",
+      "team": "KC",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect",
+      "prob": 18.7,
+      "season_tds": 2,
+      "status": null,
+      "games": 14,
+      "snap": 48,
+      "xtd": 0.28,
+      "depth": "WR2",
+      "form": [
+        {
+          "week": 10,
+          "opp": "ATL",
+          "car": 0,
+          "tgt": 5,
+          "rec": 4,
+          "yds": 53,
+          "td": 1,
+          "snap": 17
+        },
+        {
+          "week": 11,
+          "opp": "ARI",
+          "car": 0,
+          "tgt": 5,
+          "rec": 4,
+          "yds": 59,
+          "td": 0,
+          "snap": 24
+        },
+        {
+          "week": 12,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 4,
+          "rec": 1,
+          "yds": 13,
+          "td": 0,
+          "snap": 30
+        },
+        {
+          "week": 13,
+          "opp": "LA",
+          "car": 0,
+          "tgt": 10,
+          "rec": 8,
+          "yds": 86,
+          "td": 0,
+          "snap": 43
+        },
+        {
+          "week": 14,
+          "opp": "CIN",
+          "car": 0,
+          "tgt": 5,
+          "rec": 2,
+          "yds": 17,
+          "td": 0,
+          "snap": 60
+        }
+      ],
+      "scored_last": 1,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "NE"
+    },
+    {
+      "player_id": "00-0033555",
+      "name": "Mack Hollins",
+      "team": "NE",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
+      "prob": 13.4,
+      "season_tds": 2,
+      "status": null,
+      "games": 9,
+      "snap": 80,
+      "xtd": 0.22,
+      "depth": "WR2",
+      "form": [
+        {
+          "week": 9,
+          "opp": "GB",
+          "car": 0,
+          "tgt": 6,
+          "rec": 3,
+          "yds": 36,
+          "td": 1,
+          "snap": 68
+        },
+        {
+          "week": 10,
+          "opp": "DET",
+          "car": 0,
+          "tgt": 6,
+          "rec": 5,
+          "yds": 48,
+          "td": 0,
+          "snap": 92
+        },
+        {
+          "week": 12,
+          "opp": "LAC",
+          "car": 0,
+          "tgt": 3,
+          "rec": 3,
+          "yds": 32,
+          "td": 1,
+          "snap": 77
+        },
+        {
+          "week": 13,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 5,
+          "rec": 5,
+          "yds": 42,
+          "td": 0,
+          "snap": 69
+        },
+        {
+          "week": 14,
+          "opp": "MIN",
+          "car": 0,
+          "tgt": 9,
+          "rec": 2,
+          "yds": 14,
+          "td": 0,
+          "snap": 90
+        }
+      ],
+      "scored_last": 2,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "KC"
+    },
+    {
+      "player_id": "00-0041395",
+      "name": "Eli Raridon",
+      "team": "NE",
+      "position": "TE",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flj53cmijulfjxegejyc",
+      "prob": 9.9,
+      "season_tds": 3,
+      "status": null,
+      "games": 11,
+      "snap": 62,
+      "xtd": 0.26,
+      "depth": "TE2",
+      "form": [
+        {
+          "week": 8,
+          "opp": "MIA",
+          "car": 0,
+          "tgt": 4,
+          "rec": 1,
+          "yds": 5,
+          "td": 0,
+          "snap": 92
+        },
+        {
+          "week": 9,
+          "opp": "GB",
+          "car": 0,
+          "tgt": 6,
+          "rec": 3,
+          "yds": 52,
+          "td": 0,
+          "snap": 57
+        },
+        {
+          "week": 10,
+          "opp": "DET",
+          "car": 0,
+          "tgt": 1,
+          "rec": 1,
+          "yds": 6,
+          "td": 0,
+          "snap": 63
+        },
+        {
+          "week": 12,
+          "opp": "LAC",
+          "car": 0,
+          "tgt": 3,
+          "rec": 3,
+          "yds": 69,
+          "td": 0,
+          "snap": 61
+        },
+        {
+          "week": 13,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 3,
+          "rec": 2,
+          "yds": 61,
+          "td": 1,
+          "snap": 61
+        }
+      ],
+      "scored_last": 1,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "KC"
+    },
+    {
+      "player_id": "00-0033090",
+      "name": "Hunter Henry",
+      "team": "NE",
+      "position": "TE",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
+      "prob": 9.7,
+      "season_tds": 3,
+      "status": null,
+      "games": 13,
+      "snap": 66,
+      "xtd": 0.17,
+      "depth": "TE1",
+      "form": [
+        {
+          "week": 9,
+          "opp": "GB",
+          "car": 0,
+          "tgt": 3,
+          "rec": 3,
+          "yds": 35,
+          "td": 0,
+          "snap": 49
+        },
+        {
+          "week": 10,
+          "opp": "DET",
+          "car": 0,
+          "tgt": 3,
+          "rec": 2,
+          "yds": 22,
+          "td": 0,
+          "snap": 56
+        },
+        {
+          "week": 12,
+          "opp": "LAC",
+          "car": 0,
+          "tgt": 5,
+          "rec": 5,
+          "yds": 38,
+          "td": 0,
+          "snap": 63
+        },
+        {
+          "week": 13,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 2,
+          "rec": 2,
+          "yds": 33,
+          "td": 1,
+          "snap": 66
+        },
+        {
+          "week": 14,
+          "opp": "MIN",
+          "car": 0,
+          "tgt": 6,
+          "rec": 3,
+          "yds": 43,
+          "td": 0,
+          "snap": 76
+        }
+      ],
+      "scored_last": 1,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "KC"
+    },
+    {
+      "player_id": "00-0037816",
+      "name": "Romeo Doubs",
+      "team": "NE",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",
+      "prob": 8.1,
+      "season_tds": 3,
+      "status": null,
+      "games": 8,
+      "snap": 54,
+      "xtd": 0.2,
+      "depth": "WR1",
+      "form": [
+        {
+          "week": 4,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 9,
+          "rec": 6,
+          "yds": 58,
+          "td": 2,
+          "snap": 64
+        },
+        {
+          "week": 5,
+          "opp": "LV",
+          "car": 0,
+          "tgt": 3,
+          "rec": 1,
+          "yds": 16,
+          "td": 0,
+          "snap": 83
+        },
+        {
+          "week": 6,
+          "opp": "NYJ",
+          "car": 0,
+          "tgt": 1,
+          "rec": 1,
+          "yds": 42,
+          "td": 1,
+          "snap": 3
+        },
+        {
+          "week": 13,
+          "opp": "BUF",
+          "car": 0,
+          "tgt": 2,
+          "rec": 1,
+          "yds": 29,
+          "td": 0,
+          "snap": 27
+        },
+        {
+          "week": 14,
+          "opp": "MIN",
+          "car": 0,
+          "tgt": 7,
+          "rec": 4,
+          "yds": 54,
+          "td": 0,
+          "snap": 74
+        }
+      ],
+      "scored_last": 2,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "KC"
+    },
+    {
+      "player_id": "00-0040563",
+      "name": "Efton Chism III",
+      "team": "NE",
+      "position": "WR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbnf3ujmwprzgjnwdtlo",
+      "prob": 5.4,
+      "season_tds": 2,
+      "status": null,
+      "games": 10,
+      "snap": 37,
+      "xtd": 0.13,
+      "depth": "WR4",
+      "form": [
+        {
+          "week": 7,
+          "opp": "CHI",
+          "car": 0,
+          "tgt": 1,
+          "rec": 1,
+          "yds": 16,
+          "td": 0,
+          "snap": 63
+        },
+        {
+          "week": 8,
+          "opp": "MIA",
+          "car": 0,
+          "tgt": 5,
+          "rec": 5,
+          "yds": 37,
+          "td": 0,
+          "snap": 88
+        },
+        {
+          "week": 9,
+          "opp": "GB",
+          "car": 0,
+          "tgt": 5,
+          "rec": 5,
+          "yds": 49,
+          "td": 1,
+          "snap": 51
+        },
+        {
+          "week": 10,
+          "opp": "DET",
+          "car": 0,
+          "tgt": 1,
+          "rec": 0,
+          "yds": 0,
+          "td": 0,
+          "snap": 14
+        },
+        {
+          "week": 14,
+          "opp": "MIN",
+          "car": 0,
+          "tgt": 1,
+          "rec": 0,
+          "yds": 0,
+          "td": 0,
+          "snap": 29
+        }
+      ],
+      "scored_last": 1,
+      "game_id": "2026_15_NE_KC",
+      "opponent": "KC"
     }
   ],
   "scorer_model": {
@@ -25283,8 +24522,8 @@
         "proj_wins": 14.2,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 72.3,
-        "conf": 39.0,
+        "seed1": 71.8,
+        "conf": 38.1,
         "sb": 21.6
       },
       "power": 6.3,
@@ -25572,8 +24811,8 @@
         "proj_wins": 15.2,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 97.0,
-        "conf": 39.2,
+        "seed1": 96.2,
+        "conf": 38.6,
         "sb": 20.7
       },
       "power": 6.1,
@@ -25859,11 +25098,11 @@
       "division": "NFC West",
       "sim": {
         "proj_wins": 10.8,
-        "playoff": 74.3,
+        "playoff": 73.2,
         "division": 0.0,
         "seed1": 0.0,
-        "conf": 11.1,
-        "sb": 5.9
+        "conf": 11.0,
+        "sb": 6.2
       },
       "power": 5.9,
       "schedule": [
@@ -26111,7 +25350,7 @@
         ],
         [
           15,
-          74.3
+          73.2
         ]
       ]
     },
@@ -26148,11 +25387,11 @@
       "division": "NFC North",
       "sim": {
         "proj_wins": 12.8,
-        "playoff": 99.2,
-        "division": 38.8,
-        "seed1": 2.4,
-        "conf": 17.5,
-        "sb": 9.1
+        "playoff": 99.1,
+        "division": 45.7,
+        "seed1": 2.2,
+        "conf": 17.9,
+        "sb": 9.3
       },
       "power": 5.1,
       "schedule": [
@@ -26318,7 +25557,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 64.9
+          "prob": 65.0
         },
         {
           "week": 17,
@@ -26328,7 +25567,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 62.5
+          "prob": 62.2
         },
         {
           "week": 18,
@@ -26338,7 +25577,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 51.5
+          "prob": 51.9
         }
       ],
       "sim_history": [
@@ -26400,7 +25639,7 @@
         ],
         [
           15,
-          99.2
+          99.1
         ]
       ]
     },
@@ -26437,13 +25676,13 @@
       "division": "AFC West",
       "sim": {
         "proj_wins": 11.9,
-        "playoff": 99.5,
-        "division": 28.3,
+        "playoff": 99.6,
+        "division": 27.8,
         "seed1": 0.1,
-        "conf": 14.7,
-        "sb": 7.6,
-        "if_win": 99.9,
-        "if_lose": 96.9
+        "conf": 14.1,
+        "sb": 7.4,
+        "if_win": 100.0,
+        "if_lose": 97.3
       },
       "power": 5.0,
       "schedule": [
@@ -26690,7 +25929,7 @@
         ],
         [
           15,
-          99.5
+          99.6
         ]
       ]
     },
@@ -26729,8 +25968,8 @@
         "proj_wins": 12.1,
         "playoff": 100.0,
         "division": 100.0,
-        "seed1": 2.7,
-        "conf": 15.5,
+        "seed1": 2.5,
+        "conf": 16.0,
         "sb": 7.5
       },
       "power": 4.3,
@@ -27017,9 +26256,9 @@
       "sim": {
         "proj_wins": 12.8,
         "playoff": 100.0,
-        "division": 71.7,
-        "seed1": 24.9,
-        "conf": 17.2,
+        "division": 72.2,
+        "seed1": 25.6,
+        "conf": 17.8,
         "sb": 8.3
       },
       "power": 3.7,
@@ -27308,8 +26547,8 @@
         "playoff": 22.5,
         "division": 0.0,
         "seed1": 0.0,
-        "conf": 2.4,
-        "sb": 1.2
+        "conf": 2.1,
+        "sb": 1.0
       },
       "power": 3.5,
       "schedule": [
@@ -27562,304 +26801,14 @@
       ]
     },
     {
-      "abbr": "MIN",
-      "name": "Minnesota Vikings",
-      "nick": "Vikings",
-      "color": "#4F2683",
-      "color_dark": "#FFC62F",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-      "elo": 1622.9,
-      "record": "10-3",
-      "off_rank": 27,
-      "def_rank": 3,
-      "history": [
-        1547.8,
-        1571.2,
-        1592.0,
-        1605.6,
-        1612.1,
-        1624.9,
-        1624.9,
-        1632.3,
-        1614.0,
-        1586.0,
-        1619.2,
-        1589.2,
-        1601.1,
-        1616.2,
-        1622.9,
-        1622.9
-      ],
-      "conf": "NFC",
-      "division": "NFC North",
-      "sim": {
-        "proj_wins": 12.5,
-        "playoff": 99.5,
-        "division": 44.2,
-        "seed1": 0.2,
-        "conf": 11.3,
-        "sb": 5.1,
-        "if_win": 100.0,
-        "if_lose": 98.6
-      },
-      "power": 3.2,
-      "schedule": [
-        {
-          "week": 1,
-          "game_id": "2026_01_GB_MIN",
-          "gameday": "2026-09-13",
-          "home": true,
-          "opp": "GB",
-          "opp_nick": "Packers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "score": "39-22",
-          "result": "V"
-        },
-        {
-          "week": 2,
-          "game_id": "2026_02_MIN_CHI",
-          "gameday": "2026-09-20",
-          "home": false,
-          "opp": "CHI",
-          "opp_nick": "Bears",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "score": "9-3",
-          "result": "V"
-        },
-        {
-          "week": 3,
-          "game_id": "2026_03_MIN_TB",
-          "gameday": "2026-09-27",
-          "home": false,
-          "opp": "TB",
-          "opp_nick": "Buccaneers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-          "score": "23-16",
-          "result": "V"
-        },
-        {
-          "week": 4,
-          "game_id": "2026_04_MIA_MIN",
-          "gameday": "2026-10-04",
-          "home": true,
-          "opp": "MIA",
-          "opp_nick": "Dolphins",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-          "score": "15-10",
-          "result": "V"
-        },
-        {
-          "week": 5,
-          "game_id": "2026_05_MIN_NO",
-          "gameday": "2026-10-11",
-          "home": false,
-          "opp": "NO",
-          "opp_nick": "Saints",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-          "score": "23-13",
-          "result": "V"
-        },
-        {
-          "week": 7,
-          "game_id": "2026_07_IND_MIN",
-          "gameday": "2026-10-25",
-          "home": true,
-          "opp": "IND",
-          "opp_nick": "Colts",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-          "score": "16-10",
-          "result": "V"
-        },
-        {
-          "week": 8,
-          "game_id": "2026_08_MIN_DET",
-          "gameday": "2026-11-01",
-          "home": false,
-          "opp": "DET",
-          "opp_nick": "Lions",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "score": "15-19",
-          "result": "D"
-        },
-        {
-          "week": 9,
-          "game_id": "2026_09_BUF_MIN",
-          "gameday": "2026-11-09",
-          "home": true,
-          "opp": "BUF",
-          "opp_nick": "Bills",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-          "score": "6-23",
-          "result": "D"
-        },
-        {
-          "week": 10,
-          "game_id": "2026_10_MIN_GB",
-          "gameday": "2026-11-15",
-          "home": false,
-          "opp": "GB",
-          "opp_nick": "Packers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "score": "30-10",
-          "result": "V"
-        },
-        {
-          "week": 11,
-          "game_id": "2026_11_MIN_SF",
-          "gameday": "2026-11-22",
-          "home": false,
-          "opp": "SF",
-          "opp_nick": "49ers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-          "score": "10-35",
-          "result": "D"
-        },
-        {
-          "week": 12,
-          "game_id": "2026_12_ATL_MIN",
-          "gameday": "2026-11-29",
-          "home": true,
-          "opp": "ATL",
-          "opp_nick": "Falcons",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-          "score": "28-14",
-          "result": "V"
-        },
-        {
-          "week": 13,
-          "game_id": "2026_13_CAR_MIN",
-          "gameday": "2026-12-06",
-          "home": true,
-          "opp": "CAR",
-          "opp_nick": "Panthers",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
-          "score": "30-17",
-          "result": "V"
-        },
-        {
-          "week": 14,
-          "game_id": "2026_14_MIN_NE",
-          "gameday": "2026-12-10",
-          "home": false,
-          "opp": "NE",
-          "opp_nick": "Patriots",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "score": "10-9",
-          "result": "V"
-        },
-        {
-          "week": 15,
-          "game_id": "2026_15_DET_MIN",
-          "gameday": "2026-12-20",
-          "home": true,
-          "opp": "DET",
-          "opp_nick": "Lions",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 64.1
-        },
-        {
-          "week": 16,
-          "game_id": "2026_16_WAS_MIN",
-          "gameday": "2026-12-26",
-          "home": true,
-          "opp": "WAS",
-          "opp_nick": "Commanders",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-          "prob": 69.3
-        },
-        {
-          "week": 17,
-          "game_id": "2026_17_MIN_NYJ",
-          "gameday": "2027-01-03",
-          "home": false,
-          "opp": "NYJ",
-          "opp_nick": "Jets",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "prob": 64.6
-        },
-        {
-          "week": 18,
-          "game_id": "2026_18_CHI_MIN",
-          "gameday": "2027-01-10",
-          "home": true,
-          "opp": "CHI",
-          "opp_nick": "Bears",
-          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 48.5
-        }
-      ],
-      "sim_history": [
-        [
-          1,
-          41.6
-        ],
-        [
-          2,
-          47.8
-        ],
-        [
-          3,
-          64.9
-        ],
-        [
-          4,
-          77.2
-        ],
-        [
-          5,
-          80.4
-        ],
-        [
-          6,
-          87.2
-        ],
-        [
-          7,
-          90.5
-        ],
-        [
-          8,
-          91.0
-        ],
-        [
-          9,
-          84.6
-        ],
-        [
-          10,
-          87.8
-        ],
-        [
-          11,
-          83.7
-        ],
-        [
-          12,
-          89.6
-        ],
-        [
-          13,
-          95.6
-        ],
-        [
-          14,
-          99.4
-        ],
-        [
-          15,
-          99.5
-        ]
-      ]
-    },
-    {
       "abbr": "DET",
       "name": "Detroit Lions",
       "nick": "Lions",
       "color": "#0076B6",
       "color_dark": "#0076B6",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "elo": 1629.3,
-      "record": "10-3",
+      "elo": 1644.5,
+      "record": "11-3",
       "off_rank": 2,
       "def_rank": 17,
       "history": [
@@ -27878,21 +26827,19 @@
         1613.3,
         1624.6,
         1629.3,
-        1629.3
+        1644.5
       ],
       "conf": "NFC",
       "division": "NFC North",
       "sim": {
-        "proj_wins": 11.9,
-        "playoff": 94.0,
-        "division": 16.9,
-        "seed1": 0.5,
-        "conf": 9.6,
-        "sb": 4.6,
-        "if_win": 99.3,
-        "if_lose": 91.1
+        "proj_wins": 12.5,
+        "playoff": 99.4,
+        "division": 38.6,
+        "seed1": 1.6,
+        "conf": 11.7,
+        "sb": 5.4
       },
-      "power": 3.0,
+      "power": 3.1,
       "schedule": [
         {
           "week": 1,
@@ -28045,7 +26992,8 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 35.9
+          "score": "27-24",
+          "result": "V"
         },
         {
           "week": 16,
@@ -28055,7 +27003,7 @@
           "opp": "NYG",
           "opp_nick": "Giants",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "prob": 69.2
+          "prob": 69.6
         },
         {
           "week": 17,
@@ -28065,7 +27013,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 37.5
+          "prob": 37.8
         },
         {
           "week": 18,
@@ -28075,7 +27023,7 @@
           "opp": "GB",
           "opp_nick": "Packers",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-          "prob": 47.2
+          "prob": 47.6
         }
       ],
       "sim_history": [
@@ -28137,7 +27085,296 @@
         ],
         [
           15,
-          94.0
+          99.4
+        ]
+      ]
+    },
+    {
+      "abbr": "MIN",
+      "name": "Minnesota Vikings",
+      "nick": "Vikings",
+      "color": "#4F2683",
+      "color_dark": "#FFC62F",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "elo": 1607.7,
+      "record": "10-4",
+      "off_rank": 27,
+      "def_rank": 3,
+      "history": [
+        1547.8,
+        1571.2,
+        1592.0,
+        1605.6,
+        1612.1,
+        1624.9,
+        1624.9,
+        1632.3,
+        1614.0,
+        1586.0,
+        1619.2,
+        1589.2,
+        1601.1,
+        1616.2,
+        1622.9,
+        1607.7
+      ],
+      "conf": "NFC",
+      "division": "NFC North",
+      "sim": {
+        "proj_wins": 11.8,
+        "playoff": 98.0,
+        "division": 15.7,
+        "seed1": 0.0,
+        "conf": 9.8,
+        "sb": 4.3
+      },
+      "power": 3.0,
+      "schedule": [
+        {
+          "week": 1,
+          "game_id": "2026_01_GB_MIN",
+          "gameday": "2026-09-13",
+          "home": true,
+          "opp": "GB",
+          "opp_nick": "Packers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+          "score": "39-22",
+          "result": "V"
+        },
+        {
+          "week": 2,
+          "game_id": "2026_02_MIN_CHI",
+          "gameday": "2026-09-20",
+          "home": false,
+          "opp": "CHI",
+          "opp_nick": "Bears",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+          "score": "9-3",
+          "result": "V"
+        },
+        {
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "gameday": "2026-09-27",
+          "home": false,
+          "opp": "TB",
+          "opp_nick": "Buccaneers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+          "score": "23-16",
+          "result": "V"
+        },
+        {
+          "week": 4,
+          "game_id": "2026_04_MIA_MIN",
+          "gameday": "2026-10-04",
+          "home": true,
+          "opp": "MIA",
+          "opp_nick": "Dolphins",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+          "score": "15-10",
+          "result": "V"
+        },
+        {
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "gameday": "2026-10-11",
+          "home": false,
+          "opp": "NO",
+          "opp_nick": "Saints",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+          "score": "23-13",
+          "result": "V"
+        },
+        {
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "gameday": "2026-10-25",
+          "home": true,
+          "opp": "IND",
+          "opp_nick": "Colts",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+          "score": "16-10",
+          "result": "V"
+        },
+        {
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "gameday": "2026-11-01",
+          "home": false,
+          "opp": "DET",
+          "opp_nick": "Lions",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+          "score": "15-19",
+          "result": "D"
+        },
+        {
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "gameday": "2026-11-09",
+          "home": true,
+          "opp": "BUF",
+          "opp_nick": "Bills",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+          "score": "6-23",
+          "result": "D"
+        },
+        {
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "gameday": "2026-11-15",
+          "home": false,
+          "opp": "GB",
+          "opp_nick": "Packers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+          "score": "30-10",
+          "result": "V"
+        },
+        {
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "gameday": "2026-11-22",
+          "home": false,
+          "opp": "SF",
+          "opp_nick": "49ers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+          "score": "10-35",
+          "result": "D"
+        },
+        {
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "gameday": "2026-11-29",
+          "home": true,
+          "opp": "ATL",
+          "opp_nick": "Falcons",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+          "score": "28-14",
+          "result": "V"
+        },
+        {
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "gameday": "2026-12-06",
+          "home": true,
+          "opp": "CAR",
+          "opp_nick": "Panthers",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
+          "score": "30-17",
+          "result": "V"
+        },
+        {
+          "week": 14,
+          "game_id": "2026_14_MIN_NE",
+          "gameday": "2026-12-10",
+          "home": false,
+          "opp": "NE",
+          "opp_nick": "Patriots",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+          "score": "10-9",
+          "result": "V"
+        },
+        {
+          "week": 15,
+          "game_id": "2026_15_DET_MIN",
+          "gameday": "2026-12-20",
+          "home": true,
+          "opp": "DET",
+          "opp_nick": "Lions",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+          "score": "24-27",
+          "result": "D"
+        },
+        {
+          "week": 16,
+          "game_id": "2026_16_WAS_MIN",
+          "gameday": "2026-12-26",
+          "home": true,
+          "opp": "WAS",
+          "opp_nick": "Commanders",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+          "prob": 69.0
+        },
+        {
+          "week": 17,
+          "game_id": "2026_17_MIN_NYJ",
+          "gameday": "2027-01-03",
+          "home": false,
+          "opp": "NYJ",
+          "opp_nick": "Jets",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+          "prob": 64.2
+        },
+        {
+          "week": 18,
+          "game_id": "2026_18_CHI_MIN",
+          "gameday": "2027-01-10",
+          "home": true,
+          "opp": "CHI",
+          "opp_nick": "Bears",
+          "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+          "prob": 48.1
+        }
+      ],
+      "sim_history": [
+        [
+          1,
+          41.6
+        ],
+        [
+          2,
+          47.8
+        ],
+        [
+          3,
+          64.9
+        ],
+        [
+          4,
+          77.2
+        ],
+        [
+          5,
+          80.4
+        ],
+        [
+          6,
+          87.2
+        ],
+        [
+          7,
+          90.5
+        ],
+        [
+          8,
+          91.0
+        ],
+        [
+          9,
+          84.6
+        ],
+        [
+          10,
+          87.8
+        ],
+        [
+          11,
+          83.7
+        ],
+        [
+          12,
+          89.6
+        ],
+        [
+          13,
+          95.6
+        ],
+        [
+          14,
+          99.4
+        ],
+        [
+          15,
+          98.0
         ]
       ]
     },
@@ -28364,7 +27601,7 @@
           "opp": "TEN",
           "opp_nick": "Titans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "prob": 81.1
+          "prob": 81.0
         }
       ],
       "sim_history": [
@@ -28463,10 +27700,10 @@
       "division": "AFC North",
       "sim": {
         "proj_wins": 11.1,
-        "playoff": 96.7,
-        "division": 67.3,
+        "playoff": 96.9,
+        "division": 68.5,
         "seed1": 0.0,
-        "conf": 7.8,
+        "conf": 7.9,
         "sb": 3.4
       },
       "power": 2.7,
@@ -28715,7 +27952,7 @@
         ],
         [
           15,
-          96.7
+          96.9
         ]
       ]
     },
@@ -28752,11 +27989,11 @@
       "division": "NFC North",
       "sim": {
         "proj_wins": 9.4,
-        "playoff": 10.5,
+        "playoff": 7.8,
         "division": 0.0,
         "seed1": 0.0,
         "conf": 0.7,
-        "sb": 0.3
+        "sb": 0.2
       },
       "power": 2.2,
       "schedule": [
@@ -28922,7 +28159,7 @@
           "opp": "CHI",
           "opp_nick": "Bears",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-          "prob": 35.1
+          "prob": 35.0
         },
         {
           "week": 17,
@@ -28942,7 +28179,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 52.8
+          "prob": 52.4
         }
       ],
       "sim_history": [
@@ -29004,7 +28241,7 @@
         ],
         [
           15,
-          10.5
+          7.8
         ]
       ]
     },
@@ -29041,11 +28278,11 @@
       "division": "AFC North",
       "sim": {
         "proj_wins": 10.2,
-        "playoff": 91.9,
+        "playoff": 92.6,
         "division": 20.8,
         "seed1": 0.0,
-        "conf": 3.1,
-        "sb": 1.2
+        "conf": 3.0,
+        "sb": 1.0
       },
       "power": 0.2,
       "schedule": [
@@ -29293,7 +28530,7 @@
         ],
         [
           15,
-          91.9
+          92.6
         ]
       ]
     },
@@ -29330,13 +28567,13 @@
       "division": "AFC East",
       "sim": {
         "proj_wins": 8.9,
-        "playoff": 55.2,
+        "playoff": 54.9,
         "division": 0.0,
         "seed1": 0.0,
         "conf": 1.7,
         "sb": 0.6,
-        "if_win": 83.4,
-        "if_lose": 50.0
+        "if_win": 82.7,
+        "if_lose": 49.6
       },
       "power": -0.1,
       "schedule": [
@@ -29501,7 +28738,7 @@
           "opp": "NYJ",
           "opp_nick": "Jets",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "prob": 53.7
+          "prob": 53.6
         },
         {
           "week": 17,
@@ -29583,7 +28820,7 @@
         ],
         [
           15,
-          55.2
+          54.9
         ]
       ]
     },
@@ -29909,13 +29146,13 @@
       "division": "NFC South",
       "sim": {
         "proj_wins": 9.4,
-        "playoff": 99.1,
-        "division": 99.1,
+        "playoff": 98.9,
+        "division": 98.9,
         "seed1": 0.0,
-        "conf": 4.5,
-        "sb": 1.5
+        "conf": 4.4,
+        "sb": 1.4
       },
-      "power": -0.4,
+      "power": -0.5,
       "schedule": [
         {
           "week": 1,
@@ -30161,7 +29398,7 @@
         ],
         [
           15,
-          99.1
+          98.9
         ]
       ]
     },
@@ -30198,8 +29435,8 @@
       "division": "NFC South",
       "sim": {
         "proj_wins": 6.5,
-        "playoff": 0.9,
-        "division": 0.9,
+        "playoff": 1.1,
+        "division": 1.1,
         "seed1": 0.0,
         "conf": 0.1,
         "sb": 0.0
@@ -30450,7 +29687,7 @@
         ],
         [
           15,
-          0.9
+          1.1
         ]
       ]
     },
@@ -30487,10 +29724,10 @@
       "division": "NFC East",
       "sim": {
         "proj_wins": 7.6,
-        "playoff": 6.3,
-        "division": 6.3,
+        "playoff": 6.7,
+        "division": 6.7,
         "seed1": 0.0,
-        "conf": 0.4,
+        "conf": 0.3,
         "sb": 0.1
       },
       "power": -1.1,
@@ -30657,7 +29894,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 30.7
+          "prob": 31.0
         },
         {
           "week": 17,
@@ -30739,7 +29976,7 @@
         ],
         [
           15,
-          6.3
+          6.7
         ]
       ]
     },
@@ -30776,11 +30013,11 @@
       "division": "NFC East",
       "sim": {
         "proj_wins": 9.9,
-        "playoff": 93.7,
-        "division": 93.7,
+        "playoff": 93.3,
+        "division": 93.3,
         "seed1": 0.0,
-        "conf": 3.3,
-        "sb": 1.0
+        "conf": 3.4,
+        "sb": 1.1
       },
       "power": -1.3,
       "schedule": [
@@ -30946,7 +30183,7 @@
           "opp": "DET",
           "opp_nick": "Lions",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-          "prob": 30.8
+          "prob": 30.4
         },
         {
           "week": 17,
@@ -30966,7 +30203,7 @@
           "opp": "PHI",
           "opp_nick": "Eagles",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-          "prob": 65.9
+          "prob": 66.0
         }
       ],
       "sim_history": [
@@ -31028,7 +30265,7 @@
         ],
         [
           15,
-          93.7
+          93.3
         ]
       ]
     },
@@ -31354,11 +30591,11 @@
       "division": "AFC North",
       "sim": {
         "proj_wins": 9.4,
-        "playoff": 56.6,
-        "division": 11.8,
+        "playoff": 56.0,
+        "division": 10.8,
         "seed1": 0.0,
-        "conf": 1.1,
-        "sb": 0.4
+        "conf": 1.4,
+        "sb": 0.5
       },
       "power": -1.7,
       "schedule": [
@@ -31606,7 +30843,7 @@
         ],
         [
           15,
-          56.6
+          56.0
         ]
       ]
     },
@@ -31813,7 +31050,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 46.3
+          "prob": 46.4
         },
         {
           "week": 17,
@@ -31823,7 +31060,7 @@
           "opp": "MIN",
           "opp_nick": "Vikings",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-          "prob": 35.4
+          "prob": 35.8
         },
         {
           "week": 18,
@@ -32798,7 +32035,7 @@
       "conf": "AFC",
       "division": "AFC South",
       "sim": {
-        "proj_wins": 5.0,
+        "proj_wins": 4.9,
         "playoff": 0.0,
         "division": 0.0,
         "seed1": 0.0,
@@ -33567,7 +32804,7 @@
           "opp": "NYG",
           "opp_nick": "Giants",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-          "prob": 34.1
+          "prob": 34.0
         }
       ],
       "sim_history": [
@@ -33856,7 +33093,7 @@
           "opp": "HOU",
           "opp_nick": "Texans",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "prob": 18.9
+          "prob": 19.0
         }
       ],
       "sim_history": [
@@ -34502,13 +33739,13 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-21T01:16:30+00:00",
+    "generated_at": "2026-12-21T12:58:18+00:00",
     "spread_sd": {
       "best_sd": 11.0,
-      "games": 2971
+      "games": 2972
     },
     "devig": {
-      "games": 4035,
+      "games": 4036,
       "shin": {
         "brier": 0.2108,
         "dogs": 930,
@@ -34516,7 +33753,7 @@
         "dog_actual": 18.7
       },
       "prop": {
-        "brier": 0.2108,
+        "brier": 0.2109,
         "dogs": 839,
         "dog_pred": 19.2,
         "dog_actual": 18.0
@@ -34529,7 +33766,7 @@
         "ci": 4.0
       },
       "base": {
-        "n": 4014,
+        "n": 4015,
         "under": 50.7,
         "ci": 1.5
       },
@@ -34556,15 +33793,15 @@
     },
     "wind_forecast": {
       "since": 2022,
-      "games": 846,
+      "games": 851,
       "windy": {
         "n": 105,
         "under": 54.3,
         "ci": 9.5
       },
       "calm": {
-        "n": 734,
-        "under": 50.1,
+        "n": 739,
+        "under": 50.3,
         "ci": 3.6
       },
       "validated": false
