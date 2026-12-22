@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:58:18+00:00",
+  "generated_at": "2026-12-22T00:00:29+00:00",
   "season": 2026,
   "week": 15,
   "week_label": "Semaine 15",
@@ -22033,24 +22033,16 @@
         "off_rank": 13,
         "def_rank": 11
       },
-      "prob_home_win": 84.2,
-      "prob_away_win": 15.8,
+      "prob_home_win": 84.4,
+      "prob_away_win": 15.6,
       "predicted_spread": -10.5,
       "model_spread": -5.7,
       "model_prob_home": 68.9,
       "vegas_spread": -10.5,
-      "vegas_total": 37.5,
+      "vegas_total": 36.5,
       "odds": {
-        "n_books": 29,
+        "n_books": 28,
         "books": [
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "home": 1.15,
-            "away": 5.25,
-            "margin": 6.0,
-            "fr": true
-          },
           {
             "key": "netbet_fr",
             "title": "NetBet",
@@ -22086,16 +22078,16 @@
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "home": 1.16,
-            "away": 5.75,
+            "home": 1.15,
+            "away": 6.0,
             "margin": 3.6,
             "fr": false
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "home": 1.16,
-            "away": 5.69,
+            "home": 1.15,
+            "away": 5.94,
             "margin": 3.8,
             "fr": false
           },
@@ -22110,57 +22102,57 @@
           {
             "key": "betus",
             "title": "BetUS",
-            "home": 1.16,
-            "away": 5.7,
-            "margin": 3.8,
+            "home": 1.15,
+            "away": 5.9,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "betfair_ex_eu",
             "title": "Betfair",
             "home": 1.18,
-            "away": 6.4,
-            "margin": 0.4,
+            "away": 6.2,
+            "margin": 0.9,
             "fr": false
           },
           {
             "key": "betsson",
             "title": "Betsson",
-            "home": 1.16,
-            "away": 5.26,
+            "home": 1.15,
+            "away": 5.49,
             "margin": 5.2,
             "fr": false
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "home": 1.16,
-            "away": 5.6,
-            "margin": 4.1,
+            "home": 1.17,
+            "away": 5.5,
+            "margin": 3.7,
             "fr": false
           },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "home": 1.16,
+            "home": 1.15,
             "away": 5.2,
-            "margin": 5.4,
+            "margin": 6.2,
             "fr": false
           },
           {
             "key": "coolbet",
             "title": "Coolbet",
-            "home": 1.16,
-            "away": 5.6,
-            "margin": 4.1,
+            "home": 1.15,
+            "away": 5.9,
+            "margin": 3.9,
             "fr": false
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "home": 1.17,
-            "away": 5.4,
-            "margin": 4.0,
+            "home": 1.16,
+            "away": 5.69,
+            "margin": 3.8,
             "fr": false
           },
           {
@@ -22174,17 +22166,17 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "home": 1.16,
-            "away": 5.6,
-            "margin": 4.1,
+            "home": 1.14,
+            "away": 6.2,
+            "margin": 3.8,
             "fr": false
           },
           {
             "key": "gtbets",
             "title": "GTbets",
-            "home": 1.16,
-            "away": 5.7,
-            "margin": 3.8,
+            "home": 1.15,
+            "away": 5.75,
+            "margin": 4.3,
             "fr": false
           },
           {
@@ -22198,8 +22190,8 @@
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "home": 1.16,
-            "away": 5.69,
+            "home": 1.15,
+            "away": 5.94,
             "margin": 3.8,
             "fr": false
           },
@@ -22215,32 +22207,32 @@
             "key": "matchbook",
             "title": "Matchbook",
             "home": 1.18,
-            "away": 6.4,
-            "margin": 0.4,
+            "away": 6.2,
+            "margin": 0.9,
             "fr": false
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "home": 1.16,
-            "away": 5.3,
-            "margin": 5.1,
+            "home": 1.15,
+            "away": 5.84,
+            "margin": 4.1,
             "fr": false
           },
           {
             "key": "nordicbet",
             "title": "Nordic Bet",
-            "home": 1.16,
-            "away": 5.26,
+            "home": 1.15,
+            "away": 5.49,
             "margin": 5.2,
             "fr": false
           },
           {
             "key": "pinnacle",
             "title": "Pinnacle",
-            "home": 1.16,
-            "away": 5.7,
-            "margin": 3.8,
+            "home": 1.18,
+            "away": 5.48,
+            "margin": 3.0,
             "fr": false
           },
           {
@@ -22278,24 +22270,24 @@
         ],
         "best_fr": {
           "home": {
-            "price": 1.15,
-            "book": "Betclic (FR)"
+            "price": 1.1,
+            "book": "PMU (FR)"
           },
           "away": {
-            "price": 5.25,
-            "book": "Betclic (FR)"
+            "price": 5.0,
+            "book": "PMU (FR)"
           }
         },
-        "fair_home": 1.19,
-        "fair_away": 6.33
+        "fair_home": 1.18,
+        "fair_away": 6.41
       },
       "projected_score": {
         "home": 24,
-        "away": 14
+        "away": 13
       },
       "confidence_score": "Élevée",
       "tier": "Très sûr",
-      "prob_source": "moyenne de 29 bookmakers",
+      "prob_source": "moyenne de 28 bookmakers",
       "factors": {
         "elo": 2.6,
         "epa": 4.4,
@@ -22319,7 +22311,7 @@
           "team": "KC",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vk6nruaqdewdglofcwwg",
-          "prob": 55.1,
+          "prob": 54.3,
           "season_tds": 12,
           "status": null,
           "games": 10,
@@ -22386,7 +22378,7 @@
           "team": "KC",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avdz4njz1slqn7ktqcuq",
-          "prob": 34.6,
+          "prob": 33.9,
           "season_tds": 6,
           "status": null,
           "games": 13,
@@ -22453,7 +22445,7 @@
           "team": "KC",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpxovcfku6ud2aohgf6a",
-          "prob": 32.2,
+          "prob": 31.4,
           "season_tds": 6,
           "status": null,
           "games": 13,
@@ -22520,7 +22512,7 @@
           "team": "NE",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x9dlpy3i5fciajd4w9ij",
-          "prob": 26.6,
+          "prob": 25.4,
           "season_tds": 8,
           "status": null,
           "games": 13,
@@ -22587,7 +22579,7 @@
           "team": "KC",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qhkbqrydjeur8zvrrmfl",
-          "prob": 21.4,
+          "prob": 20.8,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -22654,7 +22646,7 @@
           "team": "KC",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u6fmnffwteccoxn3uguq",
-          "prob": 19.3,
+          "prob": 18.8,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -22721,7 +22713,7 @@
           "team": "KC",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect",
-          "prob": 18.7,
+          "prob": 18.2,
           "season_tds": 2,
           "status": null,
           "games": 14,
@@ -22788,7 +22780,7 @@
           "team": "NE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
-          "prob": 13.4,
+          "prob": 12.7,
           "season_tds": 2,
           "status": null,
           "games": 9,
@@ -22855,7 +22847,7 @@
           "team": "NE",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flj53cmijulfjxegejyc",
-          "prob": 9.9,
+          "prob": 9.4,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -22922,7 +22914,7 @@
           "team": "NE",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
-          "prob": 9.7,
+          "prob": 9.2,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -22989,7 +22981,7 @@
           "team": "NE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",
-          "prob": 8.1,
+          "prob": 7.6,
           "season_tds": 3,
           "status": null,
           "games": 8,
@@ -23056,7 +23048,7 @@
           "team": "NE",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbnf3ujmwprzgjnwdtlo",
-          "prob": 5.4,
+          "prob": 5.1,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -23188,7 +23180,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 13,
-        "wind_kmh": 34,
+        "wind_kmh": 32,
         "precip_prob": 0,
         "windy": true
       },
@@ -23360,6 +23352,12 @@
           "prob_home": 84.2,
           "spread": -10.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-22",
+          "prob_home": 84.4,
+          "spread": -10.5,
+          "books": 28
         }
       ]
     }
@@ -23369,11 +23367,11 @@
     "safest": [
       {
         "best_fr": {
-          "price": 1.15,
-          "book": "Betclic (FR)"
+          "price": 1.1,
+          "book": "PMU (FR)"
         },
-        "ev": -3.2,
-        "source": "moyenne de 29 bookmakers",
+        "ev": -7.2,
+        "source": "moyenne de 28 bookmakers",
         "game_id": "2026_15_NE_KC",
         "gameday": "2026-12-21",
         "gametime": "20:15",
@@ -23402,9 +23400,9 @@
           "def_rank": 11
         },
         "home": true,
-        "prob": 84.2,
+        "prob": 84.4,
         "tier": "Très sûr",
-        "fair_odds": 1.19,
+        "fair_odds": 1.18,
         "hist": {
           "tier": "Très sûr",
           "min": 0.8,
@@ -23424,7 +23422,7 @@
         "team": "KC",
         "position": "RB",
         "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vk6nruaqdewdglofcwwg",
-        "prob": 55.1,
+        "prob": 54.3,
         "season_tds": 12,
         "status": null,
         "games": 10,
@@ -23486,7 +23484,7 @@
         "scored_last": 2,
         "game_id": "2026_15_NE_KC",
         "opponent": "NE",
-        "fair_odds": 1.81,
+        "fair_odds": 1.84,
         "hist": {
           "label": "50 % et plus",
           "min": 50,
@@ -23534,10 +23532,10 @@
   "odds_source": {
     "type": "consensus",
     "games": 1,
-    "books": 29,
-    "status": "cache",
-    "fetched_at": "2026-12-21T00:05:23+00:00",
-    "credits": "368"
+    "books": 28,
+    "status": "live",
+    "fetched_at": "2026-12-22T00:00:25+00:00",
+    "credits": "362"
   },
   "sources": {
     "injuries": 147,
@@ -23641,7 +23639,7 @@
       "team": "KC",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vk6nruaqdewdglofcwwg",
-      "prob": 55.1,
+      "prob": 54.3,
       "season_tds": 12,
       "status": null,
       "games": 10,
@@ -23710,7 +23708,7 @@
       "team": "KC",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avdz4njz1slqn7ktqcuq",
-      "prob": 34.6,
+      "prob": 33.9,
       "season_tds": 6,
       "status": null,
       "games": 13,
@@ -23779,7 +23777,7 @@
       "team": "KC",
       "position": "TE",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpxovcfku6ud2aohgf6a",
-      "prob": 32.2,
+      "prob": 31.4,
       "season_tds": 6,
       "status": null,
       "games": 13,
@@ -23848,7 +23846,7 @@
       "team": "NE",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x9dlpy3i5fciajd4w9ij",
-      "prob": 26.6,
+      "prob": 25.4,
       "season_tds": 8,
       "status": null,
       "games": 13,
@@ -23917,7 +23915,7 @@
       "team": "KC",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qhkbqrydjeur8zvrrmfl",
-      "prob": 21.4,
+      "prob": 20.8,
       "season_tds": 2,
       "status": null,
       "games": 10,
@@ -23986,7 +23984,7 @@
       "team": "KC",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u6fmnffwteccoxn3uguq",
-      "prob": 19.3,
+      "prob": 18.8,
       "season_tds": 2,
       "status": null,
       "games": 13,
@@ -24055,7 +24053,7 @@
       "team": "KC",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect",
-      "prob": 18.7,
+      "prob": 18.2,
       "season_tds": 2,
       "status": null,
       "games": 14,
@@ -24124,7 +24122,7 @@
       "team": "NE",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
-      "prob": 13.4,
+      "prob": 12.7,
       "season_tds": 2,
       "status": null,
       "games": 9,
@@ -24193,7 +24191,7 @@
       "team": "NE",
       "position": "TE",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flj53cmijulfjxegejyc",
-      "prob": 9.9,
+      "prob": 9.4,
       "season_tds": 3,
       "status": null,
       "games": 11,
@@ -24262,7 +24260,7 @@
       "team": "NE",
       "position": "TE",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
-      "prob": 9.7,
+      "prob": 9.2,
       "season_tds": 3,
       "status": null,
       "games": 13,
@@ -24331,7 +24329,7 @@
       "team": "NE",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",
-      "prob": 8.1,
+      "prob": 7.6,
       "season_tds": 3,
       "status": null,
       "games": 8,
@@ -24400,7 +24398,7 @@
       "team": "NE",
       "position": "WR",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbnf3ujmwprzgjnwdtlo",
-      "prob": 5.4,
+      "prob": 5.1,
       "season_tds": 2,
       "status": null,
       "games": 10,
@@ -25677,7 +25675,7 @@
       "sim": {
         "proj_wins": 11.9,
         "playoff": 99.6,
-        "division": 27.8,
+        "division": 27.9,
         "seed1": 0.1,
         "conf": 14.1,
         "sb": 7.4,
@@ -25837,7 +25835,7 @@
           "opp": "NE",
           "opp_nick": "Patriots",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-          "prob": 84.2
+          "prob": 84.4
         },
         {
           "week": 16,
@@ -26256,10 +26254,10 @@
       "sim": {
         "proj_wins": 12.8,
         "playoff": 100.0,
-        "division": 72.2,
+        "division": 72.1,
         "seed1": 25.6,
         "conf": 17.8,
-        "sb": 8.3
+        "sb": 8.2
       },
       "power": 3.7,
       "schedule": [
@@ -27700,10 +27698,10 @@
       "division": "AFC North",
       "sim": {
         "proj_wins": 11.1,
-        "playoff": 96.9,
+        "playoff": 97.0,
         "division": 68.5,
         "seed1": 0.0,
-        "conf": 7.9,
+        "conf": 8.0,
         "sb": 3.4
       },
       "power": 2.7,
@@ -27952,7 +27950,7 @@
         ],
         [
           15,
-          96.9
+          97.0
         ]
       ]
     },
@@ -28567,12 +28565,12 @@
       "division": "AFC East",
       "sim": {
         "proj_wins": 8.9,
-        "playoff": 54.9,
+        "playoff": 54.8,
         "division": 0.0,
         "seed1": 0.0,
-        "conf": 1.7,
+        "conf": 1.6,
         "sb": 0.6,
-        "if_win": 82.7,
+        "if_win": 82.9,
         "if_lose": 49.6
       },
       "power": -0.1,
@@ -28728,7 +28726,7 @@
           "opp": "KC",
           "opp_nick": "Chiefs",
           "opp_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-          "prob": 15.8
+          "prob": 15.6
         },
         {
           "week": 16,
@@ -28820,7 +28818,7 @@
         ],
         [
           15,
-          54.9
+          54.8
         ]
       ]
     },
@@ -33739,7 +33737,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-21T12:58:18+00:00",
+    "generated_at": "2026-12-22T00:00:29+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2972
