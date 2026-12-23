@@ -1,120 +1,114 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import data from '../../../data/predictions.json';
-import archive from '../../../data/archive.json';
-import { Topbar, Footer, Logo, Sparkline } from '../../ui';
-import { num, pct } from '../../lib';
+import TeamName from '@/client/TeamName';
+import { Balls, Helmet, TeamLink } from '@/components/bits';
+import { Head, Sec, Shirt, Split, Stat } from '@/components/ui';
+import { gameOf, hasTeam, matchHref, team, teams, weekLabel } from '@/lib/data';
+import { NB, chance, int, num, pct, rang, signed } from '@/lib/format';
+import { deep } from '@/lib/teams';
 
-export function generateStaticParams() {
-  return data.ranking.map((t) => ({ abbr: t.abbr }));
-}
+export const generateStaticParams = () => teams.map((t) => ({ abbr: t.abbr }));
 
 export function generateMetadata({ params }) {
-  const t = data.ranking.find((x) => x.abbr === params.abbr);
-  if (!t) return {};
+  if (!hasTeam(params.abbr)) return {};
+  const t = team(params.abbr);
   return {
-    title: `${t.name} : chances de playoffs et calendrier`,
-    description: `${t.name} (${t.record}) : probabilités de victoire match par match, chances de playoffs et de Super Bowl.`,
+    title: `${t.name} : chances de playoffs et calendrier`,
+    description: `${t.name} (${t.record}) : probabilités de victoire match par match, chances de playoffs et de Super Bowl.`,
   };
 }
 
-const p = (x) => (x == null ? '—' : x >= 99.95 ? '>99\u00a0%' : x > 0 && x < 0.5 ? '<1\u00a0%' : `${Math.round(x)}\u00a0%`);
+function Chances({ t }) {
+  const s = t.sim, h = (t.sim_history || []).filter((x) => x[1] != null);
+  return (
+    <Sec cls="chalk">
+      <Split title="Ses chances" lede={`${num(s.proj_wins)} victoires projetées en fin de saison, sur 10 000 simulations.`}>
+        <div className="stats four">
+          <Stat v={chance(s.playoff)} label="Playoffs">{h.length > 1 && `${chance(h[0][1])} avant la ${weekLabel(h[0][0]).replace('Semaine', 'semaine')}.`}</Stat>
+          <Stat v={chance(s.division)} label="Titre de division">Tête de série n° 1 : {chance(s.seed1)}.</Stat>
+          <Stat v={chance(s.conf)} label={`Finale ${t.conf} gagnée`} />
+          <Stat v={chance(s.sb)} label="Super Bowl">Cote juste {s.sb > 0 ? num(100 / s.sb) : '—'}.</Stat>
+        </div>
+        {h.length > 1 && (
+          <div className="hist" data-in="">
+            <p>Chances de playoffs avant chaque semaine</p>
+            <ol style={{ '--w': h.length }}>{h.map(([w, v]) => <li key={w}><i style={{ '--v': `${v}%`, '--c': t.paint }} /><span>S{w}</span></li>)}</ol>
+          </div>
+        )}
+      </Split>
+    </Sec>
+  );
+}
+
+function Schedule({ t }) {
+  // Les semaines absentes du calendrier sont des semaines de repos (saison régulière)
+  const rows = (t.schedule || []).flatMap((g, i, all) => {
+    const from = i ? all[i - 1].week + 1 : 1, rest = [];
+    for (let w = from; w < g.week && g.week <= 18; w++) rest.push({ week: w });
+    return [...rest, g];
+  });
+  if (!rows.length) return null;
+  const word = { V: 'Victoire', D: 'Défaite', N: 'Nul' }, short = (w) => { const l = weekLabel(w); return l.startsWith('Semaine') ? `S${w}` : { 'Wild Card': 'WC', 'Tour de division': 'Div.', 'Finale de conférence': 'Conf.', 'Super Bowl': 'SB' }[l] || l; };
+  return (
+    <Sec cls="white">
+      <Split title="Calendrier" lede="Résultats, puis probabilité de victoire pour chaque match restant.">
+        <ol className="sched">
+          {rows.map((g) => {
+            if (!g.opp) return <li key={g.week} className="bye"><span>S{g.week}</span><span>Semaine de repos</span></li>;
+            const url = matchHref(g.game_id);
+            return (
+              <li key={g.game_id}>
+                <span>{short(g.week)}</span>
+                <span className="op"><Helmet abbr={g.opp} /><span>{g.home ? 'contre' : 'chez'} les {hasTeam(g.opp) ? <TeamLink t={team(g.opp)} /> : g.opp_nick}</span></span>
+                {g.result ? <span className={`res ${{ V: 'w', D: 'l' }[g.result] || ''}`}><b>{word[g.result]}</b> {url ? <a href={url}>{g.score}</a> : g.score}</span>
+                  : <span className="pr"><i style={{ '--v': `${g.prob ?? 0}%`, '--c': t.paint }} /><b>{pct(g.prob)}</b>{url && <a href={url}>Analyse</a>}</span>}
+              </li>
+            );
+          })}
+        </ol>
+      </Split>
+    </Sec>
+  );
+}
+
+function Scorers({ t }) {
+  const g = gameOf(t.abbr), list = g?.scorers.filter((s) => s.team === t.abbr) || [];
+  if (!list.length || g.final) return null;
+  const home = g.home.abbr === t.abbr;
+  return (
+    <Sec cls="dark">
+      <Head title="Buteurs probables cette semaine">{home ? 'Contre' : 'Chez'} les {(home ? g.away : g.home).nick}, {g.live ? 'match en cours' : g.long.charAt(0).toLowerCase() + g.long.slice(1)}.</Head>
+      <ol className="rail six" tabIndex={0} aria-label="Buteurs probables">
+        {list.map((s) => (
+          <li key={s.player_id || s.name} data-in=""><Shirt s={s} away={!home} cls="hang" /><b className="big">{pct(s.prob)}</b><span className="who"><b>{s.name}</b><span>{s.depth || s.position}, {int(s.season_tds)}{NB}TD</span><Balls form={s.form} /></span></li>
+        ))}
+      </ol>
+    </Sec>
+  );
+}
 
 export default function TeamPage({ params }) {
-  const rank = data.ranking.findIndex((x) => x.abbr === params.abbr);
-  if (rank < 0) notFound();
-  const t = data.ranking[rank];
-  const s = t.sim || {};
-  const current = new Set([...data.predictions.map((g) => g.game_id), ...Object.keys(archive)]);
-  const scorers = data.predictions.flatMap((g) => g.scorers || []).filter((x) => x.team === t.abbr);
-
+  if (!hasTeam(params.abbr)) notFound();
+  const t = team(params.abbr);
   return (
     <>
-      <Topbar />
-      <main className="wrap narrow">
-        <Link className="back" href="/saison">Course aux playoffs</Link>
-        <header className="team-head">
-          <Logo team={t} size={72} />
-          <div>
-            <h1>{t.name}</h1>
-            <p className="team-sub">
-              {t.record}, {t.division}. Force {t.power != null ? `${t.power >= 0 ? '+' : '−'}${num(Math.abs(t.power))} pts` : '—'} ({rank + 1}e), Elo {Math.round(t.elo)}. Attaque {t.off_rank ? `${t.off_rank}e` : '—'}, défense {t.def_rank ? `${t.def_rank}e` : '—'} (EPA).
-            </p>
-          </div>
-          <Sparkline values={t.history} width={120} height={36} color="var(--accent)" />
-        </header>
-
-        {t.sim && (
-          <section className="stats">
-            <div className="stat main"><span className="stat-label">Playoffs</span><span className="stat-big">{p(s.playoff)}</span>
-              <span className="stat-sub">{num(s.proj_wins)} victoires projetées</span>
-              {t.sim_history?.length > 1 && (
-                <span className="stat-sub spark-row" title="Chances de playoffs avant chaque semaine">
-                  <Sparkline values={t.sim_history.map((x) => x[1])} color="var(--accent)" width={110} height={24} />
-                  S{t.sim_history[0][0]} {p(t.sim_history[0][1])} → {p(t.sim_history.at(-1)[1])}
-                </span>
-              )}
-            </div>
-            <div className="stat"><span className="stat-label">Titre de division</span><span className="stat-big">{p(s.division)}</span><span className="stat-sub">Tête de série n°1 : {p(s.seed1)}</span></div>
-            <div className="stat"><span className="stat-label">Finale de conférence gagnée</span><span className="stat-big">{p(s.conf)}</span><span className="stat-sub">{t.conf}</span></div>
-            <div className="stat"><span className="stat-label">Super Bowl</span><span className="stat-big">{p(s.sb)}</span><span className="stat-sub">cote juste {s.sb > 0 ? num(100 / s.sb, 1) : '—'}</span></div>
-          </section>
-        )}
-
-        <section className="panel">
-          <h2>Calendrier</h2>
-          <p className="lede">Résultats et probabilité de victoire pour chaque match restant.</p>
-          <ul className="sched">
-            {(t.schedule || []).flatMap((g, i, arr) => {
-              const prev = i ? arr[i - 1].week : 0;
-              const byes = [];
-              for (let w = prev + 1; w < g.week; w++) byes.push({ bye: true, week: w });
-              return [...byes, g];
-            }).map((g) => g.bye ? (
-              <li key={`bye${g.week}`} className="bye"><span className="wk">S{g.week}</span><span className="team-sub">Semaine de repos</span><span /></li>
-            ) : (
-              <li key={g.game_id} className={g.result === 'V' ? 'w' : g.result === 'D' ? 'l' : ''}>
-                <span className="wk">S{g.week}</span>
-                <span className="opp">
-                  <span className="team-sub">{g.home ? 'contre' : 'à'}</span>
-                  {g.opp_logo ? <img className="logo" src={g.opp_logo} alt="" width="22" height="22" loading="lazy" /> : null}
-                  <Link href={`/equipe/${g.opp}`}>{g.opp_nick}</Link>
-                </span>
-                {g.result
-                  ? (
-                    <span className="res">
-                      <b>{g.result === 'V' ? 'Victoire' : g.result === 'D' ? 'Défaite' : 'Nul'}</b> {g.score}
-                      {current.has(g.game_id) && <Link href={`/match/${g.game_id}`} className="pk-link">Analyse</Link>}
-                    </span>
-                  )
-                  : (
-                    <span className="res">
-                      <span className="meter wide"><span style={{ width: `${g.prob}%` }} /></span>
-                      <b>{pct(g.prob)}</b>
-                      {current.has(g.game_id) && <Link href={`/match/${g.game_id}`} className="pk-link">Analyse</Link>}
-                    </span>
-                  )}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {scorers.length > 0 && (
-          <section className="panel">
-            <h2>Buteurs probables cette semaine</h2>
-            <ul className="flips">
-              {scorers.map((x) => (
-                <li key={x.player_id || x.name}>
-                  {x.headshot ? <img className="face" src={x.headshot} alt="" width="32" height="32" loading="lazy" /> : <span className="face" />}
-                  {x.name} <span className="team-sub">{x.position}, {x.season_tds} TD</span>
-                  <b>{pct(x.prob)}</b>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-      </main>
-      <Footer />
+      {/* La barre de navigation prend l’encre de l’équipe tant qu’elle est posée sur sa couleur */}
+      <style>{`.topbar{--nav:${t.ink}}`}</style>
+      <header className="thead" style={{ '--c': deep(t), '--i': t.ink }}>
+        <a className="back" href="/saison">Course aux playoffs</a>
+        <div className="thead-in">
+          <div className="thead-name"><TeamName name={t.name} up={t.up} /><p>{t.name}, {t.division}. {t.record}</p></div>
+          <Helmet abbr={t.abbr} cls="xl" big />
+        </div>
+        <dl className="thead-facts">
+          <div><dt>Force</dt><dd>{signed(t.power)}</dd><dd className="sub">{rang(t.rank, true)} sur {teams.length}</dd></div>
+          <div><dt>Note Elo</dt><dd>{int(t.elo)}</dd><dd className="sub">moyenne 1{NB}505</dd></div>
+          <div><dt>Attaque</dt><dd>{rang(t.off_rank, true)}</dd><dd className="sub">efficacité par jeu</dd></div>
+          <div><dt>Défense</dt><dd>{rang(t.def_rank, true)}</dd><dd className="sub">efficacité par jeu</dd></div>
+        </dl>
+      </header>
+      {t.sim && <Chances t={t} />}
+      <Schedule t={t} />
+      <Scorers t={t} />
     </>
   );
 }
