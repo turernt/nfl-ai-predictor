@@ -1,51 +1,34 @@
-import Link from 'next/link';
-import seasons from '../../data/seasons.json';
-import { Topbar, Footer, Logo, Sparkline } from '../ui';
-import { num } from '../lib';
+import { Helmet, Spark, TeamLink } from '@/components/bits';
+import { Head, Sec, Stat } from '@/components/ui';
+import { seasons } from '@/lib/data';
+import { NB, chance, dateFr, int, num, rate, signed } from '@/lib/format';
 
 export const metadata = { title: 'Archives des saisons' };
 
-const rate = (a, b) => (b ? `${num((a / b) * 100)}\u00a0%` : '—');
-const p = (x) => (x == null ? '—' : x >= 99.95 ? '>99\u00a0%' : x > 0 && x < 0.5 ? '<1\u00a0%' : `${Math.round(x)}\u00a0%`);
-
 function Season({ year, s }) {
-  const tr = s.tracking || {};
-  const confs = [...new Set(s.teams.map((t) => t.conf))].sort();
+  const tr = s.tracking || {}, sc = tr.scorers, v = tr.value, sim = s.simulation, list = s.teams || [];
   return (
-    <section className="panel season-card">
-      <h2>Saison {year}</h2>
-      <p className="lede">État après la semaine {s.week - 1 > 0 ? s.week - 1 : s.week}, mis à jour le {new Date(s.updated_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
-      <div className="stats">
-        <div className="stat main"><span className="stat-label">Pronostics publiés</span>
-          <span className="stat-big">{rate(tr.correct, tr.settled)}</span>
-          <span className="stat-sub">{tr.correct ?? 0} sur {tr.settled ?? 0}, Brier {tr.brier != null ? num(tr.brier, 3) : '—'}</span></div>
-        <div className="stat"><span className="stat-label">Buteurs affichés</span>
-          <span className="stat-big">{tr.scorers?.n ? rate(tr.scorers.hits, tr.scorers.n) : '—'}</span>
-          <span className="stat-sub">{tr.scorers?.n ? `${tr.scorers.hits} sur ${tr.scorers.n}, ${num(tr.scorers.expected, 0)} attendus` : 'aucun suivi'}</span></div>
-        <div className="stat"><span className="stat-label">Cotes signalées</span>
-          <span className="stat-big">{tr.value?.settled ? `${tr.value.units >= 0 ? '+' : '−'}${num(Math.abs(tr.value.units), 2)}\u00a0€` : '—'}</span>
-          <span className="stat-sub">{tr.value?.n ? `${tr.value.n} signalées, clôture ${tr.value.clv_avg != null ? num(tr.value.clv_avg, 1) : '—'}\u00a0%` : 'aucune'}</span></div>
-        <div className="stat"><span className="stat-label">Simulation rétrospective</span>
-          <span className="stat-big">{rate(s.simulation?.correct, s.simulation?.games)}</span>
-          <span className="stat-sub">{s.simulation?.correct} sur {s.simulation?.games}</span></div>
+    <Sec cls="chalk">
+      <Head title={`Saison ${year}`}>État après la semaine {Math.max(1, s.week - 1)}, mis à jour le {dateFr(s.updated_at, { day: 'numeric', month: 'long', year: 'numeric' })}.</Head>
+      <div className="stats four">
+        <Stat v={rate(tr.correct, tr.settled)} label="Pronostics publiés">{tr.correct ?? 0} sur {tr.settled ?? 0}, Brier {num(tr.brier, 3)}.</Stat>
+        <Stat v={rate(sc?.hits, sc?.n)} label="Buteurs affichés">{sc?.n ? `${sc.hits} sur ${int(sc.n)}, ${num(sc.expected, 0)} attendus.` : 'Aucun suivi.'}</Stat>
+        {v?.settled ? <Stat v={signed(v.units, 2, `${NB}€`)} label="Cotes signalées">{v.n} signalées, clôture {signed(v.clv_avg, 1, `${NB}%`)}.</Stat> : <Stat v={v?.n ?? 0} label="Cotes signalées">Au-dessus du juste prix.</Stat>}
+        <Stat v={rate(sim?.correct, sim?.games)} label="Simulation rétrospective">{sim?.correct ?? 0} sur {sim?.games ?? 0}.</Stat>
       </div>
-      <div className="two-col">
-        {confs.map((c) => (
+      <div className="two arch">
+        {[...new Set(list.map((t) => t.conf))].sort().map((c) => (
           <div key={c}>
-            <h3 className="col-title">{c} : chances de playoffs semaine par semaine</h3>
-            <ul className="flips">
-              {s.teams.filter((t) => t.conf === c).sort((a, b) => (b.playoff ?? 0) - (a.playoff ?? 0)).map((t) => (
-                <li key={t.abbr}>
-                  <Logo team={t} size={22} /> <Link href={`/equipe/${t.abbr}`}>{t.nick}</Link> <span className="team-sub">{t.record}</span>
-                  <Sparkline values={(t.history || []).map((x) => x[1])} color="var(--accent)" width={80} height={20} />
-                  <b>{p(t.playoff)}</b>
-                </li>
+            <h3 className="display sub">{c}</h3>
+            <ul className="lines">
+              {list.filter((t) => t.conf === c).sort((a, b) => (b.playoff ?? 0) - (a.playoff ?? 0)).map((t) => (
+                <li key={t.abbr}><Helmet abbr={t.abbr} /><span className="who"><TeamLink t={t} /><span>{t.record}</span></span><Spark values={(t.history || []).map((x) => x[1])} w={90} h={24} /><b>{chance(t.playoff)}</b></li>
               ))}
             </ul>
           </div>
         ))}
       </div>
-    </section>
+    </Sec>
   );
 }
 
@@ -53,18 +36,11 @@ export default function Archives() {
   const years = Object.keys(seasons).sort((a, b) => b - a);
   return (
     <>
-      <Topbar />
-      <main className="wrap narrow">
-        <header className="hero">
-          <div>
-            <h1>Archives des saisons</h1>
-            <p>Le bilan réel de chaque saison et l’évolution des chances de playoffs, conservés d’une année à l’autre.</p>
-          </div>
-        </header>
-        {years.length ? years.map((y) => <Season key={y} year={y} s={seasons[y]} />)
-          : <div className="empty">Aucune saison archivée pour l’instant.</div>}
-      </main>
-      <Footer />
+      <header className="plain">
+        <h1 className="display">Archives des saisons</h1>
+        <p>{years.length ? 'Le bilan réel de chaque saison et l’évolution des chances de playoffs, conservés d’une année à l’autre.' : 'Aucune saison archivée pour l’instant.'}</p>
+      </header>
+      {years.map((y) => <Season key={y} year={y} s={seasons[y]} />)}
     </>
   );
 }
