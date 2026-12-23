@@ -102,6 +102,16 @@ def load_roster_status(season: int) -> pd.DataFrame | None:
     return df[["team", "gsis_id", "full_name", "position", "status"]].dropna(subset=["gsis_id"])
 
 
+def load_jersey_numbers(season: int) -> dict:
+    """{player_id: numéro de maillot} d'après l'effectif de la saison (vide si indisponible)."""
+    try:
+        df = nfl.load_rosters([season]).to_pandas().dropna(subset=["gsis_id", "jersey_number"])
+        return {pid: int(n) for pid, n in zip(df["gsis_id"], df["jersey_number"])}
+    except Exception as e:   # décoratif : le site affiche alors les derniers numéros connus
+        logger.warning("Numéros de maillot indisponibles : %s", e)
+        return {}
+
+
 STATUS_ORDER = {"Out": 0, "Doubtful": 1, "Questionable": 2}
 INJURY_FR = {"knee": "genou", "hamstring": "ischio-jambiers", "ankle": "cheville", "shoulder": "épaule", "hip": "hanche",
              "groin": "aine", "foot": "pied", "concussion": "commotion", "calf": "mollet", "quadricep": "quadriceps",
