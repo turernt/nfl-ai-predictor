@@ -26,7 +26,7 @@ function Chances({ t }) {
           <Stat v={chance(s.playoff)} label="Playoffs">{h.length > 1 && `${chance(h[0][1])} avant la ${weekLabel(h[0][0]).replace('Semaine', 'semaine')}.`}</Stat>
           <Stat v={chance(s.division)} label="Titre de division">Tête de série n° 1 : {chance(s.seed1)}.</Stat>
           <Stat v={chance(s.conf)} label={`Finale ${t.conf} gagnée`} />
-          <Stat v={chance(s.sb)} label="Super Bowl">Cote juste {s.sb > 0 ? num(100 / s.sb) : '—'}.</Stat>
+          <Stat v={chance(s.sb)} label="Super Bowl">{s.sb > 0 && `Cote juste ${num(100 / s.sb)}.`}</Stat>
         </div>
         {h.length > 1 && (
           <div className="hist" data-in="">
