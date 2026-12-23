@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:19:13+00:00",
+  "generated_at": "2026-12-23T09:53:04+00:00",
   "season": 2026,
   "week": 16,
   "week_label": "Semaine 16",
@@ -12578,10 +12578,10 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 11,
-        "wind_kmh": 25,
-        "precip_prob": 99,
-        "windy": true
+        "temp_c": 14,
+        "wind_kmh": 14,
+        "precip_prob": 100,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -12706,7 +12706,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -12761,7 +12761,7 @@
       "model_spread": -4.2,
       "model_prob_home": 64.1,
       "vegas_spread": -3.5,
-      "vegas_total": 48.5,
+      "vegas_total": 47.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -13041,7 +13041,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-          "prob": 48.2,
+          "prob": 47.3,
           "season_tds": 13,
           "status": null,
           "games": 13,
@@ -13108,7 +13108,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdrq7yje01g4fvsikoga",
-          "prob": 41.5,
+          "prob": 40.8,
           "season_tds": 7,
           "status": null,
           "games": 9,
@@ -13175,7 +13175,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",
-          "prob": 39.7,
+          "prob": 38.8,
           "season_tds": 5,
           "status": null,
           "games": 6,
@@ -13242,7 +13242,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqxetflykjn9clz04k68",
-          "prob": 37.2,
+          "prob": 36.4,
           "season_tds": 5,
           "status": null,
           "games": 14,
@@ -13309,7 +13309,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tumeg4d32sirkab2xzu5",
-          "prob": 35.6,
+          "prob": 34.7,
           "season_tds": 11,
           "status": null,
           "games": 14,
@@ -13376,7 +13376,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbjki6b0swksr7mk17wk",
-          "prob": 34.0,
+          "prob": 33.2,
           "season_tds": 8,
           "status": null,
           "games": 14,
@@ -13443,7 +13443,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
-          "prob": 29.9,
+          "prob": 29.2,
           "season_tds": 6,
           "status": null,
           "games": 14,
@@ -13510,7 +13510,7 @@
           "team": "GB",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5",
-          "prob": 23.3,
+          "prob": 22.7,
           "season_tds": 4,
           "status": null,
           "games": 14,
@@ -13577,7 +13577,7 @@
           "team": "CHI",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdeidev1typrqjijtb3a",
-          "prob": 21.0,
+          "prob": 20.5,
           "season_tds": 3,
           "status": null,
           "games": 11,
@@ -13644,7 +13644,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/trqs4qje1ctnwxs9shwd",
-          "prob": 18.6,
+          "prob": 18.1,
           "season_tds": 2,
           "status": null,
           "games": 14,
@@ -13711,7 +13711,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ityat7ltppdxe9t0imjd",
-          "prob": 17.0,
+          "prob": 16.5,
           "season_tds": 1,
           "status": null,
           "games": 9,
@@ -13778,7 +13778,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/snmedlu4ra62snufe1qg",
-          "prob": 12.6,
+          "prob": 12.2,
           "season_tds": 1,
           "status": null,
           "games": 9,
@@ -13847,8 +13847,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 1,
-        "wind_kmh": 22,
+        "temp_c": 0,
+        "wind_kmh": 23,
         "precip_prob": 0,
         "windy": true
       },
@@ -15116,9 +15116,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 8,
+        "temp_c": 9,
         "wind_kmh": 7,
-        "precip_prob": 0,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -16365,9 +16365,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 6,
-        "wind_kmh": 7,
-        "precip_prob": 12,
+        "temp_c": 7,
+        "wind_kmh": 18,
+        "precip_prob": 15,
         "windy": false
       },
       "round": null,
@@ -17635,8 +17635,8 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 7,
-        "wind_kmh": 18,
-        "precip_prob": 2,
+        "wind_kmh": 17,
+        "precip_prob": 5,
         "windy": false
       },
       "round": null,
@@ -20168,9 +20168,9 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 7,
-        "wind_kmh": 10,
-        "precip_prob": 33,
+        "temp_c": 8,
+        "wind_kmh": 17,
+        "precip_prob": 46,
         "windy": false
       },
       "round": null,
@@ -20631,7 +20631,7 @@
           "team": "BAL",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tm79x0iknqg6hms3ypyt",
-          "prob": 44.1,
+          "prob": 44.7,
           "season_tds": 14,
           "status": null,
           "games": 14,
@@ -20698,7 +20698,7 @@
           "team": "BAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xzhto2dejy2pflkfx40c",
-          "prob": 28.3,
+          "prob": 28.6,
           "season_tds": 5,
           "status": null,
           "games": 13,
@@ -20899,7 +20899,7 @@
           "team": "BAL",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fuodbrwvianete2gy5ag",
-          "prob": 24.1,
+          "prob": 24.4,
           "season_tds": 3,
           "status": null,
           "games": 14,
@@ -21167,7 +21167,7 @@
           "team": "BAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gjezd2a8imfrxyv16wuj",
-          "prob": 16.3,
+          "prob": 16.6,
           "season_tds": 0,
           "status": null,
           "games": 8,
@@ -21296,79 +21296,12 @@
           "scored_last": 2
         },
         {
-          "player_id": "00-0036550",
-          "name": "Rashod Bateman",
-          "team": "BAL",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gtktmsfcxc1eijwpwzyq",
-          "prob": 14.7,
-          "season_tds": 2,
-          "status": null,
-          "games": 13,
-          "snap": 69,
-          "xtd": 0.09,
-          "depth": "WR5",
-          "form": [
-            {
-              "week": 9,
-              "opp": "JAX",
-              "car": 0,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 6,
-              "td": 0,
-              "snap": 62
-            },
-            {
-              "week": 10,
-              "opp": "LAC",
-              "car": 0,
-              "tgt": 5,
-              "rec": 3,
-              "yds": 42,
-              "td": 0,
-              "snap": 91
-            },
-            {
-              "week": 11,
-              "opp": "CAR",
-              "car": 0,
-              "tgt": 6,
-              "rec": 2,
-              "yds": 67,
-              "td": 1,
-              "snap": 91
-            },
-            {
-              "week": 12,
-              "opp": "HOU",
-              "car": 0,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 69
-            },
-            {
-              "week": 15,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 2,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 61
-            }
-          ],
-          "scored_last": 1
-        },
-        {
           "player_id": "00-0034753",
           "name": "Mark Andrews",
           "team": "BAL",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u4xzz7tclch0tpzm9hhz",
-          "prob": 12.9,
+          "prob": 13.2,
           "season_tds": 1,
           "status": null,
           "games": 14,
@@ -21428,6 +21361,73 @@
             }
           ],
           "scored_last": 0
+        },
+        {
+          "player_id": "00-0040887",
+          "name": "Josh Cuevas",
+          "team": "BAL",
+          "position": "TE",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/maktufaiogxfm5ewjsi9",
+          "prob": 11.3,
+          "season_tds": 3,
+          "status": null,
+          "games": 11,
+          "snap": 22,
+          "xtd": 0.22,
+          "depth": "TE3",
+          "form": [
+            {
+              "week": 9,
+              "opp": "JAX",
+              "car": 0,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 0,
+              "td": 0,
+              "snap": 16
+            },
+            {
+              "week": 10,
+              "opp": "LAC",
+              "car": 0,
+              "tgt": 3,
+              "rec": 3,
+              "yds": 37,
+              "td": 0,
+              "snap": 16
+            },
+            {
+              "week": 11,
+              "opp": "CAR",
+              "car": 0,
+              "tgt": 3,
+              "rec": 1,
+              "yds": 8,
+              "td": 0,
+              "snap": 23
+            },
+            {
+              "week": 14,
+              "opp": "TB",
+              "car": 0,
+              "tgt": 4,
+              "rec": 4,
+              "yds": 25,
+              "td": 2,
+              "snap": 26
+            },
+            {
+              "week": 15,
+              "opp": "PIT",
+              "car": 0,
+              "tgt": 0,
+              "rec": 0,
+              "yds": 0,
+              "td": 0,
+              "snap": 19
+            }
+          ],
+          "scored_last": 1
         }
       ],
       "commentary": "Avantage Ravens (57 %), à domicile.",
@@ -21437,9 +21437,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 9,
-        "precip_prob": 8,
+        "temp_c": 8,
+        "wind_kmh": 11,
+        "precip_prob": 6,
         "windy": false
       },
       "round": null,
@@ -22706,9 +22706,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 27,
-        "wind_kmh": 4,
-        "precip_prob": 18,
+        "temp_c": 28,
+        "wind_kmh": 13,
+        "precip_prob": 42,
         "windy": false
       },
       "round": null,
@@ -23295,7 +23295,7 @@
           "team": "ARI",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/psasp10nn5pcvkli9kil",
-          "prob": 34.3,
+          "prob": 34.6,
           "season_tds": 7,
           "status": null,
           "games": 14,
@@ -23429,7 +23429,7 @@
           "team": "ARI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sp9lhhmpv4qy3xy2msxd",
-          "prob": 32.3,
+          "prob": 32.6,
           "season_tds": 5,
           "status": null,
           "games": 14,
@@ -23563,7 +23563,7 @@
           "team": "ARI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hmaylhc9nc2zmqjdw1ib",
-          "prob": 23.8,
+          "prob": 24.0,
           "season_tds": 3,
           "status": null,
           "games": 5,
@@ -23764,7 +23764,7 @@
           "team": "ARI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mjxnlzlnnwlfqayeybut",
-          "prob": 16.1,
+          "prob": 16.3,
           "season_tds": 0,
           "status": null,
           "games": 9,
@@ -23831,7 +23831,7 @@
           "team": "ARI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mxwpoysyvficq6vgvcdq",
-          "prob": 15.6,
+          "prob": 15.7,
           "season_tds": 1,
           "status": null,
           "games": 5,
@@ -23898,7 +23898,7 @@
           "team": "ARI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eep30drknwucjdj6tivh",
-          "prob": 14.7,
+          "prob": 14.8,
           "season_tds": 1,
           "status": null,
           "games": 12,
@@ -25232,8 +25232,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 9,
-        "wind_kmh": 1,
+        "temp_c": 7,
+        "wind_kmh": 8,
         "precip_prob": 2,
         "windy": false
       },
@@ -26501,9 +26501,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 6,
-        "wind_kmh": 10,
-        "precip_prob": 23,
+        "temp_c": 5,
+        "wind_kmh": 7,
+        "precip_prob": 14,
         "windy": false
       },
       "round": null,
@@ -28905,7 +28905,7 @@
           "games": 14,
           "snap": 63,
           "xtd": 0.15,
-          "depth": "WR3",
+          "depth": "WR2",
           "form": [
             {
               "week": 11,
@@ -28972,7 +28972,7 @@
           "games": 15,
           "snap": 45,
           "xtd": 0.24,
-          "depth": "WR2",
+          "depth": "WR3",
           "form": [
             {
               "week": 11,
@@ -29036,7 +29036,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 7,
-        "wind_kmh": 10,
+        "wind_kmh": 12,
         "precip_prob": 0,
         "windy": false
       },
@@ -29076,16 +29076,16 @@
             "available": true
           },
           {
-            "player_id": "00-0038997",
-            "name": "Josh Downs",
+            "player_id": "00-0039894",
+            "name": "Xavier Worthy",
             "pos": "WR",
             "rank": 2,
             "status": null,
             "available": true
           },
           {
-            "player_id": "00-0039894",
-            "name": "Xavier Worthy",
+            "player_id": "00-0038997",
+            "name": "Josh Downs",
             "pos": "WR",
             "rank": 3,
             "status": null,
@@ -30297,7 +30297,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 13,
-        "wind_kmh": 5,
+        "wind_kmh": 11,
         "precip_prob": 0,
         "windy": false
       },
@@ -32943,7 +32943,7 @@
     "type": "consensus",
     "games": 16,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-23T02:19:09+00:00",
     "credits": "356"
   },
@@ -43385,7 +43385,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-23T02:19:13+00:00",
+    "generated_at": "2026-12-23T09:53:04+00:00",
     "spread_sd": {
       "best_sd": 11.25,
       "games": 2973

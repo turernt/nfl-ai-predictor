@@ -9584,7 +9584,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 76.2,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0040583",
@@ -9658,11 +9658,7 @@
      "team": "PHI",
      "prob": 9.0
     }
-   ],
-   "wind_total": {
-    "line": 36.5,
-    "wind": 25
-   }
+   ]
   },
   "2026_16_GB_CHI": {
    "season": 2026,
@@ -9678,84 +9674,84 @@
     "book": "PMU (FR)"
    },
    "close_prob": 63.0,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036275",
      "name": "D'Andre Swift",
      "team": "CHI",
-     "prob": 48.2
+     "prob": 47.3
     },
     {
      "id": "00-0040236",
      "name": "Kyle Monangai",
      "team": "CHI",
-     "prob": 41.5
+     "prob": 40.8
     },
     {
      "id": "00-0035700",
      "name": "Josh Jacobs",
      "team": "GB",
-     "prob": 39.7
+     "prob": 38.8
     },
     {
      "id": "00-0039919",
      "name": "Rome Odunze",
      "team": "CHI",
-     "prob": 37.2
+     "prob": 36.4
     },
     {
      "id": "00-0038124",
      "name": "Christian Watson",
      "team": "GB",
-     "prob": 35.6
+     "prob": 34.7
     },
     {
      "id": "00-0040667",
      "name": "Matthew Golden",
      "team": "GB",
-     "prob": 34.0
+     "prob": 33.2
     },
     {
      "id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
-     "prob": 29.9
+     "prob": 29.2
     },
     {
      "id": "00-0036264",
      "name": "Jordan Love",
      "team": "GB",
-     "prob": 23.3
+     "prob": 22.7
     },
     {
      "id": "00-0040126",
      "name": "Colston Loveland",
      "team": "CHI",
-     "prob": 21.0
+     "prob": 20.5
     },
     {
      "id": "00-0032464",
      "name": "Kalif Raymond",
      "team": "CHI",
-     "prob": 18.6
+     "prob": 18.1
     },
     {
      "id": "00-0038685",
      "name": "Chris Brooks",
      "team": "GB",
-     "prob": 17.0
+     "prob": 16.5
     },
     {
      "id": "00-0040009",
      "name": "Savion Williams",
      "team": "GB",
-     "prob": 12.6
+     "prob": 12.2
     }
    ],
    "wind_total": {
-    "line": 48.5,
-    "wind": 22
+    "line": 47.5,
+    "wind": 23
    }
   },
   "2026_16_BUF_DEN": {
@@ -9772,7 +9768,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 61.7,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -9862,7 +9858,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 64.1,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0039165",
@@ -9952,7 +9948,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 75.4,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -10042,7 +10038,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 74.8,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036322",
@@ -10132,7 +10128,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 58.3,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0039361",
@@ -10222,19 +10218,19 @@
     "book": "PMU (FR)"
    },
    "close_prob": 57.4,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0032764",
      "name": "Derrick Henry",
      "team": "BAL",
-     "prob": 44.1
+     "prob": 44.7
     },
     {
      "id": "00-0039064",
      "name": "Zay Flowers",
      "team": "BAL",
-     "prob": 28.3
+     "prob": 28.6
     },
     {
      "id": "00-0040784",
@@ -10252,7 +10248,7 @@
      "id": "00-0034975",
      "name": "Justice Hill",
      "team": "BAL",
-     "prob": 24.1
+     "prob": 24.4
     },
     {
      "id": "00-0040663",
@@ -10276,7 +10272,7 @@
      "id": "00-0040870",
      "name": "Ja'Kobi Lane",
      "team": "BAL",
-     "prob": 16.3
+     "prob": 16.6
     },
     {
      "id": "00-0036407",
@@ -10285,16 +10281,16 @@
      "prob": 15.7
     },
     {
-     "id": "00-0036550",
-     "name": "Rashod Bateman",
-     "team": "BAL",
-     "prob": 14.7
-    },
-    {
      "id": "00-0034753",
      "name": "Mark Andrews",
      "team": "BAL",
-     "prob": 12.9
+     "prob": 13.2
+    },
+    {
+     "id": "00-0040887",
+     "name": "Josh Cuevas",
+     "team": "BAL",
+     "prob": 11.3
     }
    ]
   },
@@ -10312,7 +10308,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 66.5,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0040666",
@@ -10402,7 +10398,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 71.2,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036973",
@@ -10420,7 +10416,7 @@
      "id": "00-0037744",
      "name": "Trey McBride",
      "team": "ARI",
-     "prob": 34.3
+     "prob": 34.6
     },
     {
      "id": "00-0037239",
@@ -10432,7 +10428,7 @@
      "id": "00-0037263",
      "name": "Tyler Allgeier",
      "team": "ARI",
-     "prob": 32.3
+     "prob": 32.6
     },
     {
      "id": "00-0039373",
@@ -10444,7 +10440,7 @@
      "id": "00-0041070",
      "name": "Reggie Virgil",
      "team": "ARI",
-     "prob": 23.8
+     "prob": 24.0
     },
     {
      "id": "00-0033906",
@@ -10462,19 +10458,19 @@
      "id": "00-0037157",
      "name": "Bam Knight",
      "team": "ARI",
-     "prob": 16.1
+     "prob": 16.3
     },
     {
      "id": "00-0041368",
      "name": "Harrison Wallace III",
      "team": "ARI",
-     "prob": 15.6
+     "prob": 15.7
     },
     {
      "id": "00-0036646",
      "name": "Simi Fehoko",
      "team": "ARI",
-     "prob": 14.7
+     "prob": 14.8
     }
    ]
   },
@@ -10492,7 +10488,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 54.4,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036875",
@@ -10582,7 +10578,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 59.8,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -10672,7 +10668,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 58.2,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0035261",
@@ -10762,7 +10758,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 62.0,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0033280",
@@ -10852,7 +10848,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 65.6,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -10942,7 +10938,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 70.6,
-   "closed_at": "2026-12-23T02:19+00:00",
+   "closed_at": "2026-12-23T09:53+00:00",
    "scorers": [
     {
      "id": "00-0039139",
