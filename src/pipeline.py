@@ -16,7 +16,7 @@ from src.ingestion.odds import get_odds, consensus, find as find_odds
 from src.models.season_sim import simulate
 from src.models.devig import shin, quarter_kelly
 from src.models import market_ratings
-from src.ingestion.loader import load_injury_details
+from src.ingestion.loader import load_injury_details, load_jersey_numbers
 from src.ingestion.weather import forecast, kickoff_utc
 from src.tracking import update_log, summarize
 from src import studies as studies_mod
@@ -236,6 +236,18 @@ def settle(a: dict, played: pd.DataFrame, td: dict, stats_teams: set) -> None:
     if (wk, a["home"]["abbr"]) in stats_teams and (wk, a["away"]["abbr"]) in stats_teams:
         for s in a.get("scorers", []):
             s["scored"] = bool(td.get((wk, s.get("player_id")), 0) > 0)
+
+
+def jersey_numbers(games: list[dict], season: int) -> dict:
+    """Numéros des joueurs cités sur le site ; un numéro déjà connu est gardé si la source ne le donne plus."""
+    try:
+        known = json.loads((DATA_DIR / "jerseys.json").read_text())
+    except (FileNotFoundError, ValueError):
+        known = {}
+    cited = {s.get("player_id") for p in games for s in p.get("scorers", [])}
+    cited |= {x["player_id"] for p in games for side in (p.get("lineup") or {}).values() for x in side}
+    known.update(load_jersey_numbers(season))
+    return {pid: known[pid] for pid in sorted(x for x in cited if isinstance(x, str)) if pid in known}
 
 
 def run_pipeline() -> dict:
@@ -627,10 +639,12 @@ def run_pipeline() -> dict:
     (DATA_DIR / "predictions.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2, default=lambda o: o.item() if hasattr(o, "item") else str(o)))
     pd.DataFrame(ranking)[["abbr", "name", "elo"]].to_csv(DATA_DIR / "team_elos.csv", index=False)
     cur_sched.to_csv(DATA_DIR / "schedules.csv", index=False)
+    (DATA_DIR / "jerseys.json").write_text(json.dumps(jersey_numbers([*predictions, *archive.values()], season), separators=(",", ":")))
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
     shutil.copy(DATA_DIR / "predictions.json", WEB_DATA_DIR / "predictions.json")
     shutil.copy(DATA_DIR / "archive.json", WEB_DATA_DIR / "archive.json")
     shutil.copy(DATA_DIR / "seasons.json", WEB_DATA_DIR / "seasons.json")
+    shutil.copy(DATA_DIR / "jerseys.json", WEB_DATA_DIR / "jerseys.json")
     logger.info("Saison %s, semaine %s : %d prédictions ; bilan %s/%s (modèle seul %s)",
                 season, week, len(predictions), summary["correct"], summary["games"], summary["model_correct"])
     return payload
