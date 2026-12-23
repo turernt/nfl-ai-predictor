@@ -27,8 +27,18 @@ Prédictions NFL hebdomadaires (probabilités de victoire, scores projetés, but
    `data/predictions.json`, `data/team_elos.csv`, `data/schedules.csv` (+ copie dans `web/data/`).
 3. Le workflow commit les données puis déclenche un redéploiement **Vercel** (Deploy Hook).
 4. Le site Next.js (`web/`) est généré statiquement à partir du JSON : aucune dépendance à l’API, aucun temps de réveil.
-5. Pages : accueil (cartes filtrables), `/pronostics`, `/saison` (course aux playoffs, 10 000 simulations), `/equipe/[abbr]` (calendrier et chances par équipe), `/match/[id]` (analyse, cotes, mouvement du marché), `/bilan` (historique et rendement en euros).
+5. Pages : accueil (terrain animé et matchs filtrables), `/pronostics`, `/saison` (course aux playoffs, 10 000 simulations), `/equipe/[abbr]` (calendrier et chances par équipe), `/match/[id]` (analyse, cotes, mouvement du marché), `/bilan` (historique et rendement en euros).
 6. L’**API FastAPI** (optionnelle, Hugging Face Spaces) expose les mêmes données et un endpoint de simulation de match.
+
+## Design du site (`web/`)
+
+L'idée : un terrain de 100 yards représente 100 % de chances, et chaque équipe occupe autant de yards que sa probabilité de victoire. La ligne jaune marque 70 %.
+
+- `app/` : les pages (composants serveur) et `globals.css` (couleurs et mise en page). `components/` : casques, maillots, statistiques. `client/` : tout ce qui bouge (terrain, couloirs des matchs, graphiques, passage d'une page à l'autre dans `Navigation.jsx`).
+- `lib/data.js` prépare les données du pipeline pour toutes les pages, `lib/teams.js` contient les couleurs des 32 équipes, `lib/format.js` les formats français.
+- Les liens internes sont de simples `<a>` : `client/Navigation.jsx` les prend en charge (préchargement et transition).
+- Images créées pour le site (`public/img/`) : aucun logo ni aucune photo de la NFL. Polices Anybody et Barlow (licence OFL) dans `app/fonts/`.
+- `data/jerseys.json` : numéros des joueurs cités, écrits par le pipeline d'après les effectifs nflverse. Un numéro manquant laisse simplement le maillot sans numéro.
 
 ## Cotes de plusieurs bookmakers (facultatif, gratuit)
 
