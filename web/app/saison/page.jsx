@@ -1,159 +1,130 @@
-import Link from 'next/link';
-import data from '../../data/predictions.json';
-import { Topbar, Footer, Logo, Sparkline } from '../ui';
-import { num } from '../lib';
+import { Helmet, Spark, TeamLink } from '@/components/bits';
+import { Calib, Head, Photo, Sec, Split } from '@/components/ui';
+import { D, matchHref, team, teams, weekLabel } from '@/lib/data';
+import { NB, chance, num, pct } from '@/lib/format';
 
 export const metadata = {
   title: 'Course aux playoffs',
-  description: 'Chances de playoffs, de titre de division et de Super Bowl pour les 32 équipes, sur 10 000 simulations de la fin de saison.',
+  description: 'Chances de playoffs, de titre de division et de Super Bowl pour les 32 équipes, sur 10 000 simulations de la fin de saison.',
 };
 
-const p = (x) => (x == null ? '—' : x >= 99.95 ? '>99\u00a0%' : x > 0 && x < 0.5 ? '<1\u00a0%' : `${Math.round(x)}\u00a0%`);
+const SEEDS = 7;   // places qualificatives par conférence
 
-function Cell({ v, strong }) {
+function Row({ t, conf }) {
+  const s = t.sim, w = s.if_win, l = s.if_lose, swing = w != null && l != null && w - l >= 1;
   return (
-    <td className={`heat ${strong ? 'strong' : ''}`} style={{ '--h': `${Math.min(v ?? 0, 100)}%` }}>
-      <span>{p(v)}</span>
-    </td>
+    <li className="ct">
+      <span className="ct-id"><Helmet abbr={t.abbr} /><span className="who"><TeamLink t={t} /><span>{t.record}, {t.division?.replace(`${conf} `, '')}</span></span></span>
+      <span className="ct-w" data-l="Victoires">{num(s.proj_wins)}</span>
+      <span className="ct-p">
+        <b>{chance(s.playoff)}</b>
+        <span className="road" style={{ '--c': t.paint }}><i className="bar" style={{ '--v': `${s.playoff}%` }} />{swing && <i className="sw" style={{ left: `${l}%`, width: `${w - l}%` }} />}</span>
+        <span className="sw-t">{swing ? `${chance(l)} si défaite, ${chance(w)} si victoire` : s.playoff >= 99.5 ? 'Qualifiés dans presque toutes les simulations' : ''}</span>
+      </span>
+      <span className="ct-s"><Spark values={(t.sim_history || []).map((x) => x[1])} w={96} h={26} /></span>
+      <span data-l="Division">{chance(s.division)}</span><span data-l="N° 1">{chance(s.seed1)}</span><span data-l="Super Bowl"><b>{chance(s.sb)}</b></span>
+    </li>
   );
 }
 
-function ConfTable({ conf, teams }) {
-  const rows = teams.filter((t) => t.conf === conf && t.sim).sort((a, b) => b.sim.playoff - a.sim.playoff || b.sim.proj_wins - a.sim.proj_wins);
+function Conference({ name, list }) {
+  const rows = list.filter((t) => t.conf === name).sort((a, b) => b.sim.playoff - a.sim.playoff || b.sim.proj_wins - a.sim.proj_wins);
+  const alive = rows.filter((t) => t.sim.playoff >= 0.05), gone = rows.filter((t) => t.sim.playoff < 0.05);
   return (
-    <section className="panel">
-      <h2>{conf}</h2>
-      <div className="table-scroll">
-        <table className="sim">
-          <thead>
-            <tr>
-              <th className="t-left">Équipe</th><th>Bilan</th><th>Victoires projetées</th><th>Playoffs</th>
-              <th>Évolution</th><th>Si victoire</th><th>Si défaite</th><th>Division</th><th>N°1</th><th>Super Bowl</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((t, i) => (
-              <tr key={t.abbr} className={i === 6 ? 'cut' : ''}>
-                <th scope="row" className="t-left"><span className="team-cell"><Logo team={t} size={22} /><Link href={`/equipe/${t.abbr}`}>{t.nick}</Link><span className="team-sub">{t.division?.replace(`${conf} `, '')}</span></span></th>
-                <td>{t.record}</td>
-                <td>{num(t.sim.proj_wins)}</td>
-                <Cell v={t.sim.playoff} strong />
-                <td><Sparkline values={(t.sim_history || []).map((x) => x[1])} color="var(--accent)" width={64} height={20} /></td>
-                <td className="muted">{t.sim.if_win != null ? p(t.sim.if_win) : ''}</td>
-                <td className="muted">{t.sim.if_lose != null ? p(t.sim.if_lose) : ''}</td>
-                <Cell v={t.sim.division} />
-                <Cell v={t.sim.seed1} />
-                <Cell v={t.sim.sb} />
-              </tr>
-            ))}
-          </tbody>
-        </table>
+    <div className="conf">
+      <h2 className="display" data-in="">{name}</h2>
+      <div className="conf-head" aria-hidden="true"><span>Équipe</span><span>Victoires projetées</span><span>Chances de playoffs</span><span>Évolution</span><span>Division</span><span>N° 1</span><span>Super Bowl</span></div>
+      <ol data-go="0.12">
+        {alive.slice(0, SEEDS).map((t) => <Row key={t.abbr} t={t} conf={name} />)}
+        {alive.length > SEEDS && <li className="cut"><span>Sept places qualificatives</span></li>}
+        {alive.slice(SEEDS).map((t) => <Row key={t.abbr} t={t} conf={name} />)}
+      </ol>
+      {gone.length > 0 && (
+        <div className="gone">
+          <p>Jamais qualifiés dans les simulations</p>
+          <ul>{gone.map((t) => <li key={t.abbr}><Helmet abbr={t.abbr} /><span className="who"><TeamLink t={t} /><span>{t.record}, {num(t.sim.proj_wins)} victoires projetées</span></span></li>)}</ul>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// Tableau des phases finales : score une fois joué, probabilité avant
+function Bracket({ list }) {
+  const rounds = [...new Set(list.map((g) => g.round))];
+  return (
+    <Sec cls="chalk">
+      <Head title="Phases finales">Un tour après l’autre, jusqu’au Super Bowl.</Head>
+      <div className="rounds">
+        {rounds.map((r) => (
+          <div key={r} data-in="">
+            <h3 className="display sub">{r}</h3>
+            <ul>
+              {list.filter((g) => g.round === r).map((g) => {
+                const a = team(g.away), h = team(g.home), url = matchHref(g.game_id), won = g.score && (g.score.away > g.score.home ? a : h);
+                const text = `${a.nick}${g.score ? ` ${g.score.away}` : ''}, ${h.nick}${g.score ? ` ${g.score.home}` : ''}`;
+                const note = won ? `Victoire des ${won.nick}` : g.prob_home != null ? `${g.prob_home >= 50 ? h.nick : a.nick} à ${pct(Math.max(g.prob_home, 100 - g.prob_home))}` : 'À venir';
+                return (
+                  <li key={g.game_id}>
+                    <Helmet abbr={a.abbr} cls={won && won !== a ? 'off' : ''} /><span className="who"><b>{url ? <a className="go-m" href={url}>{text}</a> : text}</b><span>{note}</span></span><Helmet abbr={h.abbr} cls={`flip ${won && won !== h ? 'off' : ''}`} />
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
       </div>
-    </section>
+    </Sec>
   );
 }
 
 export default function Saison() {
-  const { season, week, ranking } = data;
-  const withSim = ranking.filter((t) => t.sim);
-  const favs = [...withSim].sort((a, b) => b.sim.sb - a.sim.sb).slice(0, 8);
-  const confs = [...new Set(withSim.map((t) => t.conf))].sort();
-  const post = data.postseason || [];
-  const byAbbr = Object.fromEntries(ranking.map((t) => [t.abbr, t]));
-  const rounds = [...new Set(post.map((g) => g.round))];
-
+  const list = teams.filter((t) => t.sim), favs = [...list].sort((a, b) => b.sim.sb - a.sim.sb).slice(0, 8), top = favs[0]?.sim.sb || 1;
+  const confs = [...new Set(list.map((t) => t.conf))].sort(), post = D.postseason || [], pb = D.studies?.playoff_backtest;
   return (
     <>
-      <Topbar current="Playoffs" />
-      <main className="wrap">
-        <header className="hero">
-          <div>
-            <h1>Course aux playoffs {season}</h1>
-            <p>
-              10 000 simulations de la fin de saison, avant la semaine {week}. Chaque simulation joue tous les matchs restants
-              selon la force des équipes (Elo et efficacité par jeu, cotes du marché pour la semaine en cours), puis les playoffs
-              au format NFL : 7 qualifiés par conférence, le n°1 exempté du premier tour.
-            </p>
-          </div>
-        </header>
-
-        {favs.length > 0 && (
-          <section className="panel">
-            <h2>Favoris pour le Super Bowl</h2>
-            <ol className="sb-favs">
-              {favs.map((t) => (
+      <Photo img="poteaux" title={<>La course aux{NB}playoffs</>} pos="72% 25%" posm="78% 0%">
+        <p>
+          {list.length
+            ? `10 000 simulations de la fin de saison ${D.season}, avant la ${weekLabel(D.week).replace('Semaine', 'semaine')}. Chacune joue tous les matchs restants selon la force des équipes, puis les playoffs au format NFL : sept qualifiés par conférence, le n° 1 exempté du premier tour.`
+            : post.length ? `Saison régulière ${D.season} terminée : place aux matchs à élimination directe.`
+              : 'Les chances de playoffs reviendront avec le calendrier de la prochaine saison.'}
+        </p>
+      </Photo>
+      {post.length > 0 && <Bracket list={post} />}
+      {list.length > 0 && (
+        <>
+          <Sec cls={post.length ? 'white' : 'chalk'}>
+            <Head title={<>Favoris pour le Super{NB}Bowl</>}>Part des simulations où l’équipe remporte le titre. La cote juste est celle qui correspond exactement à cette probabilité.</Head>
+            <ol className="pillars" data-go="0.12">
+              {favs.map((t, i) => (
                 <li key={t.abbr}>
-                  <Logo team={t} size={36} />
-                  <span className="sb-fav-name">{t.nick}<span className="team-sub">{t.record}</span></span>
-                  <b>{p(t.sim.sb)}</b>
-                  <span className="team-sub">cote juste {t.sim.sb > 0 ? num(100 / t.sim.sb, 1) : '—'}</span>
+                  <a href={`/equipe/${t.abbr}`} style={{ '--h': (t.sim.sb / top) * 100, '--c': t.paint, '--k': i }}>
+                    <span className="pl-top"><b className="big">{chance(t.sim.sb)}</b><Helmet abbr={t.abbr} /></span><i />
+                    <span className="who"><b>{t.nick}</b><span>{t.record}</span><span>cote juste {t.sim.sb > 0 ? num(100 / t.sim.sb) : '—'}</span></span>
+                  </a>
                 </li>
               ))}
             </ol>
-          </section>
-        )}
-
-        {confs.map((c) => <ConfTable key={c} conf={c} teams={withSim} />)}
-
-        {data.studies?.playoff_backtest && (() => {
-          const pb = data.studies.playoff_backtest;
-          return (
-            <section className="panel">
-              <h2>Fiabilité vérifiée</h2>
-              <p className="lede">
-                La même simulation rejouée sur les saisons {pb.seasons[0]} à {pb.seasons[1]}, après les semaines {pb.weeks.join(', ')},
-                avec les seules informations alors disponibles ({pb.n} cas). Quand les deux colonnes sont proches, les chances annoncées sont fiables.
-              </p>
-              <table className="compare rel">
-                <thead><tr><th>Chances annoncées</th><th>Cas</th><th>Annoncé</th><th>Qualifiées</th></tr></thead>
-                <tbody>
-                  {pb.buckets.map((b) => (
-                    <tr key={b.label}><th scope="row">{b.label}</th><td>{b.n}</td><td>{num(b.predicted)}&nbsp;%</td><td><b>{num(b.actual)}&nbsp;%</b></td></tr>
-                  ))}
-                </tbody>
-              </table>
-              <p className="fine">
-                Score de Brier {num(pb.brier, 3)}, contre {num(pb.brier_base, 3)} en annonçant la même chance à toutes les équipes.
-                Il passe de {num(pb.by_week[0].brier, 3)} après la semaine {pb.by_week[0].week} à {num(pb.by_week.at(-1).brier, 3)} après la semaine {pb.by_week.at(-1).week}.
-              </p>
-            </section>
-          );
-        })()}
-
-        {post.length > 0 && (
-          <section className="panel">
-            <h2>Phases finales</h2>
-            {rounds.map((r) => (
-              <div key={r} className="round">
-                <h3 className="col-title">{r}</h3>
-                <ul className="flips">
-                  {post.filter((g) => g.round === r).map((g) => (
-                    <li key={g.game_id}>
-                      {byAbbr[g.away] && <Logo team={byAbbr[g.away]} size={22} />} {byAbbr[g.away]?.nick || g.away}
-                      <span className="team-sub">à</span>
-                      {byAbbr[g.home] && <Logo team={byAbbr[g.home]} size={22} />} {byAbbr[g.home]?.nick || g.home}
-                      <b>{g.score ? `${g.score.away}-${g.score.home}` : g.prob_home != null ? `${byAbbr[g.home]?.nick || g.home} ${Math.round(g.prob_home)}\u00a0%` : 'À venir'}</b>
-                      {!g.score && g.prob_home != null && <Link href={`/match/${g.game_id}`}>Analyse</Link>}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </section>
-        )}
-
-        {withSim.length === 0 && post.length === 0 && (
-          <div className="empty">Les chances de playoffs reviendront avec le calendrier de la prochaine saison.</div>
-        )}
-
+          </Sec>
+          <Sec cls={post.length ? 'chalk confs' : 'white confs'}>{confs.map((c) => <Conference key={c} name={c} list={list} />)}</Sec>
+        </>
+      )}
+      {pb?.buckets?.length > 0 && (
+        <Sec cls="dark">
+          <Split title={<>Vérifié sur {pb.seasons[1] - pb.seasons[0] + 1 === 6 ? 'six' : pb.seasons[1] - pb.seasons[0] + 1}{NB}saisons</>}
+            lede={`La même simulation, rejouée sur les saisons ${pb.seasons[0]} à ${pb.seasons[1]} après les semaines ${pb.weeks.join(', ')}, avec les seules informations alors disponibles (${pb.n} cas).`}>
+            <Calib rows={pb.buckets} />
+            <p className="fine">Score de Brier {num(pb.brier, 3)}, contre {num(pb.brier_base, 3)} en annonçant la même chance à toutes les équipes.{pb.by_week?.length > 1 ? ` Il passe de ${num(pb.by_week[0].brier, 3)} après la semaine ${pb.by_week[0].week} à ${num(pb.by_week.at(-1).brier, 3)} après la semaine ${pb.by_week.at(-1).week}.` : ''}</p>
+          </Split>
+        </Sec>
+      )}
+      <Sec cls="chalk tight">
         <p className="fine">
-          « Si victoire » et « Si défaite » : chances de playoffs selon le résultat du match de cette semaine.
-          La ligne marque la limite des 7 places qualificatives. Les départages officiels (confrontations directes,
-          bilan de division…) sont simplifiés : les écarts de moins de 2 points sont à lire avec prudence.
-          {' '}<Link href="/#classement">Voir le classement Elo</Link>.
+          {list.length > 0 && '« Si victoire » et « si défaite » : chances de playoffs selon le résultat du match de cette semaine. Les départages officiels (confrontations directes, bilan de division) sont simplifiés : les écarts de moins de 2 points sont à lire avec prudence. '}
+          <a href="/#classement">Voir le classement de force</a>.
         </p>
-      </main>
-      <Footer />
+      </Sec>
     </>
   );
 }
