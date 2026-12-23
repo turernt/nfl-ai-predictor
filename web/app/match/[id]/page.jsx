@@ -1,286 +1,258 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import data from '../../../data/predictions.json';
-import archive from '../../../data/archive.json';
-import { Topbar, Footer, Logo, Scorer, Lineup, ProbBar, tc } from '../../ui';
-import { kickoff, fmtLong, fmtHour, spreadLabel, edgeLabel, num, pct, fr1, windNote } from '../../lib';
+import EloChart from '@/client/EloChart';
+import MatchField from '@/client/MatchField';
+import Routes from '@/client/Routes';
+import { Balls, Helmet } from '@/components/bits';
+import { Head, Risk, Sec, Shirt, Split, Stat } from '@/components/ui';
+import { D, findGame, matchIds, numberOf, team } from '@/lib/data';
+import { NB, STATUS, dateFr, edge, int, num, odd, pct, pct1, plural, rang, signed, spread } from '@/lib/format';
 
-// Matchs de la semaine (version complète) puis tous les matchs archivés de la saison (figés au coup d’envoi)
-const findGame = (id) => data.predictions.find((x) => x.game_id === id) || archive[id];
-
-export function generateStaticParams() {
-  const ids = new Set([...data.predictions.map((g) => g.game_id), ...Object.keys(archive)]);
-  return [...ids].map((id) => ({ id }));
-}
+export const generateStaticParams = () => matchIds.map((id) => ({ id }));
 
 export function generateMetadata({ params }) {
   const g = findGame(params.id);
   if (!g) return {};
-  return {
-    title: `${g.away.nick} @ ${g.home.nick}, semaine ${g.week}`,
-    description: g.commentary,
-  };
+  return { title: `${g.away.nick} @ ${g.home.nick}, ${g.label.replace('Semaine', 'semaine')}`, description: g.comment };
 }
 
-function FactorRow({ label, pts, g, scale, strong }) {
-  const w = Math.min(50, (Math.abs(pts) / scale) * 50);
-  return (
-    <div className={`factor ${strong ? 'strong' : ''}`}>
-      <span className="factor-label">{label}</span>
-      <div className="factor-bar" aria-hidden="true">
-        <span className="axis" />
-        {pts < 0 && <span className="fill tc" style={{ right: '50%', width: `${w}%`, ...tc(g.away) }} />}
-        {pts > 0 && <span className="fill tc" style={{ left: '50%', width: `${w}%`, ...tc(g.home) }} />}
-      </div>
-      <span className="factor-val">{edgeLabel(pts, g.home, g.away)}</span>
+/* ---------- Mouvement des cotes depuis la première publication ---------- */
+function move(g) {
+  const h = g.line_history || [];
+  if (h.length < 2) return '';
+  const a = h[0], z = h.at(-1), d = z.prob_home - a.prob_home;
+  const gap = a.spread != null && z.spread != null && a.spread !== z.spread ? `, écart ${spread(a.spread, g)} puis ${spread(z.spread, g)}` : '';
+  return ` Mouvement du marché depuis le ${dateFr(a.date, { day: 'numeric', month: 'short' })} : ${g.home.nick} ${pct(a.prob_home)} puis ${pct(z.prob_home)}${Math.abs(d) >= 0.5 ? ` (${signed(d)} pt)` : ' (stable)'}${gap}.`;
+}
+
+/* ---------- Ce que dit le modèle : chaque facteur tire vers l’une des équipes ---------- */
+function Model({ g }) {
+  const { away: a, home: h, factors: f } = g, ew = D.model?.elo_weight ?? 0.5, market = g.vegas_spread != null;
+  const rows = [['Force Elo', f.elo * ew], ['Efficacité par jeu (EPA)', f.epa * (1 - ew)], ['Quarterbacks attendus', f.qb.home - f.qb.away], ['Repos', f.rest.pts]];
+  const totals = [['Modèle maison', -g.model_spread], market ? ['Bookmakers, pronostic retenu', -g.vegas_spread] : ['Pronostic retenu', -g.predicted_spread]];
+  const max = Math.max(7, ...[...rows, ...totals].map((r) => Math.abs(r[1]))) * 1.12;
+  const tug = ([label, v], strong) => (
+    <div key={label} className={`tug ${strong ? 'strong' : ''}`}>
+      <span>{label}</span>
+      <span className="rope"><i style={{ [v >= 0 ? 'left' : 'right']: '50%', '--c': v >= 0 ? h.c : a.c, '--w': `${(Math.abs(v) / max) * 50}%`, '--o': v >= 0 ? '0%' : '100%' }} /></span>
+      <b>{edge(v, g)}</b>
     </div>
+  );
+  return (
+    <Sec cls="chalk">
+      <Split title={g.final || g.live ? 'Ce que disait notre modèle' : 'Ce que dit notre modèle'} lede="Chaque facteur est exprimé en points d’avance au score pour l’une des deux équipes.">
+        <div className="tugs" data-go="0.3">
+          <div className="tug head" aria-hidden="true"><span /><span className="rope"><em>{a.nick}</em><em>{h.nick}</em></span><b /></div>
+          {rows.map((r) => tug(r))}{totals.map((r) => tug(r, true))}
+        </div>
+        <p className="fine">La probabilité affichée vient des cotes des bookmakers, marge retirée : bien calibrées sur 3{NB}950 matchs depuis 2012, et jamais battues par notre modèle ni par un mélange des deux. Notre modèle sert de second avis : quand il contredit les cotes, c’est un signal de prudence. Écart retenu : {spread(g.predicted_spread, g)}. Total : {num(g.vegas_total)}.</p>
+      </Split>
+    </Sec>
   );
 }
 
-function EloChart({ home, away, weeks }) {
-  const W = 560, H = 180, P = 28;
-  const all = [...home.history, ...away.history];
-  const min = Math.min(...all) - 10, max = Math.max(...all) + 10;
-  const x = (i, n) => P + (i / (n - 1)) * (W - 2 * P);
-  const y = (v) => H - P - ((v - min) / (max - min)) * (H - 2 * P);
-  const line = (vals) => vals.map((v, i) => `${x(i, vals.length)},${y(v)}`).join(' ');
+/* ---------- Tableau du coach : titulaires en attaque, ligne offensive sans noms ---------- */
+// Place de chaque poste, en % du tableau
+const SPOTS = [['WR', 10, 31], ['WR', 89, 31], ['WR', 25, 42], ['TE', 70, 31], ['QB', 49, 56], ['RB', 37, 80], ['RB', 61, 80]];
+function Formation({ list, t }) {
+  const free = [...(list || [])], count = {};
+  // Les titulaires d’abord, puis les forfaits à leur place d’origine s’il en reste une
+  const players = SPOTS.map(([pos, x, y]) => {
+    const n = (count[pos] = (count[pos] || 0) + 1), i = free.findIndex((p) => p.pos === pos && p.rank === n);
+    return i < 0 ? null : { ...free[i], x, y, spot: `${pos}${n}` };
+  }).filter(Boolean);
+  const shown = new Set(players.map((p) => p.player_id)), next = (list || []).filter((p) => p.available && !shown.has(p.player_id));
+  if (!players.length) return <figure className="play"><figcaption><Helmet abbr={t.abbr} /><b>{t.nick}</b></figcaption><p>Composition indisponible.</p></figure>;
   return (
-    <svg className="elo-chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Évolution de l’Elo des deux équipes">
-      <line x1={P} x2={W - P} y1={y(1505)} y2={y(1505)} className="ref" />
-      <text x={P} y={y(1505) - 6} className="ref-label">Moyenne 1 505</text>
-      {[away, home].map((t) => (
-        <g key={t.abbr} className="tcs" style={tc(t)}>
-          <polyline points={line(t.history)} fill="none" strokeWidth="2.5" strokeLinejoin="round" />
-          <circle cx={x(t.history.length - 1, t.history.length)} cy={y(t.history.at(-1))} r="4" />
-          <text x={x(t.history.length - 1, t.history.length) - 8} y={y(t.history.at(-1)) - 8} textAnchor="end" className="pt-label">
-            {t.abbr} {Math.round(t.history.at(-1))}
-          </text>
-        </g>
-      ))}
-      {weeks.map((wk, i) => (
-        <text key={i} x={x(i, weeks.length)} y={H - 6} textAnchor="middle" className="axis-label">{wk}</text>
-      ))}
-    </svg>
+    <figure className="play">
+      <figcaption><Helmet abbr={t.abbr} /><b>{t.nick}</b></figcaption>
+      <div className="board" data-go="0.35">
+        <i className="scrim" /><Routes players={players.map((p) => p.spot)} />
+        {[37, 43, 49, 55, 61].map((x) => <i key={x} className="ol" style={{ left: `${x}%` }} />)}
+        {players.map((p) => (
+          <span key={p.player_id} className={`pl ${p.available ? '' : 'off'}`} style={{ left: `${p.x}%`, top: `${p.y}%` }}>
+            <i>{numberOf(p.player_id) ?? p.pos}</i><b>{p.name.split(' ').slice(1).join(' ') || p.name}</b>
+            <span>{p.pos}{p.pos === 'QB' || p.pos === 'TE' ? '' : p.rank}{p.status ? `, ${(STATUS[p.status] || p.status).toLowerCase()}` : ''}</span>
+          </span>
+        ))}
+      </div>
+      {next.length > 0 && <p className="bench">{next.length > 1 ? 'Remplaçants appelés' : 'Remplaçant appelé'} : {next.map((p) => `${p.name} (${p.pos}${p.rank})`).join(', ')}.</p>}
+    </figure>
+  );
+}
+
+/* ---------- Buteurs ---------- */
+function Player({ s, away }) {
+  const who = <span className="who"><b>{s.name}</b><span>{s.depth || s.position}, {int(s.season_tds)}{NB}TD{s.status ? `, ${(STATUS[s.status] || s.status).toLowerCase()}` : ''}</span></span>;
+  if (!s.form?.length) return <div className="pl-row flat"><Shirt s={s} away={away} cls="sm" />{who}<span /><b className="big">{pct(s.prob)}</b></div>;
+  return (
+    <details className="pl-row">
+      <summary><Shirt s={s} away={away} cls="sm" />{who}<Balls form={s.form} /><b className="big">{pct(s.prob)}</b></summary>
+      <div className="scroll">
+        <table className="tb">
+          <thead><tr><th>Match</th><th>Courses</th><th>Cibles</th><th>Yards</th><th>TD</th><th>Temps de jeu</th></tr></thead>
+          <tbody>{s.form.map((f) => <tr key={f.week} className={f.td > 0 ? 'hit' : undefined}><td>S{f.week} {f.opp}</td><td>{f.car}</td><td>{f.tgt}</td><td>{f.yds}</td><td>{f.td}</td><td>{pct(f.snap)}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </details>
+  );
+}
+const Scored = ({ s, away }) => (
+  <div className={`pl-row done ${s.scored ? 'hit' : ''}`}>
+    <Shirt s={s} away={away} cls="sm" /><span className="who"><b>{s.name}</b><span>{s.depth || s.position}, {int(s.season_tds)}{NB}TD avant ce match</span></span>
+    <span className="td">{s.scored && <><i />A marqué</>}</span><b className="big">{pct(s.prob)}</b>
+  </div>
+);
+function Scorers({ g }) {
+  const settled = g.final && g.scorers.some((s) => 'scored' in s);
+  return (
+    <Sec cls="white">
+      <Head title={g.final || g.live ? 'Buteurs annoncés' : 'Buteurs probables'}>
+        {settled ? 'Probabilité de marquer au moins un touchdown, annoncée avant le match. En couleur : le joueur a marqué.'
+          : `Probabilité de marquer au moins un touchdown, à la course ou à la réception, d’après les matchs précédents, la composition du jour et le score attendu.${g.scorers.some((s) => s.form?.length) ? ' Ouvrez un joueur pour voir ses derniers matchs.' : ''}`}
+      </Head>
+      <div className="two">
+        {[[g.away, true], [g.home, false]].map(([t, away]) => {
+          const list = g.scorers.filter((s) => s.team === t.abbr);
+          return (
+            <div key={t.abbr}>
+              <h3 className="th"><Helmet abbr={t.abbr} cls={away ? '' : 'flip'} />{t.nick}</h3>
+              {list.length ? list.map((s) => (settled ? <Scored key={s.player_id || s.name} s={s} away={away} /> : <Player key={s.player_id || s.name} s={s} away={away} />)) : <p>Aucun buteur calculé.</p>}
+            </div>
+          );
+        })}
+      </div>
+    </Sec>
+  );
+}
+
+/* ---------- Météo et blessures ---------- */
+function Weather({ g }) {
+  const w = g.weather, wo = D.studies?.wind_observed?.all, on = D.studies?.wind_forecast?.validated;
+  if (!w) return null;
+  if (w.roof === 'dome') return <div className="stats three wx"><Stat v="Couvert" label="Stade fermé">La météo ne joue pas.</Stat></div>;
+  if (w.temp_c == null) return <div className="stats three wx"><Stat v="—" label="Météo">{w.pending && !g.final ? 'Prévisions disponibles 7 jours avant le match.' : 'Relevé indisponible.'}</Stat></div>;
+  const strong = `Vent fort${wo?.n ? ` : le total passe sous la ligne dans ${pct1(wo.under)} de ces matchs depuis 2012` : ''}. ${on ? `Signal retenu : moins de ${num(g.vegas_total)} points.` : 'Effet suivi, pas encore assez net pour un pronostic.'}`;
+  return (
+    <div className="stats three wx">
+      <Stat v={`${w.temp_c}${NB}°C`} label="Au coup d’envoi">{w.roof === 'retractable' ? 'Toit rétractable, souvent fermé.' : 'Stade ouvert.'}</Stat>
+      <Stat v={w.wind_kmh} label="km/h de vent">{w.windy ? strong : 'Sous le seuil de 19 km/h qui pèse sur les points.'}</Stat>
+      {w.precip_prob != null && <Stat v={pct(w.precip_prob)} label="Risque de pluie" />}
+    </div>
+  );
+}
+function Before({ g }) {
+  const inj = g.injuries, none = !inj?.home?.length && !inj?.away?.length;
+  if (!g.weather && !inj) return null;
+  return (
+    <Sec cls="yellow">
+      <Split title="Avant le match">
+        <Weather g={g} />
+        {inj && (
+          <div className="two inj" data-in="">
+            {none ? <p>{g.final || g.live ? 'Aucun joueur signalé dans le rapport de blessures.' : 'Rapport de blessures pas encore publié pour cette semaine. Il paraît du mercredi au vendredi.'}</p>
+              : [[g.away, inj.away], [g.home, inj.home]].map(([t, list]) => (
+                <div key={t.abbr}>
+                  <h3 className="th"><Helmet abbr={t.abbr} />Blessés {t.nick}</h3>
+                  {list?.length ? <ul>{list.map((x) => <li key={x.name}><b>{STATUS[x.status] || x.status}</b> {x.name}, {x.position}{x.injury ? `, ${x.injury}` : ''}</li>)}</ul> : <p>Aucun joueur signalé.</p>}
+                </div>
+              ))}
+          </div>
+        )}
+      </Split>
+    </Sec>
+  );
+}
+
+/* ---------- Cotes : un trait par bookmaker, la cote juste en jaune ---------- */
+function Odds({ g }) {
+  const o = g.odds, { away: a, home: h } = g;
+  if (!o?.books?.length) return null;
+  const strip = (t, key, fair) => {
+    const v = o.books.map((b) => b[key]), lo = Math.min(...v, fair), hi = Math.max(...v, fair), m = (hi - lo) * 0.09 || 0.05, x = (z) => `${((z - lo + m) / (hi - lo + 2 * m)) * 100}%`;
+    return (
+      <div key={t.abbr} className="strip" data-in="">
+        <Helmet abbr={t.abbr} /><span className="who"><b>{t.nick}</b><span>cote juste {odd(fair)}</span></span>
+        <span className="rail-odds">
+          <i className="fair" style={{ left: x(fair) }} />
+          {o.books.map((b) => <i key={b.key || b.title} className={b.fr ? 'fr' : undefined} style={{ left: x(b[key]) }} title={`${b.title} ${odd(b[key])}`} />)}
+          <em>{odd(Math.min(...v))}</em><em>{odd(Math.max(...v))}</em>
+        </span>
+      </div>
+    );
+  };
+  return (
+    <Sec cls="chalk">
+      <Split title="Cotes des bookmakers" lede={`${o.n_books} ${plural(o.n_books, 'bookmaker')}. La ligne jaune est la cote juste, sans marge. À droite de la ligne, la cote dépasse le juste prix.`}>
+        <div className="strips">{strip(a, 'away', o.fair_away)}{strip(h, 'home', o.fair_home)}</div>
+        {o.books.some((b) => b.fr) && <p className="fine">Repères orange : bookmakers français.</p>}
+        <details className="all">
+          <summary>Voir les {o.books.length} bookmakers</summary>
+          <div className="scroll">
+            <table className="tb">
+              <thead><tr><th>Bookmaker</th><th>{a.nick}</th><th>{h.nick}</th><th>Marge</th></tr></thead>
+              <tbody>{o.books.map((b) => <tr key={b.key || b.title}><td>{b.title}</td><td className={b.away > o.fair_away ? 'val' : undefined}>{odd(b.away)}</td><td className={b.home > o.fair_home ? 'val' : undefined}>{odd(b.home)}</td><td>{pct1(b.margin)}</td></tr>)}</tbody>
+            </table>
+          </div>
+        </details>
+      </Split>
+    </Sec>
+  );
+}
+
+/* ---------- Face à face ---------- */
+function FaceOff({ g }) {
+  const { away: a, home: h, factors: f } = g, past = g.final || g.live;
+  // Match joué : la courbe s’arrête à la note d’avant-match
+  const hist = (t) => ({ nick: t.nick, c: t.c, elo: t.elo, history: past ? team(t.abbr).history.slice(0, g.week) : team(t.abbr).history });
+  const rows = [['Bilan', a.record, h.record], ['Note Elo', int(a.elo), int(h.elo)], ['Attaque, rang EPA', rang(a.off_rank), rang(h.off_rank)], ['Défense, rang EPA', rang(a.def_rank), rang(h.def_rank)],
+    ['QB attendu', f.qb.away_name || '—', f.qb.home_name || '—'], ['Jours de repos', f.rest.away_days ?? '—', f.rest.home_days ?? '—']];
+  return (
+    <Sec cls="white">
+      <Head title="Face à face">Notes Elo depuis le début de la saison. Ligne jaune : moyenne de la ligue, 1{NB}505.</Head>
+      <div className="faceoff">
+        <EloChart away={hist(a)} home={hist(h)} end={past ? 'Avant' : 'Auj.'} />
+        <table className="cmp">
+          <thead><tr><th scope="col">{a.nick}</th><td /><th scope="col">{h.nick}</th></tr></thead>
+          <tbody>{rows.map(([l, x, y]) => <tr key={l}><td>{x}</td><th scope="row">{l}</th><td>{y}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </Sec>
   );
 }
 
 export default function MatchPage({ params }) {
   const g = findGame(params.id);
   if (!g) notFound();
-  const isFinal = g.status === 'final';
-  const frozen = g.status === 'final' || g.status === 'live';
-  const noInjuryReport = !g.injuries || (!g.injuries.home?.length && !g.injuries.away?.length);
-  const date = kickoff(g.gameday, g.gametime);
-  const f = g.factors;
-  const ew = data.model.elo_weight;
-  const rows = [
-    ['Force Elo', f.elo * ew],
-    ['Efficacité par jeu (EPA)', f.epa * (1 - ew)],
-    ['Quarterbacks attendus', f.qb.home - f.qb.away],
-    ['Repos', f.rest.pts],
-  ];
-  const model = -g.model_spread;
-  const market = g.vegas_spread != null ? -g.vegas_spread : null;
-  const final = -g.predicted_spread;
-  const scale = Math.max(7, ...[...rows.map((r) => r[1]), model, market ?? 0, final].map(Math.abs));
-  const hist = Object.fromEntries(data.ranking.map((t) => [t.abbr, t]));
-  const hHome = hist[g.home.abbr], hAway = hist[g.away.abbr];
-  const nWeeks = hHome?.history?.length || 0;
-  const weekLabels = Array.from({ length: nWeeks }, (_, i) => (i === nWeeks - 1 ? 'Auj.' : `S${i + 1}`));
-  const proj = (isFinal ? g.score : g.projected_score) || {};
-  const byTeam = (abbr) => g.scorers.filter((s) => s.team === abbr);
-
-  const compare = [
-    ['Bilan', g.away.record, g.home.record],
-    ['Elo', Math.round(g.away.elo), Math.round(g.home.elo)],
-    ['Attaque (rang EPA)', g.away.off_rank ? `${g.away.off_rank}e` : '—', g.home.off_rank ? `${g.home.off_rank}e` : '—'],
-    ['Défense (rang EPA)', g.away.def_rank ? `${g.away.def_rank}e` : '—', g.home.def_rank ? `${g.home.def_rank}e` : '—'],
-    ['QB attendu', f.qb.away_name || '—', f.qb.home_name || '—'],
-    ['Jours de repos', f.rest.away_days ?? '—', f.rest.home_days ?? '—'],
-  ];
-
+  const { away: a, home: h, final, live, projected: p, lineup } = g, slim = ({ abbr, nick, up, paint }) => ({ abbr, nick, up, paint });
+  const back = final && !D.predictions.some((x) => x.game_id === g.id);
   return (
     <>
-      <Topbar />
-      <main className="wrap narrow">
-        <Link className="back" href="/">Tous les matchs</Link>
-
-        <header className="scoreboard">
-          <p className="sb-date">Semaine {g.week}, {date ? `${fmtLong(date)}, ${fmtHour(date)}` : 'date à confirmer'}</p>
-          {frozen && (
-            <p className="notice">
-              {isFinal ? 'Match terminé, score final ci-dessous. ' : 'Match en cours. '}
-              Analyse figée telle qu’elle était publiée avant le coup d’envoi
-              {g.unpublished ? ' (recalculée après coup : aucune version n’avait été publiée)' : ''}.
-              {isFinal && g.pick_correct != null && <b className={g.pick_correct ? 'res-ok' : 'res-ko'}> Pronostic {g.pick_correct ? 'juste' : 'faux'}.</b>}
-            </p>
-          )}
-          <div className="sb-teams">
-            {[[g.away, g.prob_away_win, proj.away], [g.home, g.prob_home_win, proj.home]].map(([t, p, sc], i) => (
-              <div key={t.abbr} className={`sb-team ${i ? 'home' : ''} ${p >= 50 ? 'is-fav' : ''}`}>
-                <Logo team={t} size={64} />
-                <Link className="sb-name" href={`/equipe/${t.abbr}`}>{t.name}</Link>
-                <span className="team-sub">{t.record}{i ? ', à domicile' : ''}</span>
-                <span className="sb-score">{sc ?? '—'}</span>
-                <span className="sb-win">{pct(p)}</span>
-              </div>
-            ))}
-          </div>
-          <ProbBar g={g} />
-          <p className="sb-note">{g.commentary}</p>
-          {g.line_history?.length > 1 && (() => {
-            const h = g.line_history, a = h[0], z = h[h.length - 1];
-            const d = (x) => new Date(x).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
-            const diff = z.prob_home - a.prob_home;
-            return (
-              <p className="move">
-                Mouvement du marché depuis le {d(a.date)} : {g.home.nick} {pct(a.prob_home)} → {pct(z.prob_home)}
-                {Math.abs(diff) >= 0.5 ? ` (${diff > 0 ? '+' : '−'}${num(Math.abs(diff))} pt)` : ' (stable)'}
-                {a.spread != null && z.spread != null && a.spread !== z.spread ? `, écart ${spreadLabel(a.spread, g.home, g.away)} → ${spreadLabel(z.spread, g.home, g.away)}` : ''}
-              </p>
-            );
-          })()}
-        </header>
-
-        <section className="panel">
-          <h2>Ce que dit notre modèle</h2>
-          <p className="lede">Chaque facteur est exprimé en points d’avance au score pour l’une des deux équipes.</p>
-          <div className="factors">
-            <div className="factor-head"><span /><span className="fh-teams"><span>{g.away.abbr}</span><span>{g.home.abbr}</span></span><span /></div>
-            {rows.map(([l, v]) => <FactorRow key={l} label={l} pts={v} g={g} scale={scale} />)}
-            <FactorRow label="Modèle maison" pts={model} g={g} scale={scale} strong />
-            {market != null
-              ? <FactorRow label="Bookmakers (pronostic retenu)" pts={market} g={g} scale={scale} strong />
-              : <FactorRow label="Pronostic retenu" pts={final} g={g} scale={scale} strong />}
-          </div>
-          <p className="fine">
-            La probabilité affichée vient des cotes des bookmakers, marge retirée : bien calibrées sur 3 950 matchs depuis 2012,
-            et jamais battues par notre modèle ni par un mélange des deux. Notre modèle sert de second avis :
-            quand il contredit les cotes, c’est un signal de prudence. Spread retenu : {spreadLabel(g.predicted_spread, g.home, g.away)},
-            total : {g.vegas_total != null ? num(g.vegas_total) : '—'}.
-          </p>
-        </section>
-
-        {(g.weather || g.injuries) && (
-          <section className="panel">
-            <h2>Avant le match</h2>
-            {g.weather && (
-              <p className="wx">
-                {g.weather.roof === 'dome' ? 'Stade couvert : la météo ne joue pas.'
-                  : g.weather.error ? 'Météo momentanément indisponible.'
-                  : g.weather.pending ? 'Prévisions météo disponibles 7 jours avant le match.'
-                  : <>Météo prévue au coup d’envoi : <b>{g.weather.temp_c}&nbsp;°C</b>, vent <b>{g.weather.wind_kmh}&nbsp;km/h</b>
-                      {g.weather.precip_prob != null ? <>, risque de pluie {g.weather.precip_prob}&nbsp;%</> : null}
-                      {g.weather.roof === 'retractable' ? ' (toit rétractable, souvent fermé)' : ''}.</>}
-                {g.weather.windy && (() => {
-                  const wn = windNote(data.studies);
-                  return wn && (
-                    <span className="warn">
-                      {' '}Vent fort : depuis 2012, le total est passé sous la ligne dans {fr1(wn.observed.under)}&nbsp;% de ces matchs ({wn.observed.n} matchs).
-                      {wn.validated ? ` Signal retenu : moins de ${g.vegas_total != null ? num(g.vegas_total) : '—'} points.` : ' Effet suivi, pas encore assez net pour un pronostic.'}
-                    </span>
-                  );
-                })()}
-              </p>
-            )}
-            {g.injuries && noInjuryReport && (
-              <p className="team-sub">Rapport de blessures pas encore publié pour cette semaine (il paraît du mercredi au vendredi).</p>
-            )}
-            {g.injuries && !noInjuryReport && (
-              <div className="two-col">
-                {[g.away, g.home].map((t) => {
-                  const list = (t.abbr === g.home.abbr ? g.injuries.home : g.injuries.away) || [];
-                  return (
-                    <div key={t.abbr}>
-                      <h3 className="col-title"><Logo team={t} size={22} />Blessés {t.nick}</h3>
-                      {list.length ? (
-                        <ul className="inj">
-                          {list.map((x) => (
-                            <li key={x.name}>
-                              <span className={`st st-${x.status}`}>{{ Out: 'Forfait', Doubtful: 'Douteux', Questionable: 'Incertain' }[x.status]}</span>
-                              <span>{x.name} <span className="team-sub">{x.position}{x.injury ? `, ${x.injury}` : ''}</span></span>
-                            </li>
-                          ))}
-                        </ul>
-                      ) : <p className="team-sub">Aucun joueur signalé.</p>}
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-          </section>
-        )}
-
-        {g.odds && (
-          <section className="panel">
-            <h2>Cotes des bookmakers</h2>
-            <p className="lede">
-              {g.odds.n_books} bookmakers. Cote juste (sans marge) : {g.away.nick} {num(g.odds.fair_away, 2)}, {g.home.nick} {num(g.odds.fair_home, 2)}.
-              En vert, les cotes supérieures au juste prix.
-            </p>
-            <div className="table-scroll">
-              <table className="compare odds">
-                <thead><tr><th>Bookmaker</th><th>{g.away.abbr}</th><th>{g.home.abbr}</th><th>Marge</th></tr></thead>
-                <tbody>
-                  {g.odds.books.map((b) => (
-                    <tr key={b.key}>
-                      <th scope="row">{b.title}</th>
-                      <td className={b.away > g.odds.fair_away ? 'val' : ''}>{num(b.away, 2)}</td>
-                      <td className={b.home > g.odds.fair_home ? 'val' : ''}>{num(b.home, 2)}</td>
-                      <td>{num(b.margin)}&nbsp;%</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        )}
-
-        <section className="panel">
-          <h2>Face à face</h2>
-          <table className="compare">
-            <thead><tr><th /><th>{g.away.nick}</th><th>{g.home.nick}</th></tr></thead>
-            <tbody>{compare.map(([l, a, h]) => <tr key={l}><th scope="row">{l}</th><td>{a}</td><td>{h}</td></tr>)}</tbody>
-          </table>
-          {hHome && hAway && <EloChart home={hHome} away={hAway} weeks={weekLabels} />}
-        </section>
-
-        {g.lineup && (g.lineup.home?.length > 0 || g.lineup.away?.length > 0) && (
-          <section className="panel">
-            <h2>Composition probable</h2>
-            <p className="lede">
-              Titulaires attendus en attaque, d’après la hiérarchie des postes, l’effectif actif et le rapport de blessures.
-              Un joueur forfait est remplacé par le suivant dans la hiérarchie.
-            </p>
-            <div className="two-col">
-              {[g.away, g.home].map((t) => (
-                <div key={t.abbr}>
-                  <h3 className="col-title"><Logo team={t} size={22} />{t.nick}</h3>
-                  <Lineup players={t.abbr === g.home.abbr ? g.lineup.home : g.lineup.away} />
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-
-        <section className="panel">
-          <h2>Buteurs probables</h2>
-          <p className="lede">
-            Probabilité de marquer au moins un touchdown à la course ou à la réception, calculée sur les matchs précédents
-            de chaque joueur (ballons reçus près de l’en-but, temps de jeu, touchdowns), la composition du jour et le score
-            attendu. Les points verts indiquent les matchs où le joueur a marqué.
-          </p>
-          <div className="two-col">
-            {[g.away, g.home].map((t) => (
-              <div key={t.abbr}>
-                <h3 className="col-title"><Logo team={t} size={22} />{t.nick}</h3>
-                <ul className="plain">{byTeam(t.abbr).map((s) => <Scorer key={s.player_id || s.name} s={s} showTeam={false} detail />)}</ul>
-              </div>
-            ))}
-          </div>
-        </section>
-      </main>
-      <Footer />
+      <link rel="preload" as="image" href="/img/pelouse.webp" fetchPriority="high" />
+      <header className="mhead">
+        <div className="mhead-top">{back ? <a href="/bilan">Le bilan</a> : <a href="/#matchs">Tous les matchs</a>}<p>{g.label}. {g.long}</p></div>
+        <h1 className="sr">{a.nick} contre {h.nick}</h1>
+        <MatchField away={slim(a)} home={slim(h)} pa={g.pa} duo={g.duo} />
+        <div className="mhead-end">
+          <p><b>{a.name}</b>{a.record}{g.neutral_site ? ', terrain neutre' : ', à l’extérieur'}</p>
+          {final ? (
+            <p className="mh-score"><b className="big">{g.score.away}–{g.score.home}</b><span>Score final, projeté {p.away ?? '—'}–{p.home ?? '—'}</span><b className={`vd ${g.pick_correct ? 'ok' : g.pick_correct === false ? 'ko' : ''}`}>{g.pick_correct ? 'Pronostic juste' : g.pick_correct === false ? 'Pronostic raté' : 'Match nul'}</b></p>
+          ) : <p className="mh-score"><b className="big">{p.away ?? '—'}–{p.home ?? '—'}</b><span>Score projeté</span>{live && <b className="vd">Match en cours</b>}</p>}
+          <p><b>{h.name}</b>{h.record}{g.neutral_site ? ', terrain neutre' : ', à domicile'}</p>
+        </div>
+        <p className="mhead-note">{g.comment}{move(g)}{(final || live) && ` Analyse figée telle qu’elle était publiée avant le coup d’envoi${g.unpublished ? ' (recalculée après coup : aucune version n’avait été publiée)' : ''}.`}</p>
+      </header>
+      <Model g={g} />
+      {(lineup?.away?.length > 0 || lineup?.home?.length > 0) && (
+        <Sec cls="dark board-sec">
+          <Head title="Composition probable">Titulaires attendus en attaque, d’après la hiérarchie des postes, l’effectif actif et le rapport de blessures. Un joueur forfait est remplacé par le suivant.</Head>
+          <div className="plays"><Formation list={lineup.away} t={a} /><Formation list={lineup.home} t={h} /></div>
+        </Sec>
+      )}
+      <Scorers g={g} />
+      <Before g={g} />
+      <Odds g={g} />
+      <FaceOff g={g} />
+      <Risk />
     </>
   );
 }
