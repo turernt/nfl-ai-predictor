@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:37:53+00:00",
+  "generated_at": "2026-12-24T12:27:03+00:00",
   "season": 2026,
   "week": 16,
   "week_label": "Semaine 16",
@@ -11489,8 +11489,8 @@
       "prob_home_win": 24.4,
       "prob_away_win": 75.6,
       "predicted_spread": 7.0,
-      "model_spread": 3.3,
-      "model_prob_home": 38.6,
+      "model_spread": 3.6,
+      "model_prob_home": 37.8,
       "vegas_spread": 7.0,
       "vegas_total": 35.5,
       "odds": {
@@ -11753,9 +11753,9 @@
         "elo": -4.1,
         "epa": -2.3,
         "qb": {
-          "home": -0.3,
+          "home": -0.5,
           "away": 0.0,
-          "home_name": "Joe Milton III",
+          "home_name": "Tanner McKee",
           "away_name": "C.J. Stroud"
         },
         "rest": {
@@ -11839,7 +11839,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
-          "prob": 29.3,
+          "prob": 30.2,
           "season_tds": 6,
           "status": null,
           "games": 12,
@@ -11906,7 +11906,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
-          "prob": 25.9,
+          "prob": 26.6,
           "season_tds": 4,
           "status": null,
           "games": 14,
@@ -11973,7 +11973,7 @@
           "team": "PHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k724kq3hyv7jc0y9s03x",
-          "prob": 20.2,
+          "prob": 24.1,
           "season_tds": 6,
           "status": null,
           "games": 9,
@@ -12040,7 +12040,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-          "prob": 19.9,
+          "prob": 20.5,
           "season_tds": 4,
           "status": null,
           "games": 11,
@@ -12107,7 +12107,7 @@
           "team": "HOU",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
-          "prob": 17.2,
+          "prob": 17.8,
           "season_tds": 2,
           "status": null,
           "games": 14,
@@ -12169,146 +12169,12 @@
           "scored_last": 1
         },
         {
-          "player_id": "00-0034844",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcayrzjpura2zydszonh",
-          "prob": 16.8,
-          "season_tds": 6,
-          "status": null,
-          "games": 12,
-          "snap": 41,
-          "xtd": 0.36,
-          "depth": "RB1",
-          "form": [
-            {
-              "week": 11,
-              "opp": "PIT",
-              "car": 17,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 75,
-              "td": 1,
-              "snap": 64
-            },
-            {
-              "week": 12,
-              "opp": "DAL",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 7,
-              "td": 0,
-              "snap": 17
-            },
-            {
-              "week": 13,
-              "opp": "ARI",
-              "car": 13,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 108,
-              "td": 2,
-              "snap": 38
-            },
-            {
-              "week": 14,
-              "opp": "IND",
-              "car": 10,
-              "tgt": 1,
-              "rec": 1,
-              "yds": 51,
-              "td": 0,
-              "snap": 59
-            },
-            {
-              "week": 15,
-              "opp": "SEA",
-              "car": 11,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 56,
-              "td": 0,
-              "snap": 32
-            }
-          ],
-          "scored_last": 2
-        },
-        {
-          "player_id": "00-0038608",
-          "name": "Kayshon Boutte",
-          "team": "HOU",
-          "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "prob": 14.1,
-          "season_tds": 3,
-          "status": null,
-          "games": 10,
-          "snap": 52,
-          "xtd": 0.12,
-          "depth": "WR5",
-          "form": [
-            {
-              "week": 6,
-              "opp": "JAX",
-              "car": 0,
-              "tgt": 3,
-              "rec": 2,
-              "yds": 16,
-              "td": 0,
-              "snap": 41
-            },
-            {
-              "week": 7,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 25,
-              "td": 0,
-              "snap": 31
-            },
-            {
-              "week": 9,
-              "opp": "LAC",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 125,
-              "td": 2,
-              "snap": 33
-            },
-            {
-              "week": 10,
-              "opp": "CLE",
-              "car": 0,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 0,
-              "td": 0,
-              "snap": 70
-            },
-            {
-              "week": 11,
-              "opp": "IND",
-              "car": 0,
-              "tgt": 2,
-              "rec": 2,
-              "yds": 40,
-              "td": 1,
-              "snap": 52
-            }
-          ],
-          "scored_last": 2
-        },
-        {
           "player_id": "00-0040867",
           "name": "Makai Lemon",
           "team": "PHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ys2i2o7c0bl36xvlrojz",
-          "prob": 13.6,
+          "prob": 16.4,
           "season_tds": 2,
           "status": null,
           "games": 14,
@@ -12370,115 +12236,115 @@
           "scored_last": 1
         },
         {
-          "player_id": "00-0040024",
-          "name": "Darius Cooper",
-          "team": "PHI",
+          "player_id": "00-0038608",
+          "name": "Kayshon Boutte",
+          "team": "HOU",
           "position": "WR",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",
-          "prob": 11.8,
-          "season_tds": 5,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
+          "prob": 14.6,
+          "season_tds": 3,
           "status": null,
-          "games": 13,
-          "snap": 74,
-          "xtd": 0.11,
-          "depth": "WR3",
+          "games": 10,
+          "snap": 52,
+          "xtd": 0.12,
+          "depth": "WR5",
           "form": [
             {
-              "week": 9,
-              "opp": "NYG",
-              "car": 0,
-              "tgt": 8,
-              "rec": 2,
-              "yds": 25,
-              "td": 0,
-              "snap": 93
-            },
-            {
-              "week": 11,
-              "opp": "PIT",
-              "car": 0,
-              "tgt": 5,
-              "rec": 4,
-              "yds": 59,
-              "td": 0,
-              "snap": 92
-            },
-            {
-              "week": 12,
-              "opp": "DAL",
-              "car": 0,
-              "tgt": 2,
-              "rec": 1,
-              "yds": 14,
-              "td": 0,
-              "snap": 83
-            },
-            {
-              "week": 13,
-              "opp": "ARI",
-              "car": 0,
-              "tgt": 5,
-              "rec": 2,
-              "yds": 30,
-              "td": 1,
-              "snap": 72
-            },
-            {
-              "week": 14,
-              "opp": "IND",
+              "week": 6,
+              "opp": "JAX",
               "car": 0,
               "tgt": 3,
               "rec": 2,
-              "yds": 2,
+              "yds": 16,
               "td": 0,
-              "snap": 59
-            }
-          ],
-          "scored_last": 1
-        },
-        {
-          "player_id": "00-0039398",
-          "name": "Joe Milton III",
-          "team": "PHI",
-          "position": "QB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",
-          "prob": 9.2,
-          "season_tds": 2,
-          "status": null,
-          "games": 6,
-          "snap": 90,
-          "xtd": 0.09,
-          "depth": "QB3",
-          "form": [
+              "snap": 41
+            },
+            {
+              "week": 7,
+              "opp": "NYG",
+              "car": 0,
+              "tgt": 2,
+              "rec": 1,
+              "yds": 25,
+              "td": 0,
+              "snap": 31
+            },
+            {
+              "week": 9,
+              "opp": "LAC",
+              "car": 0,
+              "tgt": 5,
+              "rec": 4,
+              "yds": 125,
+              "td": 2,
+              "snap": 33
+            },
+            {
+              "week": 10,
+              "opp": "CLE",
+              "car": 0,
+              "tgt": 1,
+              "rec": 0,
+              "yds": 0,
+              "td": 0,
+              "snap": 70
+            },
             {
               "week": 11,
-              "opp": "PIT",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 7,
-              "td": 0,
-              "snap": 100
-            },
-            {
-              "week": 12,
-              "opp": "DAL",
-              "car": 3,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 15,
+              "opp": "IND",
+              "car": 0,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 40,
               "td": 1,
-              "snap": 100
+              "snap": 52
+            }
+          ],
+          "scored_last": 2
+        },
+        {
+          "player_id": "00-0038555",
+          "name": "Tank Bigsby",
+          "team": "PHI",
+          "position": "RB",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",
+          "prob": 9.9,
+          "season_tds": 1,
+          "status": null,
+          "games": 6,
+          "snap": 24,
+          "xtd": 0.22,
+          "depth": "RB1",
+          "form": [
+            {
+              "week": 2,
+              "opp": "TEN",
+              "car": 13,
+              "tgt": 2,
+              "rec": 2,
+              "yds": 38,
+              "td": 1,
+              "snap": 34
             },
             {
-              "week": 13,
-              "opp": "ARI",
-              "car": 5,
-              "tgt": 0,
-              "rec": 0,
-              "yds": -4,
+              "week": 3,
+              "opp": "CHI",
+              "car": 0,
+              "tgt": 1,
+              "rec": 1,
+              "yds": 5,
               "td": 0,
-              "snap": 100
+              "snap": 4
+            },
+            {
+              "week": 4,
+              "opp": "LA",
+              "car": 14,
+              "tgt": 1,
+              "rec": 0,
+              "yds": 55,
+              "td": 0,
+              "snap": 48
             },
             {
               "week": 14,
@@ -12486,102 +12352,322 @@
               "car": 2,
               "tgt": 0,
               "rec": 0,
-              "yds": 12,
+              "yds": 5,
               "td": 0,
-              "snap": 76
+              "snap": 24
             },
             {
               "week": 15,
               "opp": "SEA",
-              "car": 3,
-              "tgt": 0,
+              "car": 4,
+              "tgt": 1,
               "rec": 0,
-              "yds": 34,
-              "td": 1,
-              "snap": 87
+              "yds": 13,
+              "td": 0,
+              "snap": 24
             }
           ],
-          "scored_last": 2
+          "scored_last": 1
         },
         {
-          "player_id": "00-0039746",
-          "name": "Will Shipley",
+          "player_id": "00-0034351",
+          "name": "Dallas Goedert",
           "team": "PHI",
-          "position": "RB",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",
-          "prob": 8.6,
-          "season_tds": 1,
+          "position": "TE",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",
+          "prob": 7.7,
+          "season_tds": 2,
           "status": null,
-          "games": 10,
-          "snap": 46,
-          "xtd": 0.14,
-          "depth": "RB2",
+          "games": 9,
+          "snap": 57,
+          "xtd": 0.11,
+          "depth": "TE1",
           "form": [
+            {
+              "week": 7,
+              "opp": "DAL",
+              "car": 0,
+              "tgt": 7,
+              "rec": 5,
+              "yds": 48,
+              "td": 0,
+              "snap": 73
+            },
+            {
+              "week": 8,
+              "opp": "WAS",
+              "car": 1,
+              "tgt": 4,
+              "rec": 4,
+              "yds": 32,
+              "td": 0,
+              "snap": 80
+            },
+            {
+              "week": 9,
+              "opp": "NYG",
+              "car": 0,
+              "tgt": 6,
+              "rec": 5,
+              "yds": 50,
+              "td": 0,
+              "snap": 81
+            },
             {
               "week": 11,
               "opp": "PIT",
-              "car": 4,
-              "tgt": 0,
-              "rec": 0,
-              "yds": 9,
+              "car": 0,
+              "tgt": 1,
+              "rec": 1,
+              "yds": 38,
               "td": 0,
-              "snap": 36
+              "snap": 89
             },
             {
               "week": 12,
               "opp": "DAL",
-              "car": 10,
-              "tgt": 1,
-              "rec": 0,
-              "yds": 46,
+              "car": 0,
+              "tgt": 2,
+              "rec": 1,
+              "yds": 9,
               "td": 0,
-              "snap": 83
+              "snap": 15
+            }
+          ],
+          "scored_last": 0
+        },
+        {
+          "player_id": "00-0030061",
+          "name": "Zach Ertz",
+          "team": "PHI",
+          "position": "TE",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wjrpv33u7yraxdjsjgrj",
+          "prob": 5.5,
+          "season_tds": 0,
+          "status": null,
+          "games": 6,
+          "snap": 22,
+          "xtd": 0.24,
+          "depth": "TE5",
+          "form": [
+            {
+              "week": 4,
+              "opp": "LA",
+              "car": 0,
+              "tgt": 4,
+              "rec": 2,
+              "yds": 13,
+              "td": 0,
+              "snap": 21
             },
             {
-              "week": 13,
-              "opp": "ARI",
-              "car": 6,
-              "tgt": 1,
+              "week": 5,
+              "opp": "JAX",
+              "car": 0,
+              "tgt": 2,
               "rec": 0,
-              "yds": 31,
+              "yds": 0,
               "td": 0,
-              "snap": 49
+              "snap": 11
             },
             {
-              "week": 14,
-              "opp": "IND",
+              "week": 12,
+              "opp": "DAL",
               "car": 0,
               "tgt": 0,
               "rec": 0,
               "yds": 0,
               "td": 0,
-              "snap": 22
+              "snap": 48
+            },
+            {
+              "week": 14,
+              "opp": "IND",
+              "car": 0,
+              "tgt": 6,
+              "rec": 5,
+              "yds": 30,
+              "td": 0,
+              "snap": 33
             },
             {
               "week": 15,
               "opp": "SEA",
-              "car": 5,
+              "car": 0,
               "tgt": 2,
+              "rec": 2,
+              "yds": 12,
+              "td": 0,
+              "snap": 6
+            }
+          ],
+          "scored_last": 0
+        },
+        {
+          "player_id": "00-0041483",
+          "name": "Eli Stowers",
+          "team": "PHI",
+          "position": "TE",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c9rjqit3q5tm9hzkm5ay",
+          "prob": 5.0,
+          "season_tds": 0,
+          "status": null,
+          "games": 6,
+          "snap": 50,
+          "xtd": 0.09,
+          "depth": "TE2",
+          "form": [
+            {
+              "week": 8,
+              "opp": "WAS",
+              "car": 0,
+              "tgt": 3,
+              "rec": 3,
+              "yds": 53,
+              "td": 0,
+              "snap": 19
+            },
+            {
+              "week": 9,
+              "opp": "NYG",
+              "car": 0,
+              "tgt": 1,
               "rec": 0,
+              "yds": 0,
+              "td": 0,
+              "snap": 10
+            },
+            {
+              "week": 13,
+              "opp": "ARI",
+              "car": 0,
+              "tgt": 4,
+              "rec": 3,
               "yds": 17,
               "td": 0,
-              "snap": 52
+              "snap": 23
+            },
+            {
+              "week": 14,
+              "opp": "IND",
+              "car": 0,
+              "tgt": 2,
+              "rec": 0,
+              "yds": 0,
+              "td": 0,
+              "snap": 37
+            },
+            {
+              "week": 15,
+              "opp": "SEA",
+              "car": 0,
+              "tgt": 5,
+              "rec": 4,
+              "yds": 38,
+              "td": 0,
+              "snap": 82
             }
           ],
           "scored_last": 0
         }
       ],
-      "commentary": "Avantage Texans (76 %), à l’extérieur. Le modèle maison (+3,3) s’écarte des bookmakers (+7,0).",
+      "commentary": "Avantage Texans (76 %), à l’extérieur. Le modèle maison (+3,6) s’écarte des bookmakers (+7,0). QB titulaire indisponible chez les Eagles : Tanner McKee attendu.",
       "injuries": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "name": "Joe Milton III",
+            "position": "QB",
+            "status": "Out",
+            "injury": "cheville"
+          },
+          {
+            "name": "Saquon Barkley",
+            "position": "RB",
+            "status": "Out",
+            "injury": "cou"
+          },
+          {
+            "name": "Will Shipley",
+            "position": "RB",
+            "status": "Out",
+            "injury": "abdomen"
+          },
+          {
+            "name": "Darius Cooper",
+            "position": "WR",
+            "status": "Out",
+            "injury": "genou"
+          },
+          {
+            "name": "Byron Young",
+            "position": "DT",
+            "status": "Out",
+            "injury": "pectoral"
+          },
+          {
+            "name": "Riq Woolen",
+            "position": "CB",
+            "status": "Out",
+            "injury": "quadriceps"
+          },
+          {
+            "name": "Jalen Carter",
+            "position": "DT",
+            "status": "Questionable",
+            "injury": "cou"
+          },
+          {
+            "name": "Jonathan Jones",
+            "position": "CB",
+            "status": "Questionable",
+            "injury": "cheville"
+          },
+          {
+            "name": "Kelee Ringo",
+            "position": "CB",
+            "status": "Questionable",
+            "injury": "ischio-jambiers"
+          }
+        ],
+        "away": [
+          {
+            "name": "Marlin Klein",
+            "position": "TE",
+            "status": "Out",
+            "injury": "commotion"
+          },
+          {
+            "name": "Ed Ingram",
+            "position": "G",
+            "status": "Out",
+            "injury": "cheville"
+          },
+          {
+            "name": "Tommy Togiai",
+            "position": "DT",
+            "status": "Out",
+            "injury": "hanche"
+          },
+          {
+            "name": "Henry To'oTo'o",
+            "position": "LB",
+            "status": "Out",
+            "injury": "main"
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "status": "Questionable",
+            "injury": "abdomen"
+          }
+        ]
       },
       "weather": {
         "roof": "open",
-        "temp_c": 13,
-        "wind_kmh": 27,
-        "precip_prob": 100,
-        "windy": true
+        "temp_c": 12,
+        "wind_kmh": 18,
+        "precip_prob": 92,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -12595,8 +12681,8 @@
             "available": true
           },
           {
-            "player_id": "00-0034844",
-            "name": "Saquon Barkley",
+            "player_id": "00-0038555",
+            "name": "Tank Bigsby",
             "pos": "RB",
             "rank": 1,
             "status": null,
@@ -12607,6 +12693,14 @@
             "name": "Will Shipley",
             "pos": "RB",
             "rank": 2,
+            "status": "Out",
+            "available": false
+          },
+          {
+            "player_id": "00-0036265",
+            "name": "AJ Dillon",
+            "pos": "RB",
+            "rank": 3,
             "status": null,
             "available": true
           },
@@ -12631,6 +12725,14 @@
             "name": "Darius Cooper",
             "pos": "WR",
             "rank": 3,
+            "status": "Out",
+            "available": false
+          },
+          {
+            "player_id": "00-0036980",
+            "name": "Elijah Moore",
+            "pos": "WR",
+            "rank": 4,
             "status": null,
             "available": true
           },
@@ -12705,8 +12807,8 @@
       "status": "upcoming",
       "flags": {
         "value": false,
-        "key_out": 0,
-        "windy": true,
+        "key_out": 5,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -13853,7 +13955,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": -4,
+        "temp_c": -3,
         "wind_kmh": 26,
         "precip_prob": 0,
         "windy": true
@@ -15129,7 +15231,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 13,
-        "wind_kmh": 6,
+        "wind_kmh": 3,
         "precip_prob": 0,
         "windy": false
       },
@@ -16383,9 +16485,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 7,
-        "wind_kmh": 17,
-        "precip_prob": 14,
+        "temp_c": 5,
+        "wind_kmh": 14,
+        "precip_prob": 3,
         "windy": false
       },
       "round": null,
@@ -17659,8 +17761,8 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 7,
-        "wind_kmh": 17,
-        "precip_prob": 1,
+        "wind_kmh": 20,
+        "precip_prob": 2,
         "windy": false
       },
       "round": null,
@@ -20204,9 +20306,9 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 7,
-        "wind_kmh": 15,
-        "precip_prob": 41,
+        "temp_c": 8,
+        "wind_kmh": 22,
+        "precip_prob": 47,
         "windy": false
       },
       "round": null,
@@ -21480,7 +21582,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 8,
-        "wind_kmh": 6,
+        "wind_kmh": 18,
         "precip_prob": 1,
         "windy": false
       },
@@ -22754,9 +22856,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 27,
-        "wind_kmh": 11,
-        "precip_prob": 43,
+        "temp_c": 26,
+        "wind_kmh": 13,
+        "precip_prob": 42,
         "windy": false
       },
       "round": null,
@@ -25292,9 +25394,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 8,
-        "wind_kmh": 10,
-        "precip_prob": 0,
+        "temp_c": 7,
+        "wind_kmh": 12,
+        "precip_prob": 2,
         "windy": false
       },
       "round": null,
@@ -26567,9 +26669,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 3,
-        "wind_kmh": 8,
-        "precip_prob": 14,
+        "temp_c": 2,
+        "wind_kmh": 7,
+        "precip_prob": 27,
         "windy": false
       },
       "round": null,
@@ -29113,10 +29215,10 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 7,
-        "wind_kmh": 19,
+        "temp_c": 8,
+        "wind_kmh": 17,
         "precip_prob": 0,
-        "windy": true
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -29241,7 +29343,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": true,
+        "windy": false,
         "dome": false
       },
       "line_history": [
@@ -29582,7 +29684,7 @@
           "team": "DAL",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xvwroirev2kie6oiphtz",
-          "prob": 58.6,
+          "prob": 59.1,
           "season_tds": 15,
           "status": null,
           "games": 14,
@@ -29716,7 +29818,7 @@
           "team": "DAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbblzwtynxr15ovzkevi",
-          "prob": 43.2,
+          "prob": 43.6,
           "season_tds": 10,
           "status": null,
           "games": 14,
@@ -29984,7 +30086,7 @@
           "team": "DAL",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvscmqq1qki8zfsemmcd",
-          "prob": 33.7,
+          "prob": 34.1,
           "season_tds": 6,
           "status": null,
           "games": 14,
@@ -30051,7 +30153,7 @@
           "team": "DAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cbpyykoguf7rsxezqzvk",
-          "prob": 33.5,
+          "prob": 33.8,
           "season_tds": 6,
           "status": null,
           "games": 13,
@@ -30185,7 +30287,7 @@
           "team": "DAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",
-          "prob": 25.6,
+          "prob": 25.9,
           "season_tds": 3,
           "status": null,
           "games": 13,
@@ -30319,13 +30421,13 @@
           "team": "DAL",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sko2pmuqociwa92ep1ad",
-          "prob": 17.7,
+          "prob": 17.9,
           "season_tds": 1,
           "status": null,
           "games": 14,
           "snap": 75,
           "xtd": 0.13,
-          "depth": "TE2",
+          "depth": "TE1",
           "form": [
             {
               "week": 10,
@@ -30390,7 +30492,7 @@
         "roof": "retractable",
         "temp_c": 12,
         "wind_kmh": 10,
-        "precip_prob": 0,
+        "precip_prob": 1,
         "windy": false
       },
       "round": null,
@@ -30437,8 +30539,8 @@
             "available": true
           },
           {
-            "player_id": "00-0038041",
-            "name": "Jake Ferguson",
+            "player_id": "00-0039530",
+            "name": "Brevyn Spann-Ford",
             "pos": "TE",
             "rank": 1,
             "status": null,
@@ -31893,7 +31995,7 @@
           "actual": 75.8
         },
         "model_agrees": true,
-        "model_prob": 61.4
+        "model_prob": 62.2
       },
       {
         "best_fr": {
@@ -32251,7 +32353,7 @@
         "team": "DAL",
         "position": "RB",
         "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xvwroirev2kie6oiphtz",
-        "prob": 58.6,
+        "prob": 59.1,
         "season_tds": 15,
         "status": null,
         "games": 14,
@@ -32313,7 +32415,7 @@
         "scored_last": 2,
         "game_id": "2026_16_JAX_DAL",
         "opponent": "JAX",
-        "fair_odds": 1.71,
+        "fair_odds": 1.69,
         "hist": {
           "label": "50 % et plus",
           "min": 50,
@@ -33055,12 +33157,12 @@
     "type": "consensus",
     "games": 16,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-24T02:37:46+00:00",
     "credits": "350"
   },
   "sources": {
-    "injuries": 0,
+    "injuries": 14,
     "lineups": 32,
     "weather_errors": 0
   },
@@ -33315,7 +33417,7 @@
       "team": "DAL",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xvwroirev2kie6oiphtz",
-      "prob": 58.6,
+      "prob": 59.1,
       "season_tds": 15,
       "status": null,
       "games": 14,
@@ -43497,7 +43599,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-24T02:37:53+00:00",
+    "generated_at": "2026-12-24T12:27:03+00:00",
     "spread_sd": {
       "best_sd": 11.25,
       "games": 2973
