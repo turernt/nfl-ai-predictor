@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:00:22+00:00",
+  "generated_at": "2026-12-25T00:03:04+00:00",
   "season": 2026,
   "week": 16,
   "week_label": "Semaine 16",
@@ -33204,7 +33204,7 @@
     "type": "consensus",
     "games": 16,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-25T00:00:16+00:00",
     "credits": "344"
   },
@@ -43646,7 +43646,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-25T00:00:22+00:00",
+    "generated_at": "2026-12-25T00:03:04+00:00",
     "spread_sd": {
       "best_sd": 11.25,
       "games": 2973
