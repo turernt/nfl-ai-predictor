@@ -10758,80 +10758,80 @@
     "price": 1.56,
     "book": "PMU (FR)"
    },
-   "close_prob": 59.1,
-   "closed_at": "2026-12-27T16:48+00:00",
+   "close_prob": 57.2,
+   "closed_at": "2026-12-27T20:40+00:00",
    "scorers": [
     {
      "id": "00-0035261",
      "name": "Tony Pollard",
      "team": "TEN",
-     "prob": 57.8
+     "prob": 58.3
     },
     {
      "id": "00-0040122",
      "name": "Ashton Jeanty",
      "team": "LV",
-     "prob": 51.5
+     "prob": 51.0
     },
     {
      "id": "00-0040170",
      "name": "Elic Ayomanor",
      "team": "TEN",
-     "prob": 34.9
+     "prob": 35.2
     },
     {
      "id": "00-0038563",
      "name": "Tre Tucker",
      "team": "LV",
-     "prob": 33.7
+     "prob": 33.3
     },
     {
      "id": "00-0039338",
      "name": "Brock Bowers",
      "team": "LV",
-     "prob": 32.9
+     "prob": 32.5
     },
     {
      "id": "00-0040584",
      "name": "Gunnar Helm",
      "team": "TEN",
-     "prob": 29.6
+     "prob": 29.9
     },
     {
      "id": "00-0040676",
      "name": "Cam Ward",
      "team": "TEN",
-     "prob": 26.7
+     "prob": 26.9
     },
     {
      "id": "00-0037291",
      "name": "Jalen Nailor",
      "team": "LV",
-     "prob": 24.7
+     "prob": 24.5
     },
     {
      "id": "00-0040878",
      "name": "Mike Washington Jr.",
      "team": "LV",
-     "prob": 23.6
+     "prob": 23.2
     },
     {
      "id": "00-0041562",
      "name": "Fernando Mendoza",
      "team": "LV",
-     "prob": 20.7
+     "prob": 20.6
     },
     {
      "id": "00-0038115",
      "name": "Daniel Bellinger",
      "team": "TEN",
-     "prob": 14.3
+     "prob": 14.5
     },
     {
      "id": "00-0040522",
      "name": "Xavier Restrepo",
      "team": "TEN",
-     "prob": 14.0
+     "prob": 14.2
     }
    ]
   },
@@ -10848,66 +10848,72 @@
     "price": 1.64,
     "book": "PMU (FR)"
    },
-   "close_prob": 58.6,
-   "closed_at": "2026-12-27T16:48+00:00",
+   "close_prob": 54.4,
+   "closed_at": "2026-12-27T20:40+00:00",
    "scorers": [
     {
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 55.4
+     "prob": 54.3
     },
     {
      "id": "00-0038134",
      "name": "Kenneth Walker III",
      "team": "KC",
-     "prob": 53.0
+     "prob": 54.2
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 42.0
-    },
-    {
-     "id": "00-0029892",
-     "name": "Kyle Juszczyk",
-     "team": "SF",
-     "prob": 29.9
+     "prob": 41.2
     },
     {
      "id": "00-0030506",
      "name": "Travis Kelce",
      "team": "KC",
-     "prob": 29.3
+     "prob": 30.0
+    },
+    {
+     "id": "00-0029892",
+     "name": "Kyle Juszczyk",
+     "team": "SF",
+     "prob": 29.0
     },
     {
      "id": "00-0041013",
      "name": "Emmett Johnson",
      "team": "KC",
-     "prob": 25.0
+     "prob": 25.9
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 24.5
+     "prob": 23.7
     },
     {
      "id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
-     "prob": 21.6
+     "prob": 22.2
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 19.7
+     "prob": 19.2
     },
     {
      "id": "00-0039894",
      "name": "Xavier Worthy",
+     "team": "KC",
+     "prob": 16.5
+    },
+    {
+     "id": "00-0038997",
+     "name": "Josh Downs",
      "team": "KC",
      "prob": 16.0
     },
@@ -10915,13 +10921,7 @@
      "id": "00-0037834",
      "name": "Brock Purdy",
      "team": "SF",
-     "prob": 15.6
-    },
-    {
-     "id": "00-0038997",
-     "name": "Josh Downs",
-     "team": "KC",
-     "prob": 15.5
+     "prob": 15.4
     }
    ]
   },
@@ -10938,80 +10938,80 @@
     "price": 1.42,
     "book": "PMU (FR)"
    },
-   "close_prob": 63.1,
-   "closed_at": "2026-12-27T16:48+00:00",
+   "close_prob": 62.9,
+   "closed_at": "2026-12-27T20:40+00:00",
    "scorers": [
     {
      "id": "00-0036997",
      "name": "Javonte Williams",
      "team": "DAL",
-     "prob": 60.1
+     "prob": 60.8
     },
     {
      "id": "00-0040719",
      "name": "Bhayshul Tuten",
      "team": "JAX",
-     "prob": 51.1
+     "prob": 51.8
     },
     {
      "id": "00-0036358",
      "name": "CeeDee Lamb",
      "team": "DAL",
-     "prob": 44.5
+     "prob": 45.3
     },
     {
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 40.4
+     "prob": 41.0
     },
     {
      "id": "00-0038606",
      "name": "Parker Washington",
      "team": "JAX",
-     "prob": 35.6
+     "prob": 36.2
     },
     {
      "id": "00-0033077",
      "name": "Dak Prescott",
      "team": "DAL",
-     "prob": 34.9
-    },
-    {
-     "id": "00-0038611",
-     "name": "Chris Rodriguez Jr.",
-     "team": "JAX",
-     "prob": 34.7
+     "prob": 35.6
     },
     {
      "id": "00-0037247",
      "name": "George Pickens",
      "team": "DAL",
-     "prob": 34.7
+     "prob": 35.4
+    },
+    {
+     "id": "00-0038611",
+     "name": "Chris Rodriguez Jr.",
+     "team": "JAX",
+     "prob": 35.3
     },
     {
      "id": "00-0036158",
      "name": "J.K. Dobbins",
      "team": "JAX",
-     "prob": 27.5
+     "prob": 28.0
     },
     {
      "id": "00-0039410",
      "name": "Ryan Flournoy",
      "team": "DAL",
-     "prob": 26.6
+     "prob": 27.2
     },
     {
      "id": "00-0036971",
      "name": "Trevor Lawrence",
      "team": "JAX",
-     "prob": 24.1
+     "prob": 24.6
     },
     {
      "id": "00-0039530",
      "name": "Brevyn Spann-Ford",
      "team": "DAL",
-     "prob": 18.5
+     "prob": 18.9
     }
    ]
   },
@@ -11028,8 +11028,8 @@
     "price": 1.27,
     "book": "PMU (FR)"
    },
-   "close_prob": 71.6,
-   "closed_at": "2026-12-27T16:48+00:00",
+   "close_prob": 71.4,
+   "closed_at": "2026-12-27T20:40+00:00",
    "scorers": [
     {
      "id": "00-0039139",
