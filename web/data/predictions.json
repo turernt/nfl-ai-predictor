@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:45:36+00:00",
+  "generated_at": "2026-12-27T16:48:34+00:00",
   "season": 2026,
   "week": 16,
   "week_label": "Semaine 16",
@@ -17140,8 +17140,8 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 7,
-        "wind_kmh": 7,
+        "temp_c": 6,
+        "wind_kmh": 9,
         "precip_prob": 25,
         "windy": false
       },
@@ -19886,8 +19886,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 27,
-        "wind_kmh": 10,
+        "temp_c": 26,
+        "wind_kmh": 8,
         "precip_prob": 7,
         "windy": false
       },
@@ -28019,7 +28019,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 10,
-        "wind_kmh": 7,
+        "wind_kmh": 6,
         "precip_prob": 0,
         "windy": false
       },
@@ -30667,7 +30667,7 @@
     "type": "consensus",
     "games": 10,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2026-12-27T16:45:31+00:00",
     "credits": "320"
   },
@@ -41097,7 +41097,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-27T16:45:36+00:00",
+    "generated_at": "2026-12-27T16:48:34+00:00",
     "spread_sd": {
       "best_sd": 11.25,
       "games": 2979
