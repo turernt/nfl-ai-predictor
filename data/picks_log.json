@@ -10855,75 +10855,90 @@
      "id": "00-0035261",
      "name": "Tony Pollard",
      "team": "TEN",
-     "prob": 58.3
+     "prob": 58.3,
+     "scored": true
     },
     {
      "id": "00-0040122",
      "name": "Ashton Jeanty",
      "team": "LV",
-     "prob": 51.0
+     "prob": 51.0,
+     "scored": true
     },
     {
      "id": "00-0040170",
      "name": "Elic Ayomanor",
      "team": "TEN",
-     "prob": 35.2
+     "prob": 35.2,
+     "scored": false
     },
     {
      "id": "00-0038563",
      "name": "Tre Tucker",
      "team": "LV",
-     "prob": 33.3
+     "prob": 33.3,
+     "scored": false
     },
     {
      "id": "00-0039338",
      "name": "Brock Bowers",
      "team": "LV",
-     "prob": 32.5
+     "prob": 32.5,
+     "scored": false
     },
     {
      "id": "00-0040584",
      "name": "Gunnar Helm",
      "team": "TEN",
-     "prob": 29.9
+     "prob": 29.9,
+     "scored": false
     },
     {
      "id": "00-0040676",
      "name": "Cam Ward",
      "team": "TEN",
-     "prob": 26.9
+     "prob": 26.9,
+     "scored": false
     },
     {
      "id": "00-0037291",
      "name": "Jalen Nailor",
      "team": "LV",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": false
     },
     {
      "id": "00-0040878",
      "name": "Mike Washington Jr.",
      "team": "LV",
-     "prob": 23.2
+     "prob": 23.2,
+     "scored": false
     },
     {
      "id": "00-0041562",
      "name": "Fernando Mendoza",
      "team": "LV",
-     "prob": 20.6
+     "prob": 20.6,
+     "scored": false
     },
     {
      "id": "00-0038115",
      "name": "Daniel Bellinger",
      "team": "TEN",
-     "prob": 14.5
+     "prob": 14.5,
+     "scored": false
     },
     {
      "id": "00-0040522",
      "name": "Xavier Restrepo",
      "team": "TEN",
-     "prob": 14.2
+     "prob": 14.2,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "10-16",
+   "close_mkt": 56.5
   },
   "2026_16_SF_KC": {
    "season": 2026,
@@ -10945,75 +10960,90 @@
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 54.3
+     "prob": 54.3,
+     "scored": false
     },
     {
      "id": "00-0038134",
      "name": "Kenneth Walker III",
      "team": "KC",
-     "prob": 54.2
+     "prob": 54.2,
+     "scored": true
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 41.2
+     "prob": 41.2,
+     "scored": false
     },
     {
      "id": "00-0030506",
      "name": "Travis Kelce",
      "team": "KC",
-     "prob": 30.0
+     "prob": 30.0,
+     "scored": false
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 29.0
+     "prob": 29.0,
+     "scored": false
     },
     {
      "id": "00-0041013",
      "name": "Emmett Johnson",
      "team": "KC",
-     "prob": 25.9
+     "prob": 25.9,
+     "scored": false
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 23.7
+     "prob": 23.7,
+     "scored": false
     },
     {
      "id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
-     "prob": 22.2
+     "prob": 22.2,
+     "scored": true
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 19.2
+     "prob": 19.2,
+     "scored": false
     },
     {
      "id": "00-0039894",
      "name": "Xavier Worthy",
      "team": "KC",
-     "prob": 16.5
+     "prob": 16.5,
+     "scored": false
     },
     {
      "id": "00-0038997",
      "name": "Josh Downs",
      "team": "KC",
-     "prob": 16.0
+     "prob": 16.0,
+     "scored": false
     },
     {
      "id": "00-0037834",
      "name": "Brock Purdy",
      "team": "SF",
-     "prob": 15.4
+     "prob": 15.4,
+     "scored": false
     }
-   ]
+   ],
+   "result": "D",
+   "score": "9-20",
+   "close_mkt": 53.1
   },
   "2026_16_JAX_DAL": {
    "season": 2026,
@@ -11119,7 +11149,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 71.8,
-   "closed_at": "2026-12-28T00:05+00:00",
+   "closed_at": "2026-12-28T02:08+00:00",
    "scorers": [
     {
      "id": "00-0039139",
