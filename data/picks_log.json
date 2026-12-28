@@ -11065,75 +11065,90 @@
      "id": "00-0036997",
      "name": "Javonte Williams",
      "team": "DAL",
-     "prob": 61.3
+     "prob": 61.3,
+     "scored": false
     },
     {
      "id": "00-0040719",
      "name": "Bhayshul Tuten",
      "team": "JAX",
-     "prob": 51.3
+     "prob": 51.3,
+     "scored": true
     },
     {
      "id": "00-0036358",
      "name": "CeeDee Lamb",
      "team": "DAL",
-     "prob": 45.6
+     "prob": 45.6,
+     "scored": false
     },
     {
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 40.7
+     "prob": 40.7,
+     "scored": true
     },
     {
      "id": "00-0038606",
      "name": "Parker Washington",
      "team": "JAX",
-     "prob": 35.9
+     "prob": 35.9,
+     "scored": false
     },
     {
      "id": "00-0033077",
      "name": "Dak Prescott",
      "team": "DAL",
-     "prob": 35.8
+     "prob": 35.8,
+     "scored": false
     },
     {
      "id": "00-0037247",
      "name": "George Pickens",
      "team": "DAL",
-     "prob": 35.7
+     "prob": 35.7,
+     "scored": true
     },
     {
      "id": "00-0038611",
      "name": "Chris Rodriguez Jr.",
      "team": "JAX",
-     "prob": 34.9
+     "prob": 34.9,
+     "scored": false
     },
     {
      "id": "00-0036158",
      "name": "J.K. Dobbins",
      "team": "JAX",
-     "prob": 27.7
+     "prob": 27.7,
+     "scored": false
     },
     {
      "id": "00-0039410",
      "name": "Ryan Flournoy",
      "team": "DAL",
-     "prob": 27.5
+     "prob": 27.5,
+     "scored": false
     },
     {
      "id": "00-0036971",
      "name": "Trevor Lawrence",
      "team": "JAX",
-     "prob": 24.5
+     "prob": 24.5,
+     "scored": false
     },
     {
      "id": "00-0039530",
      "name": "Brevyn Spann-Ford",
      "team": "DAL",
-     "prob": 19.1
+     "prob": 19.1,
+     "scored": true
     }
-   ]
+   ],
+   "result": "V",
+   "score": "30-24",
+   "close_mkt": 60.0
   },
   "2026_16_NYG_DET": {
    "season": 2026,
@@ -11149,7 +11164,7 @@
     "book": "PMU (FR)"
    },
    "close_prob": 71.8,
-   "closed_at": "2026-12-28T02:08+00:00",
+   "closed_at": "2026-12-28T14:15+00:00",
    "scorers": [
     {
      "id": "00-0039139",
