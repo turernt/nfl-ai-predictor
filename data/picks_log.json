@@ -11269,7 +11269,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 78.1,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0036900",
@@ -11359,7 +11359,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 74.2,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0040719",
@@ -11449,7 +11449,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 75.5,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -11539,13 +11539,13 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 59.8,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0038542",
      "name": "Bijan Robinson",
      "team": "ATL",
-     "prob": 43.6
+     "prob": 43.8
     },
     {
      "id": "00-0039373",
@@ -11575,19 +11575,19 @@
      "id": "00-0037741",
      "name": "Jahan Dotson",
      "team": "ATL",
-     "prob": 27.1
+     "prob": 27.2
     },
     {
      "id": "00-0037238",
      "name": "Drake London",
      "team": "ATL",
-     "prob": 26.6
+     "prob": 26.7
     },
     {
      "id": "00-0036970",
      "name": "Kyle Pitts",
      "team": "ATL",
-     "prob": 23.2
+     "prob": 23.3
     },
     {
      "id": "00-0033906",
@@ -11605,13 +11605,13 @@
      "id": "00-0041044",
      "name": "Zachariah Branch",
      "team": "ATL",
-     "prob": 18.5
+     "prob": 18.6
     },
     {
      "id": "00-0037746",
      "name": "Brian Robinson",
      "team": "ATL",
-     "prob": 14.5
+     "prob": 14.6
     }
    ]
   },
@@ -11629,7 +11629,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 62.0,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -11719,7 +11719,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 68.3,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -11809,7 +11809,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 58.1,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -11899,7 +11899,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.6,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -11971,7 +11971,7 @@
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 8.4
+     "prob": 8.5
     }
    ]
   },
@@ -11989,7 +11989,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 65.9,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0036322",
@@ -12063,7 +12063,11 @@
      "team": "NYJ",
      "prob": 11.9
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 37.5,
+    "wind": 22
+   }
   },
   "2026_17_LA_TB": {
    "season": 2026,
@@ -12079,7 +12083,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.5,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0039738",
@@ -12169,7 +12173,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 53.3,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0035261",
@@ -12259,7 +12263,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 70.4,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0040122",
@@ -12319,7 +12323,7 @@
      "id": "00-0041368",
      "name": "Harrison Wallace III",
      "team": "ARI",
-     "prob": 18.6
+     "prob": 18.7
     },
     {
      "id": "00-0041027",
@@ -12349,79 +12353,79 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 66.0,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "prob": 57.8
+     "prob": 56.0
     },
     {
      "id": "00-0036275",
      "name": "D'Andre Swift",
      "team": "CHI",
-     "prob": 53.9
+     "prob": 52.4
     },
     {
      "id": "00-0040236",
      "name": "Kyle Monangai",
      "team": "CHI",
-     "prob": 43.1
+     "prob": 41.7
     },
     {
      "id": "00-0039919",
      "name": "Rome Odunze",
      "team": "CHI",
-     "prob": 40.0
+     "prob": 38.6
     },
     {
      "id": "00-0037240",
      "name": "Jameson Williams",
      "team": "DET",
-     "prob": 34.4
+     "prob": 32.9
     },
     {
      "id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "prob": 31.1
+     "prob": 29.7
     },
     {
      "id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
-     "prob": 28.8
+     "prob": 27.6
     },
     {
      "id": "00-0039065",
      "name": "Sam LaPorta",
      "team": "DET",
-     "prob": 25.2
+     "prob": 24.0
     },
     {
      "id": "00-0040126",
      "name": "Colston Loveland",
      "team": "CHI",
-     "prob": 21.7
+     "prob": 20.7
     },
     {
      "id": "00-0039918",
      "name": "Caleb Williams",
      "team": "CHI",
-     "prob": 19.6
+     "prob": 18.7
     },
     {
      "id": "00-0040669",
      "name": "Isaac TeSlaa",
      "team": "DET",
-     "prob": 18.8
+     "prob": 17.8
     },
     {
      "id": "00-0033106",
      "name": "Jared Goff",
      "team": "DET",
-     "prob": 16.3
+     "prob": 15.4
     }
    ]
   },
@@ -12439,84 +12443,84 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.6,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0033280",
      "name": "Christian McCaffrey",
      "team": "SF",
-     "prob": 68.7
+     "prob": 68.1
     },
     {
      "id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
-     "prob": 46.3
+     "prob": 45.6
     },
     {
      "id": "00-0029892",
      "name": "Kyle Juszczyk",
      "team": "SF",
-     "prob": 36.1
+     "prob": 35.5
     },
     {
      "id": "00-0041052",
      "name": "Kaelon Black",
      "team": "SF",
-     "prob": 30.3
+     "prob": 29.8
     },
     {
      "id": "00-0030279",
      "name": "Keenan Allen",
      "team": "SF",
-     "prob": 26.1
+     "prob": 25.6
     },
     {
      "id": "00-0031408",
      "name": "Mike Evans",
      "team": "SF",
-     "prob": 25.1
+     "prob": 24.6
     },
     {
      "id": "00-0036912",
      "name": "DeVonta Smith",
      "team": "PHI",
-     "prob": 19.0
+     "prob": 17.9
     },
     {
      "id": "00-0040867",
      "name": "Makai Lemon",
      "team": "PHI",
-     "prob": 12.4
+     "prob": 11.7
     },
     {
      "id": "00-0040024",
      "name": "Darius Cooper",
      "team": "PHI",
-     "prob": 10.0
+     "prob": 9.4
     },
     {
      "id": "00-0038555",
      "name": "Tank Bigsby",
      "team": "PHI",
-     "prob": 7.2
+     "prob": 6.8
     },
     {
      "id": "00-0039746",
      "name": "Will Shipley",
      "team": "PHI",
-     "prob": 6.8
+     "prob": 6.4
     },
     {
      "id": "00-0034351",
      "name": "Dallas Goedert",
      "team": "PHI",
-     "prob": 6.7
+     "prob": 6.3
     }
    ],
    "wind_total": {
-    "line": 41.5,
-    "wind": 21
+    "line": 40.5,
+    "wind": 20
    }
   },
   "2026_17_DEN_NE": {
@@ -12533,7 +12537,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 60.0,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0041496",
@@ -12623,84 +12627,84 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.8,
-   "closed_at": "2026-12-29T13:31+00:00",
+   "closed_at": "2026-12-29T22:14+00:00",
    "scorers": [
     {
      "id": "00-0035700",
      "name": "Josh Jacobs",
      "team": "GB",
-     "prob": 43.0
+     "prob": 42.1
     },
     {
      "id": "00-0040667",
      "name": "Matthew Golden",
      "team": "GB",
-     "prob": 36.6
+     "prob": 35.8
     },
     {
      "id": "00-0038124",
      "name": "Christian Watson",
      "team": "GB",
-     "prob": 36.0
+     "prob": 35.2
     },
     {
      "id": "00-0036554",
      "name": "Nico Collins",
      "team": "HOU",
-     "prob": 26.4
+     "prob": 25.6
     },
     {
      "id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
-     "prob": 24.6
+     "prob": 23.8
     },
     {
      "id": "00-0038618",
      "name": "Xavier Hutchinson",
      "team": "HOU",
-     "prob": 20.9
+     "prob": 20.3
     },
     {
      "id": "00-0036264",
      "name": "Jordan Love",
      "team": "GB",
-     "prob": 20.7
+     "prob": 20.2
     },
     {
      "id": "00-0039849",
      "name": "Marvin Harrison Jr.",
      "team": "HOU",
-     "prob": 20.3
+     "prob": 19.6
     },
     {
      "id": "00-0040009",
      "name": "Savion Williams",
      "team": "GB",
-     "prob": 17.9
+     "prob": 17.4
     },
     {
      "id": "00-0038685",
      "name": "Chris Brooks",
      "team": "GB",
-     "prob": 16.5
+     "prob": 16.0
     },
     {
      "id": "00-0034383",
      "name": "Dalton Schultz",
      "team": "HOU",
-     "prob": 14.6
+     "prob": 14.1
     },
     {
      "id": "00-0038608",
      "name": "Kayshon Boutte",
      "team": "HOU",
-     "prob": 12.1
+     "prob": 11.7
     }
    ],
    "wind_total": {
-    "line": 42.5,
-    "wind": 26
+    "line": 41.5,
+    "wind": 25
    }
   }
  }
