@@ -11163,80 +11163,80 @@
     "price": 1.27,
     "book": "PMU (FR)"
    },
-   "close_prob": 71.8,
-   "closed_at": "2026-12-28T14:15+00:00",
+   "close_prob": 74.4,
+   "closed_at": "2026-12-29T00:18+00:00",
    "scorers": [
     {
      "id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "prob": 67.2
+     "prob": 68.1
     },
     {
      "id": "00-0037240",
      "name": "Jameson Williams",
      "team": "DET",
-     "prob": 42.1
-    },
-    {
-     "id": "00-0040715",
-     "name": "Cam Skattebo",
-     "team": "NYG",
-     "prob": 33.0
-    },
-    {
-     "id": "00-0037838",
-     "name": "Isaiah Likely",
-     "team": "NYG",
-     "prob": 32.7
+     "prob": 42.8
     },
     {
      "id": "00-0039065",
      "name": "Sam LaPorta",
      "team": "DET",
-     "prob": 32.7
+     "prob": 33.3
+    },
+    {
+     "id": "00-0040715",
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "prob": 32.0
+    },
+    {
+     "id": "00-0037838",
+     "name": "Isaiah Likely",
+     "team": "NYG",
+     "prob": 32.0
     },
     {
      "id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "prob": 29.1
+     "prob": 29.7
     },
     {
      "id": "00-0039337",
      "name": "Malik Nabers",
      "team": "NYG",
-     "prob": 28.3
+     "prob": 27.6
     },
     {
      "id": "00-0040669",
      "name": "Isaac TeSlaa",
      "team": "DET",
-     "prob": 24.3
-    },
-    {
-     "id": "00-0039384",
-     "name": "Tyrone Tracy Jr.",
-     "team": "NYG",
-     "prob": 21.4
+     "prob": 24.7
     },
     {
      "id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
-     "prob": 21.4
+     "prob": 20.8
+    },
+    {
+     "id": "00-0039384",
+     "name": "Tyrone Tracy Jr.",
+     "team": "NYG",
+     "prob": 20.7
     },
     {
      "id": "00-0033106",
      "name": "Jared Goff",
      "team": "DET",
-     "prob": 19.5
+     "prob": 19.7
     },
     {
      "id": "00-0035250",
      "name": "Devin Singletary",
      "team": "NYG",
-     "prob": 17.5
+     "prob": 16.8
     }
    ]
   }
