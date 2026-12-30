@@ -11269,7 +11269,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 81.8,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0038597",
@@ -11359,7 +11359,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 72.9,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0040719",
@@ -11449,7 +11449,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 77.4,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -11539,7 +11539,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 60.0,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0038542",
@@ -11629,7 +11629,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.7,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -11719,7 +11719,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 68.0,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -11809,7 +11809,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.2,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -11899,7 +11899,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.2,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -11941,37 +11941,37 @@
      "id": "00-0040198",
      "name": "Ollie Gordon II",
      "team": "MIA",
-     "prob": 20.1
+     "prob": 20.5
     },
     {
      "id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
-     "prob": 13.8
-    },
-    {
-     "id": "00-0038128",
-     "name": "Malik Willis",
-     "team": "MIA",
-     "prob": 9.6
+     "prob": 14.0
     },
     {
      "id": "00-0037252",
      "name": "Greg Dulcich",
      "team": "MIA",
-     "prob": 9.4
+     "prob": 9.6
     },
     {
      "id": "00-0041525",
      "name": "Chris Bell",
      "team": "MIA",
-     "prob": 9.0
+     "prob": 9.1
     },
     {
      "id": "00-0041529",
      "name": "Kevin Coleman Jr.",
      "team": "MIA",
-     "prob": 8.2
+     "prob": 8.4
+    },
+    {
+     "id": "00-0040014",
+     "name": "Kyle McCord",
+     "team": "MIA",
+     "prob": 7.4
     }
    ]
   },
@@ -11989,7 +11989,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 66.3,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0036322",
@@ -12063,11 +12063,7 @@
      "team": "NYJ",
      "prob": 11.9
     }
-   ],
-   "wind_total": {
-    "line": 37.5,
-    "wind": 25
-   }
+   ]
   },
   "2026_17_LA_TB": {
    "season": 2026,
@@ -12083,7 +12079,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.6,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0039738",
@@ -12173,7 +12169,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 55.1,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0035261",
@@ -12263,7 +12259,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 71.4,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0040122",
@@ -12353,7 +12349,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 68.0,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -12427,7 +12423,11 @@
      "team": "DET",
      "prob": 15.2
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 49.5,
+    "wind": 21
+   }
   },
   "2026_17_PHI_SF": {
    "season": 2026,
@@ -12443,7 +12443,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.6,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0033280",
@@ -12533,7 +12533,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 58.1,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0036875",
@@ -12623,7 +12623,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.0,
-   "closed_at": "2026-12-30T02:42+00:00",
+   "closed_at": "2026-12-30T12:50+00:00",
    "scorers": [
     {
      "id": "00-0035700",
@@ -12700,7 +12700,7 @@
    ],
    "wind_total": {
     "line": 41.5,
-    "wind": 26
+    "wind": 29
    }
   }
  }
