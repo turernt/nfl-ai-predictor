@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:05:20+00:00",
+  "generated_at": "2026-12-31T02:41:39+00:00",
   "season": 2026,
   "week": 17,
   "week_label": "Semaine 17",
@@ -13287,9 +13287,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 1,
-        "wind_kmh": 4,
-        "precip_prob": 1,
+        "temp_c": 0,
+        "wind_kmh": 6,
+        "precip_prob": 0,
         "windy": false
       },
       "round": null,
@@ -13427,6 +13427,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 81.8,
+          "spread": -10.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 81.8,
           "spread": -10.5,
           "books": 29
@@ -14699,6 +14705,12 @@
           "prob_home": 72.9,
           "spread": -6.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-31",
+          "prob_home": 72.9,
+          "spread": -6.5,
+          "books": 29
         }
       ]
     },
@@ -15964,6 +15976,12 @@
           "prob_home": 22.6,
           "spread": 7.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-31",
+          "prob_home": 22.6,
+          "spread": 7.5,
+          "books": 29
         }
       ]
     },
@@ -17083,7 +17101,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 10,
-        "wind_kmh": 15,
+        "wind_kmh": 12,
         "precip_prob": 0,
         "windy": false
       },
@@ -17222,6 +17240,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 40.0,
+          "spread": 3.0,
+          "books": 28
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 40.0,
           "spread": 3.0,
           "books": 28
@@ -18352,7 +18376,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 9,
-        "wind_kmh": 8,
+        "wind_kmh": 7,
         "precip_prob": 0,
         "windy": false
       },
@@ -18491,6 +18515,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 36.3,
+          "spread": 3.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 36.3,
           "spread": 3.5,
           "books": 29
@@ -19620,8 +19650,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 4,
-        "wind_kmh": 10,
+        "temp_c": 5,
+        "wind_kmh": 11,
         "precip_prob": 0,
         "windy": false
       },
@@ -19760,6 +19790,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 68.0,
+          "spread": -4.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 68.0,
           "spread": -4.5,
           "books": 29
@@ -20881,8 +20917,8 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 17,
-        "wind_kmh": 17,
+        "temp_c": 20,
+        "wind_kmh": 22,
         "precip_prob": 67,
         "windy": false
       },
@@ -21021,6 +21057,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 63.2,
+          "spread": -3.5,
+          "books": 28
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 63.2,
           "spread": -3.5,
           "books": 28
@@ -22150,8 +22192,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 23,
-        "wind_kmh": 16,
+        "temp_c": 22,
+        "wind_kmh": 14,
         "precip_prob": 1,
         "windy": false
       },
@@ -22290,6 +22332,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 7.8,
+          "spread": 17.0,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 7.8,
           "spread": 17.0,
           "books": 29
@@ -23420,9 +23468,9 @@
       "weather": {
         "roof": "open",
         "temp_c": 5,
-        "wind_kmh": 17,
+        "wind_kmh": 20,
         "precip_prob": 1,
-        "windy": false
+        "windy": true
       },
       "round": null,
       "lineup": {
@@ -23547,7 +23595,7 @@
       "flags": {
         "value": false,
         "key_out": 0,
-        "windy": false,
+        "windy": true,
         "dome": false
       },
       "line_history": [
@@ -23559,6 +23607,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 33.7,
+          "spread": 4.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 33.7,
           "spread": 4.5,
           "books": 29
@@ -24831,6 +24885,12 @@
           "prob_home": 35.4,
           "spread": 3.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-31",
+          "prob_home": 35.4,
+          "spread": 3.5,
+          "books": 29
         }
       ]
     },
@@ -25957,8 +26017,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 11,
-        "wind_kmh": 8,
+        "temp_c": 15,
+        "wind_kmh": 10,
         "precip_prob": 8,
         "windy": false
       },
@@ -26097,6 +26157,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 44.9,
+          "spread": 2.0,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 44.9,
           "spread": 2.0,
           "books": 29
@@ -27227,7 +27293,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 14,
-        "wind_kmh": 5,
+        "wind_kmh": 6,
         "precip_prob": 0,
         "windy": false
       },
@@ -27369,6 +27435,12 @@
           "prob_home": 28.6,
           "spread": 5.5,
           "books": 29
+        },
+        {
+          "date": "2026-12-31",
+          "prob_home": 28.6,
+          "spread": 5.5,
+          "books": 29
         }
       ]
     },
@@ -27409,7 +27481,7 @@
       "model_spread": -1.9,
       "model_prob_home": 56.5,
       "vegas_spread": -5.5,
-      "vegas_total": 49.5,
+      "vegas_total": 50.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -27689,7 +27761,7 @@
           "team": "DET",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
-          "prob": 54.8,
+          "prob": 55.7,
           "season_tds": 23,
           "status": null,
           "games": 14,
@@ -27756,7 +27828,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-          "prob": 53.4,
+          "prob": 54.2,
           "season_tds": 15,
           "status": null,
           "games": 14,
@@ -27823,7 +27895,7 @@
           "team": "CHI",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sdrq7yje01g4fvsikoga",
-          "prob": 42.6,
+          "prob": 43.4,
           "season_tds": 7,
           "status": null,
           "games": 10,
@@ -27890,7 +27962,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kqxetflykjn9clz04k68",
-          "prob": 39.3,
+          "prob": 40.0,
           "season_tds": 6,
           "status": null,
           "games": 15,
@@ -27957,7 +28029,7 @@
           "team": "DET",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
-          "prob": 32.1,
+          "prob": 32.9,
           "season_tds": 8,
           "status": null,
           "games": 15,
@@ -28024,7 +28096,7 @@
           "team": "DET",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
-          "prob": 28.9,
+          "prob": 29.7,
           "season_tds": 9,
           "status": null,
           "games": 15,
@@ -28091,7 +28163,7 @@
           "team": "CHI",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
-          "prob": 28.2,
+          "prob": 28.8,
           "season_tds": 6,
           "status": null,
           "games": 15,
@@ -28158,7 +28230,7 @@
           "team": "DET",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
-          "prob": 23.4,
+          "prob": 24.0,
           "season_tds": 4,
           "status": null,
           "games": 15,
@@ -28225,7 +28297,7 @@
           "team": "CHI",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdeidev1typrqjijtb3a",
-          "prob": 21.2,
+          "prob": 21.7,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -28292,7 +28364,7 @@
           "team": "CHI",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h4qs11kutwiw7whekmyt",
-          "prob": 18.9,
+          "prob": 19.3,
           "season_tds": 3,
           "status": null,
           "games": 12,
@@ -28359,7 +28431,7 @@
           "team": "DET",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
-          "prob": 17.3,
+          "prob": 17.8,
           "season_tds": 2,
           "status": null,
           "games": 13,
@@ -28426,7 +28498,7 @@
           "team": "DET",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
-          "prob": 15.2,
+          "prob": 15.6,
           "season_tds": 2,
           "status": null,
           "games": 15,
@@ -28495,8 +28567,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 5,
-        "wind_kmh": 19,
+        "temp_c": 6,
+        "wind_kmh": 20,
         "precip_prob": 5,
         "windy": true
       },
@@ -28635,6 +28707,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 68.0,
+          "spread": -5.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 68.0,
           "spread": -5.5,
           "books": 29
@@ -29764,8 +29842,8 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 12,
-        "wind_kmh": 15,
+        "temp_c": 13,
+        "wind_kmh": 6,
         "precip_prob": 87,
         "windy": false
       },
@@ -29904,6 +29982,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 92.6,
+          "spread": -16.5,
+          "books": 29
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 92.6,
           "spread": -16.5,
           "books": 29
@@ -31026,7 +31110,7 @@
       "weather": {
         "roof": "open",
         "temp_c": -2,
-        "wind_kmh": 15,
+        "wind_kmh": 14,
         "precip_prob": 1,
         "windy": false
       },
@@ -31165,6 +31249,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 41.9,
+          "spread": 2.5,
+          "books": 28
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 41.9,
           "spread": 2.5,
           "books": 28
@@ -32287,7 +32377,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 3,
-        "wind_kmh": 30,
+        "wind_kmh": 28,
         "precip_prob": 29,
         "windy": true
       },
@@ -32426,6 +32516,12 @@
         },
         {
           "date": "2026-12-30",
+          "prob_home": 63.0,
+          "spread": -3.5,
+          "books": 28
+        },
+        {
+          "date": "2026-12-31",
           "prob_home": 63.0,
           "spread": -3.5,
           "books": 28
@@ -33167,7 +33263,7 @@
         "team": "DET",
         "position": "RB",
         "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
-        "prob": 54.8,
+        "prob": 55.7,
         "season_tds": 23,
         "status": null,
         "games": 14,
@@ -33229,7 +33325,84 @@
         "scored_last": 5,
         "game_id": "2026_17_DET_CHI",
         "opponent": "CHI",
-        "fair_odds": 1.82,
+        "fair_odds": 1.8,
+        "hist": {
+          "label": "50 % et plus",
+          "min": 50,
+          "n": 144,
+          "predicted": 57.9,
+          "actual": 61.8
+        }
+      },
+      {
+        "player_id": "00-0036275",
+        "name": "D'Andre Swift",
+        "team": "CHI",
+        "position": "RB",
+        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
+        "prob": 54.2,
+        "season_tds": 15,
+        "status": null,
+        "games": 14,
+        "snap": 57,
+        "xtd": 0.77,
+        "depth": "RB1",
+        "form": [
+          {
+            "week": 11,
+            "opp": "NO",
+            "car": 13,
+            "tgt": 2,
+            "rec": 2,
+            "yds": 59,
+            "td": 1,
+            "snap": 46
+          },
+          {
+            "week": 12,
+            "opp": "DET",
+            "car": 9,
+            "tgt": 8,
+            "rec": 7,
+            "yds": 162,
+            "td": 1,
+            "snap": 49
+          },
+          {
+            "week": 13,
+            "opp": "JAX",
+            "car": 12,
+            "tgt": 1,
+            "rec": 0,
+            "yds": 35,
+            "td": 0,
+            "snap": 47
+          },
+          {
+            "week": 15,
+            "opp": "BUF",
+            "car": 9,
+            "tgt": 4,
+            "rec": 4,
+            "yds": 65,
+            "td": 1,
+            "snap": 62
+          },
+          {
+            "week": 16,
+            "opp": "GB",
+            "car": 19,
+            "tgt": 2,
+            "rec": 2,
+            "yds": 80,
+            "td": 2,
+            "snap": 57
+          }
+        ],
+        "scored_last": 4,
+        "game_id": "2026_17_DET_CHI",
+        "opponent": "DET",
+        "fair_odds": 1.85,
         "hist": {
           "label": "50 % et plus",
           "min": 50,
@@ -33307,83 +33480,6 @@
         "game_id": "2026_17_LV_ARI",
         "opponent": "ARI",
         "fair_odds": 1.86,
-        "hist": {
-          "label": "50 % et plus",
-          "min": 50,
-          "n": 144,
-          "predicted": 57.9,
-          "actual": 61.8
-        }
-      },
-      {
-        "player_id": "00-0036275",
-        "name": "D'Andre Swift",
-        "team": "CHI",
-        "position": "RB",
-        "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-        "prob": 53.4,
-        "season_tds": 15,
-        "status": null,
-        "games": 14,
-        "snap": 57,
-        "xtd": 0.77,
-        "depth": "RB1",
-        "form": [
-          {
-            "week": 11,
-            "opp": "NO",
-            "car": 13,
-            "tgt": 2,
-            "rec": 2,
-            "yds": 59,
-            "td": 1,
-            "snap": 46
-          },
-          {
-            "week": 12,
-            "opp": "DET",
-            "car": 9,
-            "tgt": 8,
-            "rec": 7,
-            "yds": 162,
-            "td": 1,
-            "snap": 49
-          },
-          {
-            "week": 13,
-            "opp": "JAX",
-            "car": 12,
-            "tgt": 1,
-            "rec": 0,
-            "yds": 35,
-            "td": 0,
-            "snap": 47
-          },
-          {
-            "week": 15,
-            "opp": "BUF",
-            "car": 9,
-            "tgt": 4,
-            "rec": 4,
-            "yds": 65,
-            "td": 1,
-            "snap": 62
-          },
-          {
-            "week": 16,
-            "opp": "GB",
-            "car": 19,
-            "tgt": 2,
-            "rec": 2,
-            "yds": 80,
-            "td": 2,
-            "snap": 57
-          }
-        ],
-        "scored_last": 4,
-        "game_id": "2026_17_DET_CHI",
-        "opponent": "DET",
-        "fair_odds": 1.87,
         "hist": {
           "label": "50 % et plus",
           "min": 50,
@@ -34223,7 +34319,7 @@
       "team": "DET",
       "position": "RB",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
-      "prob": 54.8,
+      "prob": 55.7,
       "season_tds": 23,
       "status": null,
       "games": 14,
@@ -34285,6 +34381,75 @@
       "scored_last": 5,
       "game_id": "2026_17_DET_CHI",
       "opponent": "CHI"
+    },
+    {
+      "player_id": "00-0036275",
+      "name": "D'Andre Swift",
+      "team": "CHI",
+      "position": "RB",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
+      "prob": 54.2,
+      "season_tds": 15,
+      "status": null,
+      "games": 14,
+      "snap": 57,
+      "xtd": 0.77,
+      "depth": "RB1",
+      "form": [
+        {
+          "week": 11,
+          "opp": "NO",
+          "car": 13,
+          "tgt": 2,
+          "rec": 2,
+          "yds": 59,
+          "td": 1,
+          "snap": 46
+        },
+        {
+          "week": 12,
+          "opp": "DET",
+          "car": 9,
+          "tgt": 8,
+          "rec": 7,
+          "yds": 162,
+          "td": 1,
+          "snap": 49
+        },
+        {
+          "week": 13,
+          "opp": "JAX",
+          "car": 12,
+          "tgt": 1,
+          "rec": 0,
+          "yds": 35,
+          "td": 0,
+          "snap": 47
+        },
+        {
+          "week": 15,
+          "opp": "BUF",
+          "car": 9,
+          "tgt": 4,
+          "rec": 4,
+          "yds": 65,
+          "td": 1,
+          "snap": 62
+        },
+        {
+          "week": 16,
+          "opp": "GB",
+          "car": 19,
+          "tgt": 2,
+          "rec": 2,
+          "yds": 80,
+          "td": 2,
+          "snap": 57
+        }
+      ],
+      "scored_last": 4,
+      "game_id": "2026_17_DET_CHI",
+      "opponent": "DET"
     },
     {
       "player_id": "00-0040122",
@@ -34354,75 +34519,6 @@
       "scored_last": 3,
       "game_id": "2026_17_LV_ARI",
       "opponent": "ARI"
-    },
-    {
-      "player_id": "00-0036275",
-      "name": "D'Andre Swift",
-      "team": "CHI",
-      "position": "RB",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
-      "prob": 53.4,
-      "season_tds": 15,
-      "status": null,
-      "games": 14,
-      "snap": 57,
-      "xtd": 0.77,
-      "depth": "RB1",
-      "form": [
-        {
-          "week": 11,
-          "opp": "NO",
-          "car": 13,
-          "tgt": 2,
-          "rec": 2,
-          "yds": 59,
-          "td": 1,
-          "snap": 46
-        },
-        {
-          "week": 12,
-          "opp": "DET",
-          "car": 9,
-          "tgt": 8,
-          "rec": 7,
-          "yds": 162,
-          "td": 1,
-          "snap": 49
-        },
-        {
-          "week": 13,
-          "opp": "JAX",
-          "car": 12,
-          "tgt": 1,
-          "rec": 0,
-          "yds": 35,
-          "td": 0,
-          "snap": 47
-        },
-        {
-          "week": 15,
-          "opp": "BUF",
-          "car": 9,
-          "tgt": 4,
-          "rec": 4,
-          "yds": 65,
-          "td": 1,
-          "snap": 62
-        },
-        {
-          "week": 16,
-          "opp": "GB",
-          "car": 19,
-          "tgt": 2,
-          "rec": 2,
-          "yds": 80,
-          "td": 2,
-          "snap": 57
-        }
-      ],
-      "scored_last": 4,
-      "game_id": "2026_17_DET_CHI",
-      "opponent": "DET"
     },
     {
       "player_id": "00-0038597",
@@ -44390,7 +44486,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2026-12-30T22:05:20+00:00",
+    "generated_at": "2026-12-31T02:41:39+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2989
