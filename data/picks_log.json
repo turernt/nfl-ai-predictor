@@ -11275,75 +11275,90 @@
      "id": "00-0038597",
      "name": "Chase Brown",
      "team": "CIN",
-     "prob": 50.9
+     "prob": 50.9,
+     "scored": false
     },
     {
      "id": "00-0033526",
      "name": "Samaje Perine",
      "team": "CIN",
-     "prob": 50.7
+     "prob": 50.7,
+     "scored": false
     },
     {
      "id": "00-0036900",
      "name": "Ja'Marr Chase",
      "team": "CIN",
-     "prob": 50.1
+     "prob": 50.1,
+     "scored": true
     },
     {
      "id": "00-0036410",
      "name": "Tee Higgins",
      "team": "CIN",
-     "prob": 44.8
+     "prob": 44.8,
+     "scored": false
     },
     {
      "id": "00-0032764",
      "name": "Derrick Henry",
      "team": "BAL",
-     "prob": 35.2
+     "prob": 35.2,
+     "scored": true
     },
     {
      "id": "00-0036442",
      "name": "Joe Burrow",
      "team": "CIN",
-     "prob": 27.3
+     "prob": 27.3,
+     "scored": false
     },
     {
      "id": "00-0039064",
      "name": "Zay Flowers",
      "team": "BAL",
-     "prob": 25.1
+     "prob": 25.1,
+     "scored": false
     },
     {
      "id": "00-0034975",
      "name": "Justice Hill",
      "team": "BAL",
-     "prob": 22.2
+     "prob": 22.2,
+     "scored": false
     },
     {
      "id": "00-0034829",
      "name": "Mike Gesicki",
      "team": "CIN",
-     "prob": 20.4
+     "prob": 20.4,
+     "scored": false
     },
     {
      "id": "00-0040870",
      "name": "Ja'Kobi Lane",
      "team": "BAL",
-     "prob": 16.2
+     "prob": 16.2,
+     "scored": false
     },
     {
      "id": "00-0034753",
      "name": "Mark Andrews",
      "team": "BAL",
-     "prob": 11.8
+     "prob": 11.8,
+     "scored": false
     },
     {
      "id": "00-0033119",
      "name": "Jacoby Brissett",
      "team": "BAL",
-     "prob": 11.4
+     "prob": 11.4,
+     "scored": false
     }
-   ]
+   ],
+   "result": "V",
+   "score": "30-37",
+   "close_mkt": 83.4
   },
   "2026_17_WAS_JAX": {
    "season": 2026,
@@ -11359,7 +11374,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 73.3,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0040719",
@@ -11371,7 +11386,7 @@
      "id": "00-0034960",
      "name": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 34.9
+     "prob": 36.3
     },
     {
      "id": "00-0040242",
@@ -11383,7 +11398,7 @@
      "id": "00-0038606",
      "name": "Parker Washington",
      "team": "JAX",
-     "prob": 28.1
+     "prob": 29.3
     },
     {
      "id": "00-0038611",
@@ -11401,25 +11416,19 @@
      "id": "00-0041040",
      "name": "Antonio Williams",
      "team": "WAS",
-     "prob": 18.0
+     "prob": 18.9
     },
     {
-     "id": "00-0039893",
-     "name": "Brian Thomas Jr.",
+     "id": "00-0036971",
+     "name": "Trevor Lawrence",
      "team": "JAX",
-     "prob": 17.7
+     "prob": 17.3
     },
     {
      "id": "00-0031588",
      "name": "Stefon Diggs",
      "team": "WAS",
-     "prob": 16.6
-    },
-    {
-     "id": "00-0037742",
-     "name": "Treylon Burks",
-     "team": "WAS",
-     "prob": 15.6
+     "prob": 12.0
     },
     {
      "id": "00-0033699",
@@ -11432,6 +11441,12 @@
      "name": "Rachaad White",
      "team": "WAS",
      "prob": 10.1
+    },
+    {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "team": "WAS",
+     "prob": 9.8
     }
    ]
   },
@@ -11449,7 +11464,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 76.9,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0038134",
@@ -11461,13 +11476,13 @@
      "id": "00-0030506",
      "name": "Travis Kelce",
      "team": "KC",
-     "prob": 32.9
+     "prob": 33.7
     },
     {
      "id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
-     "prob": 32.6
+     "prob": 33.3
     },
     {
      "id": "00-0040666",
@@ -11500,16 +11515,16 @@
      "prob": 19.8
     },
     {
-     "id": "00-0039894",
-     "name": "Xavier Worthy",
-     "team": "KC",
-     "prob": 16.8
-    },
-    {
      "id": "00-0038997",
      "name": "Josh Downs",
      "team": "KC",
-     "prob": 15.9
+     "prob": 16.3
+    },
+    {
+     "id": "00-0040890",
+     "name": "Cyrus Allen",
+     "team": "KC",
+     "prob": 14.9
     },
     {
      "id": "00-0038046",
@@ -11539,7 +11554,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 55.2,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0038542",
@@ -11629,7 +11644,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 65.2,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0036555",
@@ -11719,7 +11734,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 72.6,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0036223",
@@ -11809,7 +11824,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 59.0,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0036997",
@@ -11899,7 +11914,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.1,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0037248",
@@ -11989,7 +12004,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.9,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0036322",
@@ -12063,7 +12078,11 @@
      "team": "NYJ",
      "prob": 12.7
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 38.5,
+    "wind": 20
+   }
   },
   "2026_17_LA_TB": {
    "season": 2026,
@@ -12079,7 +12098,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 64.7,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0039738",
@@ -12169,7 +12188,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 57.0,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0035261",
@@ -12259,7 +12278,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 68.8,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0040122",
@@ -12349,7 +12368,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 69.4,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0039139",
@@ -12423,7 +12442,11 @@
      "team": "DET",
      "prob": 15.1
     }
-   ]
+   ],
+   "wind_total": {
+    "line": 49.5,
+    "wind": 19
+   }
   },
   "2026_17_PHI_SF": {
    "season": 2026,
@@ -12439,7 +12462,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 92.1,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0033280",
@@ -12529,7 +12552,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 57.0,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0036875",
@@ -12619,7 +12642,7 @@
     "book": "Betclic (FR)"
    },
    "close_prob": 63.2,
-   "closed_at": "2027-01-01T02:44+00:00",
+   "closed_at": "2027-01-01T13:39+00:00",
    "scorers": [
     {
      "id": "00-0035700",
@@ -12696,7 +12719,7 @@
    ],
    "wind_total": {
     "line": 40.5,
-    "wind": 30
+    "wind": 28
    }
   }
  }
