@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:39:48+00:00",
+  "generated_at": "2027-01-01T22:15:52+00:00",
   "season": 2026,
   "week": 17,
   "week_label": "Semaine 17",
@@ -14127,7 +14127,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 16,
-        "wind_kmh": 6,
+        "wind_kmh": 8,
         "precip_prob": 0,
         "windy": false
       },
@@ -16754,7 +16754,10 @@
       },
       "weather": {
         "roof": "retractable",
-        "error": true
+        "temp_c": 9,
+        "wind_kmh": 15,
+        "precip_prob": 0,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -19314,7 +19317,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 5,
-        "wind_kmh": 8,
+        "wind_kmh": 9,
         "precip_prob": 0,
         "windy": false
       },
@@ -19914,7 +19917,7 @@
           "team": "DAL",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cbpyykoguf7rsxezqzvk",
-          "prob": 44.3,
+          "prob": 44.4,
           "season_tds": 8,
           "status": null,
           "games": 14,
@@ -20586,9 +20589,9 @@
       },
       "weather": {
         "roof": "retractable",
-        "temp_c": 18,
-        "wind_kmh": 24,
-        "precip_prob": 80,
+        "temp_c": 14,
+        "wind_kmh": 18,
+        "precip_prob": 21,
         "windy": false
       },
       "round": null,
@@ -21868,7 +21871,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 23,
-        "wind_kmh": 13,
+        "wind_kmh": 11,
         "precip_prob": 0,
         "windy": false
       },
@@ -23148,7 +23151,7 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 5,
+        "temp_c": 4,
         "wind_kmh": 20,
         "precip_prob": 0,
         "windy": true
@@ -25710,9 +25713,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 14,
+        "temp_c": 13,
         "wind_kmh": 12,
-        "precip_prob": 7,
+        "precip_prob": 0,
         "windy": false
       },
       "round": null,
@@ -26992,7 +26995,7 @@
       "weather": {
         "roof": "retractable",
         "temp_c": 14,
-        "wind_kmh": 4,
+        "wind_kmh": 7,
         "precip_prob": 0,
         "windy": false
       },
@@ -28273,7 +28276,7 @@
       "weather": {
         "roof": "open",
         "temp_c": 6,
-        "wind_kmh": 19,
+        "wind_kmh": 20,
         "precip_prob": 0,
         "windy": true
       },
@@ -29545,9 +29548,9 @@
       },
       "weather": {
         "roof": "open",
-        "temp_c": 11,
+        "temp_c": 10,
         "wind_kmh": 12,
-        "precip_prob": 70,
+        "precip_prob": 63,
         "windy": false
       },
       "round": null,
@@ -30827,7 +30830,7 @@
       "weather": {
         "roof": "open",
         "temp_c": -1,
-        "wind_kmh": 10,
+        "wind_kmh": 12,
         "precip_prob": 0,
         "windy": false
       },
@@ -31021,7 +31024,7 @@
       "model_spread": -2.2,
       "model_prob_home": 57.7,
       "vegas_spread": -3.5,
-      "vegas_total": 40.5,
+      "vegas_total": 41.5,
       "odds": {
         "n_books": 29,
         "books": [
@@ -31273,7 +31276,7 @@
       },
       "projected_score": {
         "home": 22,
-        "away": 18
+        "away": 19
       },
       "confidence_score": "Modérée",
       "tier": "Probable",
@@ -31301,7 +31304,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",
-          "prob": 41.3,
+          "prob": 42.2,
           "season_tds": 5,
           "status": null,
           "games": 7,
@@ -31368,7 +31371,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbjki6b0swksr7mk17wk",
-          "prob": 34.9,
+          "prob": 35.8,
           "season_tds": 9,
           "status": null,
           "games": 15,
@@ -31435,7 +31438,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tumeg4d32sirkab2xzu5",
-          "prob": 34.4,
+          "prob": 35.2,
           "season_tds": 11,
           "status": null,
           "games": 15,
@@ -31502,7 +31505,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
-          "prob": 24.9,
+          "prob": 25.7,
           "season_tds": 6,
           "status": null,
           "games": 13,
@@ -31569,7 +31572,7 @@
           "team": "HOU",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",
-          "prob": 23.2,
+          "prob": 23.9,
           "season_tds": 2,
           "status": null,
           "games": 14,
@@ -31636,7 +31639,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
-          "prob": 19.7,
+          "prob": 20.3,
           "season_tds": 4,
           "status": null,
           "games": 15,
@@ -31703,7 +31706,7 @@
           "team": "GB",
           "position": "QB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5",
-          "prob": 19.6,
+          "prob": 20.2,
           "season_tds": 4,
           "status": null,
           "games": 15,
@@ -31770,7 +31773,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-          "prob": 19.0,
+          "prob": 19.7,
           "season_tds": 5,
           "status": null,
           "games": 12,
@@ -31837,7 +31840,7 @@
           "team": "GB",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/snmedlu4ra62snufe1qg",
-          "prob": 16.9,
+          "prob": 17.4,
           "season_tds": 2,
           "status": null,
           "games": 10,
@@ -31904,7 +31907,7 @@
           "team": "GB",
           "position": "RB",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ityat7ltppdxe9t0imjd",
-          "prob": 15.6,
+          "prob": 16.0,
           "season_tds": 1,
           "status": null,
           "games": 10,
@@ -31971,7 +31974,7 @@
           "team": "HOU",
           "position": "TE",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
-          "prob": 13.7,
+          "prob": 14.1,
           "season_tds": 2,
           "status": null,
           "games": 15,
@@ -32038,7 +32041,7 @@
           "team": "HOU",
           "position": "WR",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "prob": 11.3,
+          "prob": 11.7,
           "season_tds": 3,
           "status": null,
           "games": 10,
@@ -32108,8 +32111,8 @@
       "weather": {
         "roof": "open",
         "temp_c": 6,
-        "wind_kmh": 28,
-        "precip_prob": 20,
+        "wind_kmh": 26,
+        "precip_prob": 7,
         "windy": true
       },
       "round": null,
@@ -33532,7 +33535,7 @@
   "sources": {
     "injuries": 33,
     "lineups": 32,
-    "weather_errors": 1
+    "weather_errors": 0
   },
   "archive_ids": [
     "2026_10_BUF_NYJ",
@@ -44173,7 +44176,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2027-01-01T13:39:48+00:00",
+    "generated_at": "2027-01-01T22:15:52+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2990
