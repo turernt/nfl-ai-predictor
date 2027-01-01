@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:01:33+00:00",
+  "generated_at": "2027-01-01T00:04:36+00:00",
   "season": 2026,
   "week": 17,
   "week_label": "Semaine 17",
@@ -17166,7 +17166,10 @@
       },
       "weather": {
         "roof": "retractable",
-        "error": true
+        "temp_c": 11,
+        "wind_kmh": 16,
+        "precip_prob": 1,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -18444,7 +18447,10 @@
       },
       "weather": {
         "roof": "open",
-        "error": true
+        "temp_c": 8,
+        "wind_kmh": 8,
+        "precip_prob": 0,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -20995,7 +21001,10 @@
       },
       "weather": {
         "roof": "retractable",
-        "error": true
+        "temp_c": 17,
+        "wind_kmh": 17,
+        "precip_prob": 86,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -22273,7 +22282,10 @@
       },
       "weather": {
         "roof": "open",
-        "error": true
+        "temp_c": 23,
+        "wind_kmh": 15,
+        "precip_prob": 0,
+        "windy": false
       },
       "round": null,
       "lineup": {
@@ -33976,14 +33988,14 @@
     "type": "consensus",
     "games": 16,
     "books": 29,
-    "status": "live",
+    "status": "cache",
     "fetched_at": "2027-01-01T00:00:26+00:00",
     "credits": "284"
   },
   "sources": {
     "injuries": 9,
     "lineups": 32,
-    "weather_errors": 4
+    "weather_errors": 0
   },
   "archive_ids": [
     "2026_10_BUF_NYJ",
@@ -44626,7 +44638,7 @@
     }
   ],
   "studies": {
-    "generated_at": "2027-01-01T00:01:33+00:00",
+    "generated_at": "2027-01-01T00:04:36+00:00",
     "spread_sd": {
       "best_sd": 11.0,
       "games": 2989
